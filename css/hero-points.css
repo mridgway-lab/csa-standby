@@ -1,0 +1,55 @@
+/* Copied from home.css: homepage hero checkmarks + terms modal, scoped to .bi-hero (Oct 13 2026 preview) */
+/* ---------- Hero selling points (2026-10-08): lead line + 3 short points instead of one long booking note ---------- */
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__perks { flex: 1; min-width: 0; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points li { display: flex; align-items: flex-start; gap: 9px; color: #fff; line-height: 1.3; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points svg { width: 19px; height: 19px; flex: none; margin-top: 1px; color: var(--orange); filter: drop-shadow(0 1px 3px rgba(0,0,0,.35)); }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points strong { font-size: .93rem; font-weight: 700; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points small { font-size: .82rem; font-weight: 600; color: rgba(255,255,255,.88); }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points small::before { content: "\00b7\00a0"; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__fine { margin: 9px 0 0; font-size: .74rem; font-weight: 600; color: rgba(255,255,255,.78); text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+@media (min-width: 700px) {
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points { grid-template-columns: repeat(3, max-content); column-gap: 30px; }
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points strong { font-size: .98rem; }
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points small { display: block; margin-top: 2px; }
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points small::before { content: none; }
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__fine { margin-top: 12px; }
+}
+
+/* ---------- Hero repeat-guest offer + terms modal (2026-10-09, preview) ---------- */
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__offer { margin: 6px 0 0; color: #fff; font-size: clamp(1.08rem, .95rem + .8vw, 1.5rem); line-height: 1.3; text-shadow: 0 1px 10px rgba(0,0,0,.5); pointer-events: auto; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__offer strong { font-weight: 700; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__terms { display: inline-block; margin-left: 6px; padding: 10px 2px; font-size: .62em; font-weight: 600; color: rgba(255,255,255,.9); text-decoration: underline; text-underline-offset: 3px; vertical-align: middle; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__terms:hover { color: #fff; }
+.terms-modal { width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); overflow: auto; padding: 26px 24px 22px; border: 0; border-radius: 14px; color: var(--ink, #1F3B57); background: #fff; box-shadow: 0 18px 50px rgba(31,59,87,.35); }
+.terms-modal::backdrop { background: rgba(31,59,87,.6); }
+.terms-modal h2 { margin: 0 34px 14px 0; font-size: 1.25rem; color: var(--navy); }
+.terms-modal dl { margin: 0; }
+.terms-modal dt { margin-top: 14px; font-weight: 700; color: var(--navy); font-size: .98rem; }
+.terms-modal dt:first-child { margin-top: 0; }
+.terms-modal dd { margin: 4px 0 0; font-size: .9rem; line-height: 1.5; }
+.terms-modal a { color: var(--orange-700, #3E6383); }
+.terms-modal__help { margin: 16px 0 14px; font-size: .88rem; }
+.terms-modal__x { position: absolute; top: 10px; right: 10px; margin: 0; }
+.terms-modal__x button { width: 44px; height: 44px; border: 0; background: none; font-size: 1.8rem; line-height: 1; color: var(--navy); cursor: pointer; }
+.terms-modal__close { width: 100%; justify-content: center; border: 0; cursor: pointer; }
+
+/* ---------- Hero list: repeat-guest offer as the last item (2026-10-09, preview) ---------- */
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer .hero__terms { margin-left: 4px; padding: 6px 2px; font-size: .74rem; vertical-align: baseline; pointer-events: auto; }
+@media (min-width: 700px) and (max-width: 1099px) {
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points { grid-template-columns: repeat(2, max-content); }
+}
+@media (min-width: 1100px) {
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points { grid-template-columns: repeat(4, max-content); column-gap: 26px; }
+}
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer > span { display: block; }
+@media (min-width: 700px) {
+  :is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer .hero__terms { display: block; margin: 2px 0 0; padding: 0; font-size: .82rem; }
+}
+
+/* ---------- Hero list: 4 checkmarks stacked on every width (2026-10-09, preview) ---------- */
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points, :is(.bi-hero,.sn-hero,.pv-hero) .hero__points[class] { grid-template-columns: max-content !important; row-gap: 8px; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer > span { display: inline; }
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer .hero__terms, :is(.bi-hero,.sn-hero,.pv-hero) .hero__points-offer .hero__terms[class] { display: inline-block !important; margin: 0 0 0 6px !important; padding: 4px 2px !important; font-size: .72rem !important; vertical-align: baseline; }
+
+:is(.bi-hero,.sn-hero,.pv-hero) .hero__perks { margin-top: 16px; }

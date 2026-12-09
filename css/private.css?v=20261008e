@@ -1,0 +1,118 @@
+/* =====================================================================
+   private.css: /private-charters/ hub only. Depends on css/csa.css
+   (header, footer, page hero, crumbs, cards + swipe row, ticklist, why,
+   discounts, FAQ, gift, contact, phone bar). Tour pages use tour.css.
+   ===================================================================== */
+
+/* ---------- Hero: the H1 is the live tagline (two short lines) ---------- */
+
+
+/* ---------- Compare head ---------- */
+.pv-compare { padding-top: 22px; }
+@media (min-width: 1024px) { .pv-compare { padding-top: 34px; } }
+.pv-head { max-width: 760px; margin-bottom: 18px; }
+.pv-head h2 { margin-bottom: 6px; }
+.pv-head p { margin: 0; color: var(--ink-2); }
+
+/* ---------- Compare table ----------
+   One semantic <table>. Phones/tablets: every row becomes a swipe card (thead hidden, data-label captions).
+   Desktop (>=1024px): a real comparison table. */
+.cmp { width: 100%; border-collapse: collapse; }
+.cmp__boat img { border-radius: var(--radius-sm); object-fit: cover; aspect-ratio: 3 / 2; }
+.cmp__name { display: block; font-size: 1.15rem; font-weight: 800; color: var(--navy); line-height: 1.2; }
+.cmp__from { display: inline-block; color: var(--navy); font-weight: 800; font-size: 1.05rem; }
+.cmp__from small { font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; color: var(--ink-2); }
+.cmp__guests strong { font-size: 1.15rem; color: var(--navy); }
+.cmp__guests span { color: var(--ink-2); font-size: .85rem; font-weight: 600; }
+.cmp__trips ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cmp__trips li { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; }
+.cmp__trip { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 6px 10px; background: var(--sand); border-radius: var(--radius-sm); text-decoration: none; color: var(--navy); font-size: .88rem; font-weight: 700; }
+.cmp__trip span { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(31,59,87,.35); }
+.cmp__trip strong { white-space: nowrap; }
+.cmp__trip:hover { background: var(--navy-100); color: var(--navy); }
+.cmp__book { min-width: 72px; }
+
+@media (max-width: 1023px) {
+  .cmp-wrap { margin: 0 calc(-1 * var(--gutter)); }
+  .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; }
+  .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .cmp tbody { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 14px; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .cmp tr { flex: 0 0 82%; scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px 14px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; align-content: start; }
+  .cmp__boat { grid-column: 1 / -1; display: grid !important; grid-template-columns: 1fr auto; align-items: end; gap: 2px 10px; text-align: left; }
+  .cmp__boat img { grid-column: 1 / -1; width: 100%; margin-bottom: 8px; }
+  .cmp td { font-size: .88rem; color: var(--ink-2); line-height: 1.4; }
+  .cmp td[data-label]::before { content: attr(data-label); display: block; font-size: .66rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); margin-bottom: 1px; }
+  .cmp__type { grid-column: 1 / -1; font-weight: 700; color: var(--orange-700) !important; }
+  .cmp__type::before { display: none !important; }
+  .cmp__best, .cmp__trips { grid-column: 1 / -1; }
+  .cmp__trips { margin-top: 4px; }
+}
+@media (min-width: 700px) and (max-width: 1023px) { .cmp tr { flex-basis: 44%; } }
+@media (min-width: 1024px) {
+  .cmp { font-size: .9rem; }
+  .cmp-wrap + .swipe-hint { display: none; }
+  .cmp thead th { text-align: left; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--navy); padding: 10px 12px; }
+  .cmp thead th:first-child { border-top-left-radius: var(--radius-sm); }
+  .cmp thead th:last-child { border-top-right-radius: var(--radius-sm); }
+  .cmp tbody tr { border-bottom: 1px solid var(--line); }
+  .cmp tbody tr:nth-child(even) { background: #FBF8F4; }
+  .cmp th[scope=row], .cmp td { padding: 14px 12px; vertical-align: middle; text-align: left; }
+  .cmp__boat { width: 200px; }
+  .cmp__boat img { width: 150px; margin-bottom: 6px; }
+  .cmp__type { width: 150px; font-weight: 700; color: var(--navy); }
+  .cmp__guests { width: 80px; }
+  .cmp__dep { width: 150px; color: var(--ink-2); }
+  .cmp__best { color: var(--ink-2); }
+  .cmp__trips { width: 330px; }
+}
+
+/* ---------- Private sunsets: compact list ---------- */
+.sun { list-style: none; margin: 0 auto; padding: 0; max-width: 860px; display: grid; gap: 10px; }
+.sun li { display: grid; grid-template-columns: 1fr auto auto; gap: 10px 14px; align-items: center; background: #fff; border-radius: var(--radius-sm); box-shadow: var(--shadow); padding: 8px 10px 8px 16px; }
+.sun a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.sun__price { font-weight: 800; color: var(--navy); white-space: nowrap; }
+.sun__price small { font-weight: 600; color: var(--ink-2); font-size: .78rem; }
+@media (max-width: 479px) { .sun li { grid-template-columns: 1fr auto; } .sun a:not(.btn) { grid-column: 1 / -1; } .sun li > .btn { justify-self: end; } }
+
+/* ---------- Your boat, your plan ---------- */
+.pv-plan__grid { display: grid; gap: 22px; }
+@media (min-width: 900px) { .pv-plan__grid { grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; } }
+.pv-lead { font-size: 1.05rem; }
+.pv-plan .readmore > summary { color: var(--orange-700); }
+.pv-plan__lists { display: grid; gap: 20px; }
+@media (min-width: 700px) { .pv-plan__lists { grid-template-columns: 1fr 1fr; } }
+.pv-plan h3 { font-size: 1.05rem; margin: 0 0 10px; }
+.pv-plan .ticklist { gap: 8px; }
+.pv-plan .ticklist li, .pv-plan .bring li { font-size: .94rem; }
+.bring { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.bring li { position: relative; padding-left: 32px; color: var(--ink-2); }
+.bring li::before { content: ""; position: absolute; left: 4px; top: 6px; width: 12px; height: 12px; border-radius: 3px; border: 2px solid var(--navy); }
+
+/* ---------- Reviews line (same look as the tour pages) ---------- */
+.rline { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; text-align: center; }
+.rline img { width: 52px; height: auto; }
+.rline__score { margin: 0; color: var(--navy); font-weight: 700; font-size: .95rem; }
+.rline__score strong { font-size: 1.6rem; font-weight: 800; margin-right: 6px; vertical-align: -2px; }
+.rline__stars { color: #00AA6C; letter-spacing: 2px; margin-right: 4px; }
+.rline__link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.rq-row { display: grid; gap: 12px; margin: 16px auto 0; max-width: 980px; }
+@media (min-width: 900px) { .rq-row { grid-template-columns: 1fr 1fr; gap: 20px; } }
+.rq { margin: 0; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; }
+.rq blockquote { margin: 0 0 8px; color: var(--ink); font-size: .95rem; line-height: 1.55; }
+.rq figcaption { font-size: .8rem; font-weight: 700; color: var(--navy); }
+.pv-reviews .rq { background: var(--sand); box-shadow: none; }
+
+/* ---------- Phone compaction ---------- */
+@media (max-width: 699px) {
+  .pv-head p { font-size: .92rem; }
+  .rq:nth-child(2) { display: none; }
+  #half-day .section-head p, #full-day .section-head p, #sunset .section-head p, #half-day .eyebrow, #full-day .eyebrow { display: none; }
+}
+/* Phone booking bar: stacked label + From price (same as the tour pages) */
+.mbar .btn--primary { flex-direction: column; gap: 0; line-height: 1.1; }
+.mbar .btn--primary small { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: none; opacity: .92; }
+/* Desktop hero scrim: a touch darker than the homepage so the orange line clears 4.5:1 */
+@media (min-width: 900px) {
+  .pv-hero h1 { max-width: none; }
+  .pv-hero::after { background: linear-gradient(90deg, rgba(31,59,87,.97) 0%, rgba(31,59,87,.96) 52%, rgba(31,59,87,.8) 64%, rgba(31,59,87,.2) 84%, rgba(31,59,87,0) 100%), linear-gradient(0deg, rgba(31,59,87,.35), rgba(31,59,87,0) 40%); }
+}

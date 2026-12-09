@@ -1,0 +1,209 @@
+/* CSA brand alignment (Matt approved Oct 20 2026, 2:52 PM). CSA Brand Guide: Libre Caslon Bold headlines, Outfit body/menus/buttons,
+   palette Navy #1F3B57, Slate #3E6383, Cream #FBF8F4; Accent Orange #F15A24 ONLY on the Book Now (Xola) button. Loaded last. */
+@font-face { font-family: "Outfit"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../assets/fonts/outfit-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Outfit"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../assets/fonts/outfit-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Libre Caslon Text"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url(../assets/fonts/librecaslon-700-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Libre Caslon Text"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url(../assets/fonts/librecaslon-700-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+:root {
+  --navy: #1F3B57; --navy-900: #1F3B57; --navy-800: #1F3B57; --navy-100: #FBF8F4;
+  --orange: #3E6383; --orange-600: #3E6383; --orange-700: #3E6383; --orange-on-navy: #FBF8F4;
+  --sea: #3E6383; --sand: #FBF8F4; --ink: #1F3B57; --ink-2: #3E6383; --line: rgba(62,99,131,.25);
+  --font: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-head: "Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --brand-orange: #F15A24;
+}
+body { font-family: var(--font); color: #1F3B57; }
+h1, h2, h3, h4, .section-head, .bcard__title, .tour-card__title { font-family: var(--font-head); font-weight: 700; letter-spacing: 0; }
+.nav a, .nav summary, .btn, button, .hdr-tc__txt, .mmenu a, .hero__eyebrow { font-family: var(--font); }
+/* Header: navy logo on cream (guide's preferred header) */
+.site-header { background: #FBF8F4; color: #1F3B57; box-shadow: none; border-bottom: 1px solid rgba(62,99,131,.25); }
+.site-header .nav a, .site-header .nav summary, .mmenu > summary { color: #1F3B57; }
+.site-header .nav a:hover, .site-header .nav summary:hover, .site-header .nav a:focus-visible { color: #F15A24; text-decoration: underline; text-decoration-color: #F15A24; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.hdr-tc { color: #1F3B57; border-left-color: rgba(62,99,131,.3); }
+.topbar, .site-footer { background: #1F3B57; }
+.topbar a:hover, .site-footer a:hover { color: #FBF8F4; text-decoration: underline; }
+/* Header call: outlined navy, never orange. Phones get a round tap-to-call icon (44px). */
+.site-header .btn--primary { background: transparent; color: #1F3B57; border: 2px solid #1F3B57; box-shadow: none; }
+.site-header .btn--primary:hover { background: #1F3B57; color: #FBF8F4; }
+.header-call { color: #1F3B57; border: 2px solid #1F3B57; background: transparent; }
+.header-call:hover { background: #1F3B57; color: #FBF8F4; }
+/* Buttons: navy by default */
+.btn--primary { background: #1F3B57; border-color: #1F3B57; color: #FBF8F4; box-shadow: none; }
+.btn--primary:hover { background: #3E6383; border-color: #3E6383; color: #FBF8F4; }
+/* The ONLY orange: Book Now (Xola). White 700 at >=19px = AA large text (3.37:1 >= 3:1). */
+.btn.xola-checkout, .btn--primary.xola-checkout, .btn--sm.xola-checkout {
+  background: var(--brand-orange); border: 2px solid var(--brand-orange); color: #fff;
+  font-weight: 700; font-size: 19px; line-height: 1.2; letter-spacing: .01em; text-transform: none;
+  padding: 14px 26px; min-height: 52px; box-shadow: none; }
+.btn.xola-checkout:hover, .btn.xola-checkout:focus-visible { background: #1F3B57; border-color: #1F3B57; color: #FBF8F4; }
+/* Former orange accents -> Slate / Cream */
+.home-hero h1 .accent, .hero h1 .accent, h1 .line.accent { color: #FBF8F4; }
+.hero__eyebrow, .ribbon, .bcat, .post-cta__label { background: #3E6383 !important; color: #FBF8F4 !important; }
+.hero__points svg { color: #FBF8F4; fill: currentColor; }
+::selection { background: #3E6383; color: #FBF8F4; }
+:focus-visible { outline-color: #3E6383; }
+/* Tripadvisor badge back in the hero: BELOW the checklist (checklist stays directly under the headline), same on all heroes */
+.home-hero .hero__proof { display: block; margin-top: 10px; }
+.home-hero .hero__tc, .home-hero .hero__proof .hero__tc { display: inline-block; margin-top: 16px; background: #FBF8F4; box-shadow: none; border-radius: 8px; padding: 5px 6px; line-height: 0; }
+.home-hero .hero__tc img { height: 56px; width: auto; }
+@media (max-width: 699px) { .home-hero .hero__tc { margin-top: 12px; } .home-hero .hero__tc img { height: 46px; } }
+
+/* Oct 20 2026: bigger header logo (Matt-approved): 60px phones, 76px desktop. Vertical clear space kept at
+   0.364 x logo height; side clear space trimmed on phones so logo + call + menu fit one row at 360px. */
+:root { --logo-h: 60px; --logo-cs: 22px; }
+@media (min-width: 1024px) { :root { --logo-h: 100px; --logo-cs: 28px; } }
+.site-header .brand img, .site-header .brand img[src] { height: var(--logo-h); }
+@media (max-width: 699px) {
+  .site-header .brand { padding: var(--logo-cs) 8px var(--logo-cs) 12px; }
+}
+@media (max-width: 379px) { :root { --logo-h: 52px; --logo-cs: 19px; } } /* largest that fits one row at 360px */
+:root { --header-h: 96px; }
+@media (max-width: 379px) { :root { --header-h: 88px; } }
+@media (min-width: 1024px) { :root { --header-h: 156px; } }
+/* Oct 21 2026: desktop logo 100px (Matt: still too small). Keep nav labels on one line. */
+@media (min-width: 1180px) {
+  .site-header .nav a, .site-header .nav summary { white-space: nowrap; }
+  .site-header .nav > ul { gap: 18px; }
+}
+/* 1100-1279px: full nav shows; 100px logo would push it off-screen, so step down to 84px (header 140px). */
+@media (min-width: 1100px) and (max-width: 1279px) { :root { --logo-h: 84px; --header-h: 140px; } }
+@media (min-width: 1100px) and (max-width: 1179px) { :root { --logo-h: 76px; --header-h: 132px; } }
+/* Oct 21 2026 PREVIEW A: nautical weather in the navy top bar, top left. Space reserved, fades in: no layout shift. */
+
+.wx { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font); font-weight: 600; white-space: nowrap;
+  opacity: 0; transition: opacity .3s; font-variant-numeric: tabular-nums; }
+.wx.is-on { opacity: 1; }
+.wx-off .wx { display: none; }
+.wx__rose { width: 22px; height: 22px; flex: none; overflow: visible; }
+.wx__ring { fill: none; stroke-width: 1.4; }
+.wx__ticks line { stroke-width: 1.1; stroke-linecap: round; }
+.wx__n { font: 700 4.6px/1 var(--font); }
+.wx__needle { transform-origin: 12px 12px; transition: transform .8s ease-out; }
+@media (prefers-reduced-motion: reduce) { .wx__needle, .wx { transition: none; } }
+.topbar .container { position: relative; }
+.topbar .wx { position: absolute; left: var(--gutter); top: 0; min-height: 44px; color: #FBF8F4; }
+.topbar .wx__ring, .topbar .wx__ticks line { stroke: rgba(251,248,244,.75); }
+.topbar .wx__n { fill: rgba(251,248,244,.85); }
+.topbar .wx__head { fill: #FBF8F4; } .topbar .wx__tail { fill: rgba(251,248,244,.35); } .topbar .wx__hub { fill: #1F3B57; stroke: #FBF8F4; stroke-width: .8; }
+@media (max-width: 699px) {
+  .topbar { display: block; }
+  .topbar .container > a { display: none; }
+  .topbar .container { justify-content: flex-start; }
+  .topbar .wx { position: static; min-height: 30px; }
+  .wx-off .topbar { display: none; }
+}
+/* Oct 21 2026 A2 (Matt): compass sits in the middle of the text: "87°F [compass] 9 kn SE". Same size/weight as the phone number. */
+.topbar .wx { font-size: inherit; font-weight: 600; gap: 6px; }
+.topbar .wx__rose { width: 18px; height: 18px; }
+/* Compass icon options 2 and 3 (js/csa-weather.js DEFAULT_ICON / data-icon). Option 1 stays active. */
+.topbar .wx__pt-a { fill: #FBF8F4; } .topbar .wx__pt-b { fill: rgba(251,248,244,.42); }
+.topbar .wx__ring--thin { stroke: rgba(251,248,244,.55); stroke-width: .8; }
+.topbar .wx__rose--2 { width: 20px; height: 20px; }
+.topbar .wx__rose--3 { width: 26px; height: 20px; }
+.topbar .wx__loop { fill: none; stroke: rgba(251,248,244,.6); stroke-width: 1.4; }
+.topbar .wx__loop-in { fill: none; stroke: rgba(251,248,244,.25); stroke-width: .7; }
+.topbar .wx__rose--3 .wx__head { fill: #FBF8F4; stroke: #1F3B57; stroke-width: .5; }
+.wx__needle { transform-box: view-box; }
+/* Oct 21 2026 option 2b (ACTIVE): rose dimmed so the bold cream arrow (wind FROM) reads clearly. */
+.topbar .wx__rose--2 .wx__pt-a { fill: rgba(251,248,244,.34); } .topbar .wx__rose--2 .wx__pt-b { fill: rgba(251,248,244,.16); }
+.topbar .wx__rose--2 .wx__ring--thin { stroke: rgba(251,248,244,.28); }
+.topbar .wx__arrow { fill: #FBF8F4; stroke: #1F3B57; stroke-width: .7; stroke-linejoin: round; paint-order: stroke; }
+.topbar .wx__arrow-tail { fill: rgba(251,248,244,.4); }
+.topbar .wx__rose--2 .wx__hub { fill: #1F3B57; stroke: #FBF8F4; stroke-width: .7; }
+.topbar .wx__rose--2 { width: 22px; height: 22px; }
+/* Matt Oct 21: needle in brand orange (explicit exception to the orange-only-on-Book-Now rule, for the wind arrow). */
+.topbar .wx__arrow { fill: #F15A24; }
+.topbar .wx__arrow-tail { fill: rgba(241,90,36,.45); }
+/* Oct 21 2026 (Matt): phone + email semibold to match weather text. */
+.topbar .container > a { font-weight: 600; }
+
+/* ---------- Oct 22 2026: weather pill on hero + trust/perks swap ---------- */
+.topbar--nowx .container { justify-content: center; }
+@media (min-width: 1024px) { .topbar--nowx .container { justify-content: flex-end; } }
+@media (max-width: 699px) { .topbar--nowx { display: none !important; } }
+.hero-wx { position: absolute; top: 12px; left: 12px; z-index: 4; pointer-events: none; }
+@media (min-width: 700px) { .hero-wx { top: 18px; left: var(--gutter, 24px); } }
+.wx--hero { gap: 6px; padding: 5px 11px; border-radius: 999px; background: rgba(31,59,87,.62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  color: #FBF8F4; font-size: .74rem; font-weight: 600; letter-spacing: .01em; line-height: 1.2; box-shadow: 0 1px 6px rgba(0,0,0,.18); }
+.wx--hero .wx__lbl { font-weight: 500; opacity: .9; }
+.wx--hero .wx__dot { opacity: .6; }
+.wx--hero .wx__arr { width: 13px; height: 13px; flex: none; fill: #FBF8F4; transition: transform .8s ease-out; }
+@media (min-width: 700px) { .wx--hero { font-size: .8rem; padding: 6px 13px; } .wx--hero .wx__arr { width: 14px; height: 14px; } }
+@media (prefers-reduced-motion: reduce) { .wx--hero .wx__arr { transition: none; } }
+.hero__points--trust a { color: #fff; text-decoration: none; }
+.hero__points--trust a:hover { text-decoration: underline; }
+.hero__points--trust li { font-weight: 700; font-size: .93rem; }
+.hero__points--trust svg { color: #FBF8F4; }
+.trust--perks .trust__offer { grid-column: auto; }
+@media (max-width: 899px) { .trust--perks li:only-child, .trust--perks ul > li:nth-child(3):last-child { grid-column: 1 / -1; } }
+.home-hero .hero__points--trust svg { color: #FBF8F4; opacity: 1; }
+.trust--perks svg { color: #9DB6CC; opacity: 1; } /* lighter slate; #3E6383 is ~1.6:1 on navy */
+
+/* Oct 23 2026: TA Travelers' Choice folded into rating line (Option A) */
+.home-hero .hero__points--trust li.ta-line { align-items: center; }
+.home-hero .hero__points--trust .ta-owl { width: 22px; height: 28px; flex: none; filter: drop-shadow(0 1px 3px rgba(0,0,0,.3)); }
+.ta-line a { display: block; }
+.ta-line .ta-sub { display: block; font-size: .8rem; font-weight: 600; color: rgba(255,255,255,.88); margin-top: 1px; }
+.ta-line .ta-sub::before { content: none !important; }
+.home-hero .hero__points--trust .ta-sm,.home-hero .hero__points--trust .nps-ah{width:17px;height:22px;flex:none;margin:0 1px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.home-hero .hero__points--trust li.ta-line{gap:9px}.ta-rank{white-space:nowrap}
+.home-hero .hero__points--trust .boat-ic{width:36px;height:12.4px;flex:none;align-self:center;margin-left:-2px;margin-right:-3px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.home-hero .hero__points--trust .boat-ic{margin-left:-12px;margin-right:-5px}
+
+/* Dec 3, 2026: "Cruise Ships" added to the desktop nav. Keep the bar on one line
+   at the widths where the full nav is visible (1100px+). */
+@media (min-width: 1100px) {
+  .site-header .container { max-width: none; gap: 12px; }
+  .site-header .nav > ul { flex-wrap: nowrap; gap: 10px; }
+  .site-header .nav > ul > li { flex: none; }
+  .site-header .nav a, .site-header .nav summary {
+    white-space: nowrap;
+    min-width: 0;
+    font-size: .80rem;
+    letter-spacing: .01em;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1279px) {
+  :root { --logo-h: 66px; --header-h: 122px; }
+  .site-header .container { gap: 8px; }
+  .site-header .nav > ul { gap: 8px; }
+  .site-header .nav a, .site-header .nav summary { font-size: .76rem; }
+}
+@media (min-width: 1280px) and (max-width: 1439px) {
+  :root { --logo-h: 84px; --header-h: 140px; }
+  .site-header .nav > ul { gap: 12px; }
+  .site-header .nav a, .site-header .nav summary { font-size: .84rem; }
+}
+@media (min-width: 1440px) {
+  :root { --logo-h: 100px; --header-h: 156px; }
+  .site-header .nav > ul { gap: 16px; }
+  .site-header .nav a, .site-header .nav summary { font-size: .88rem; letter-spacing: .02em; }
+}
+
+/* Dec 3, 2026: crisp type on the trust strip and tour cards.
+   "Book online" / "Instant confirmation" was Outfit at 13.12px with <strong>
+   computing to font-weight 900, which looked soft/muddy on navy. Tour card
+   titles and prices used fractional rem sizes (20.8px / 21.6px). */
+.trust li {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  font-synthesis: none;
+}
+.trust li strong,
+.trust strong {
+  font-weight: 700;
+}
+.tour-card__title { font-size: 21px; font-synthesis: none; }
+@media (min-width: 1180px) {
+  .tour-grid--4 .tour-card__title { font-size: 18px; }
+}
+.tour-card__price strong { font-size: 22px; font-synthesis: none; }

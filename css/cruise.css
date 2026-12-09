@@ -1,0 +1,119 @@
+/* =====================================================================
+   cruise.css: /cruise-ship-excursions/ only. Depends on css/csa.css
+   (header, footer, page hero, crumbs, cards + swipe row, discounts,
+   FAQ, contact, phone bar).
+   ===================================================================== */
+
+/* ---------- Hero ---------- */
+.cr-hero__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+@media (max-width: 899px) {
+  .cr-hero { min-height: 480px; }
+  .cr-hero .hero__inner { padding-top: 120px; padding-bottom: 20px; }
+  .cr-hero .hero__facts li:nth-child(1) { display: none; }
+  .cr-hero__cta .btn--ghost { display: none; }
+  .cr-hero__cta .btn { width: 100%; }
+}
+@media (min-width: 900px) {
+  .cr-hero h1 { max-width: none; }
+  .cr-hero::after { background: linear-gradient(90deg, rgba(31,59,87,.97) 0%, rgba(31,59,87,.95) 52%, rgba(31,59,87,.8) 64%, rgba(31,59,87,.2) 82%, rgba(31,59,87,0) 100%), linear-gradient(0deg, rgba(31,59,87,.35), rgba(31,59,87,0) 40%); }
+}
+
+/* ---------- Plan your ship day ---------- */
+.cr-plan { padding-top: 16px; }
+@media (min-width: 900px) { .cr-plan { padding-top: 30px; } }
+.cr-plan .container { display: grid; gap: 18px; }
+@media (min-width: 1000px) { .cr-plan .container { grid-template-columns: 1.15fr 1fr; column-gap: 48px; } .cr-plan .crumbs, .cr-plan h2 { grid-column: 1 / -1; } }
+.cr-plan h2 { margin: 0; }
+.cr-steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; gap: 14px; }
+.cr-steps li { counter-increment: s; position: relative; padding-left: 46px; color: var(--ink-2); line-height: 1.5; }
+.cr-steps li strong { display: block; color: var(--navy); }
+.cr-steps li p { margin: 0; }
+.cr-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--orange-600); color: #fff; font-weight: 800; display: grid; place-items: center; }
+.cr-day { background: var(--sand); border-radius: var(--radius); padding: 16px 18px; border-left: 5px solid var(--sea); }
+.cr-day h3 { margin: 0 0 10px; font-size: 1.02rem; }
+.cr-day__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cr-day__list li { display: grid; grid-template-columns: 84px 1fr; gap: 10px; font-size: .92rem; color: var(--ink); }
+.cr-day__list span { font-weight: 800; color: var(--navy); }
+.cr-day__note { margin: 10px 0 0; font-size: .8rem; color: var(--ink-2); }
+
+/* ---------- Which trips fit ---------- */
+.fit { list-style: none; margin: 0 auto; padding: 0; max-width: 1080px; display: grid; gap: 12px; }
+@media (min-width: 900px) { .fit { grid-template-columns: 1fr 1fr; gap: 16px; } }
+.fit__row { background: #fff; border-radius: var(--radius); border: 1px solid var(--line); border-left: 5px solid #1F8A4C; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow); }
+.fit__row--maybe { border-left-color: #B7791F; }
+.fit__row--no { border-left-color: #3E6383; box-shadow: none; background: rgba(255,255,255,.6); }
+.fit__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.fit__head h3 { margin: 0; font-size: 1.05rem; line-height: 1.25; }
+.fit__head h3 a { color: var(--navy); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.fit__head h3 a:hover { text-decoration: underline; }
+.fit__tag { flex: none; font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; background: #E3F4EA; color: #17663A; }
+.fit__row--maybe .fit__tag { background: #FBF8F4; color: #7A4E0E; }
+.fit__row--no .fit__tag { background: var(--navy-100); color: var(--ink-2); }
+.fit__times { margin: 0; display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; }
+.fit__times div { min-width: 0; }
+.fit__times dt { font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.fit__times dd { margin: 0; font-weight: 800; color: var(--navy); font-size: .92rem; }
+.fit__row--no .fit__times { display: none; }
+.fit__row p { margin: 0; color: var(--ink-2); font-size: .9rem; line-height: 1.5; }
+.fit__cta { display: flex; gap: 8px; margin-top: auto; }
+.fit__cta .btn { flex: 1; }
+.cr-fit .discounts { margin-top: 18px; }
+
+/* ---------- Why ---------- */
+.cr-why__grid { list-style: none; margin: 0 auto 26px; padding: 0; max-width: 1080px; display: grid; gap: 14px; }
+@media (min-width: 900px) { .cr-why__grid { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
+.cr-why__grid h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.cr-why__grid p { margin: 0; color: var(--ink-2); font-size: .94rem; }
+
+/* ---------- Reviews line (same look as the sunset hub / tour pages) ---------- */
+.rline { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; text-align: center; }
+.rline img { width: 52px; height: auto; }
+.rline__score { margin: 0; color: var(--navy); font-weight: 700; font-size: .95rem; }
+.rline__score strong { font-size: 1.6rem; font-weight: 800; margin-right: 6px; vertical-align: -2px; }
+.rline__stars { color: #00AA6C; letter-spacing: 2px; margin-right: 4px; }
+.rline__link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.rq-row { display: grid; gap: 12px; margin: 16px auto 0; max-width: 980px; }
+@media (min-width: 900px) { .rq-row { grid-template-columns: 1fr 1fr; gap: 20px; } }
+.rq { margin: 0; background: #fff; border-radius: var(--radius); padding: 16px 18px; }
+.rq blockquote { margin: 0 0 8px; color: var(--ink); font-size: .95rem; line-height: 1.55; }
+.rq figcaption { font-size: .8rem; font-weight: 700; color: var(--navy); }
+
+/* Phone booking bar: stacked label + From price */
+.mbar .btn--primary { flex-direction: column; gap: 0; line-height: 1.1; }
+.mbar .btn--primary small { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: none; opacity: .92; }
+@media (max-width: 699px) {
+  .cr-fit .section-head p { display: none; }
+}
+
+/* ---------- Cruise ship schedule (Oct 8, 2026; tools/cruise_schedule_section.py) ---------- */
+.cr-ships { padding-top: 8px; }
+@media (min-width: 700px) { .cr-ships { padding-top: 16px; } }
+.ships__months { display: grid; gap: 18px; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 900px) { .ships__months { grid-template-columns: 1fr 1fr; gap: 20px 28px; align-items: start; } }
+.ships__month h3 { margin: 0 0 8px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.ships__list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; overflow: hidden; }
+.ship-day { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; padding: 10px 12px; }
+.ship-day + .ship-day { border-top: 1px solid var(--line); }
+.ship-day__date { display: grid; justify-items: center; line-height: 1.05; color: var(--navy); }
+.ship-day__date span { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2); }
+.ship-day__date strong { font-size: 1.3rem; font-weight: 800; }
+.ship-day__info { display: grid; gap: 6px; min-width: 0; }
+.ship-day__ship { display: grid; line-height: 1.3; }
+.ship-day__ship strong { color: var(--navy); font-size: .92rem; }
+.ship-day__ship > span { color: var(--ink-2); font-size: .8rem; }
+.ship-day .nw { white-space: nowrap; }
+.ship-day__book { font-size: .78rem; font-weight: 700; line-height: 1.2; color: var(--orange-600); text-decoration: none; text-align: center; padding: 8px 2px; }
+.ship-day__book span { display: block; }
+.ship-day__book:hover, .ship-day__book:focus-visible { text-decoration: underline; }
+@media (min-width: 900px) { .ship-day__book span { display: inline; } .ship-day__book { white-space: nowrap; } }
+.ships__more { display: block; margin: 14px auto 0; }
+.ships__empty { text-align: center; color: var(--ink-2); margin: 0; }
+.ships__note { max-width: 1000px; margin: 16px auto 0; font-size: .8rem; color: var(--ink-2); text-align: center; }
+@media (max-width: 899px) {
+  .ships.is-collapsed .ship-day.is-more { display: none; }
+  .ships.is-collapsed .ships__month:not(:has(.ship-day:not(.is-more))) { display: none; }
+}
+@media (min-width: 900px) {
+  .ships.is-collapsed .ship-day.is-more-d { display: none; }
+  .ships.is-collapsed .ships__month:not(:has(.ship-day:not(.is-more-d))) { display: none; }
+}

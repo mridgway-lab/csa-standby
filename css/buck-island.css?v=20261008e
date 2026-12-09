@@ -1,0 +1,73 @@
+/* =====================================================================
+   buck-island.css: /buck-island-tours/ only. Depends on css/csa.css
+   (header, footer, page hero, crumbs, jump links, cards + swipe row,
+   checklist, discounts, FAQ, reviews, bar).
+   ===================================================================== */
+
+/* ---------- Intro ---------- */
+.bi-intro .container { max-width: 860px; }
+.bi-lead { font-size: 1.05rem; }
+.bi-intro .readmore > summary { color: var(--orange-700); }
+
+/* Group tours: now the standard 5-card swipe row from csa.css (step 6); the old two-card grid was removed. */
+
+/* Why (3 items): moved to css/csa.css section 18 so the Private Charters hub can share it. */
+
+/* ---------- Monument ---------- */
+.bi-monument { display: grid; gap: 22px; align-items: center; }
+@media (min-width: 900px) { .bi-monument { grid-template-columns: 1fr 1fr; gap: 56px; } }
+.bi-monument__media img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+.bi-monument p { color: rgba(255,255,255,.9); }
+.facts { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; }
+.facts li { position: relative; padding-left: 18px; color: rgba(255,255,255,.9); font-size: .95rem; }
+.facts li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+.facts strong { color: #fff; }
+.bi-monument .src { font-size: .8rem; margin: 10px 0 0; }
+.bi-monument .src a { color: #FBF8F4; display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ---------- See & do ---------- */
+.bi-see { display: grid; gap: 22px; align-items: center; }
+@media (min-width: 900px) { .bi-see { grid-template-columns: 1.1fr 1fr; gap: 56px; } }
+.bi-see__media img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+@media (max-width: 699px) { .bi-see__media { display: none; } }
+
+/* ---------- Getting there ---------- */
+.there { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 700px) { .there { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .there { grid-template-columns: repeat(4, 1fr); } }
+.there li { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; border-top: 4px solid var(--orange); }
+.there strong { display: block; color: var(--navy); font-size: 1rem; margin-bottom: 4px; }
+.there span { color: var(--ink-2); font-size: .92rem; line-height: 1.5; display: block; }
+.there a { font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0 -10px; }
+
+/* ---------- Phone compaction ---------- */
+@media (max-width: 699px) {
+  .bi-monument__media { display: none; }
+  .there li { padding: 12px 14px; }
+  .bi-monument .eyebrow, #group .eyebrow, #private .eyebrow { display: none; }
+  .section-head p { display: none; }
+}
+
+/* Snorkel photo set in "What You'll See": guests snorkeling (tall) + hawksbill selfie + stingray. Stacked on phones. */
+.bi-photos { display: grid; gap: 14px; margin-top: 34px; }
+.bi-photos figure { margin: 0; }
+.bi-photos picture { display: block; height: 100%; }
+.bi-photos img { display: block; width: 100%; height: auto; border-radius: var(--radius, 14px); }
+@media (min-width: 900px) {
+  .bi-photos { grid-template-columns: .96fr 1fr; grid-template-rows: auto auto; }
+  .bi-photos__snorkel { grid-row: 1 / span 2; }
+  .bi-photos__snorkel img { height: 100%; object-fit: cover; }
+  .bi-photos__turtle img { aspect-ratio: 4 / 3; object-fit: cover; }
+  .bi-photos__ray img { aspect-ratio: 2 / 1; object-fit: cover; object-position: 60% 50%; }
+}
+
+/* Repeat-guest offer strip (Oct 9 2026): under the hero, above the tour cards */
+.offer-strip { background: var(--navy); color: #fff; padding: 12px 0; text-align: center; }
+.offer-strip .container { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 4px 12px; }
+.offer-strip__text { margin: 0; font-size: 1rem; line-height: 1.4; }
+.offer-terms { font-size: .92rem; }
+.offer-terms > summary { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; list-style: none; cursor: pointer; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.offer-terms > summary::-webkit-details-marker { display: none; }
+.offer-terms[open] { flex-basis: 100%; }
+.offer-terms p { margin: 0 auto 4px; max-width: 46rem; font-size: .9rem; color: #fff; opacity: .92; }
+.offer-strip .offer-terms > summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="HPtqLZn-asnhMlgcD3MtgoXxjVI_QwgRg81t-1QH5KM" />
+<meta name="google-site-verification" content="F3DL-iFVPw9u0iXadf9IcPBeJWrb8PBL05UiF3Q-Bs8" />
+<meta name="p:domain_verify" content="319870339a9e4ad0b3a26fce3895d76d"/>
+<!-- Analytics: GA4 only on this light page (same G-590CBN7FT6 and host rules as the rest of the site: production hosts only,
+     or ?csa_analytics=1 in debug mode). Button taps send a review_click event (review_site = google | tripadvisor). -->
+<script>
+(function(w,d,l){
+  var prod=/(^|\.)caribbeanseaadventures\.com$/.test(l.hostname), test=/[?&]csa_analytics=1(&|$)/.test(l.search);
+  if(!prod&&!test)return;
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(){w.dataLayer.push(arguments);};
+  var cfg={}; if(test&&!prod)cfg.debug_mode=true;
+  w.gtag('js',new Date()); w.gtag('config','G-590CBN7FT6',cfg);
+  var s=d.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-590CBN7FT6'; d.head.appendChild(s);
+  d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-review]');
+    if(a)w.gtag('event','review_click',{review_site:a.getAttribute('data-review'),transport_type:'beacon'});});
+})(window,document,location);
+</script>
+<script src="/csa-standby/js/csa-track.js?v=20261116a" defer></script>
+<title>Leave a Review | Caribbean Sea Adventures</title>
+<meta name="description" content="Thanks for sailing with Caribbean Sea Adventures in St. Croix. Tell us how your trip went with a review on Google or Tripadvisor.">
+<link rel="canonical" href="https://caribbeanseaadventures.com/review/">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1F3B57">
+<link rel="icon" href="../assets/brand/csa-favicon-2026-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/brand/csa-site-icon-2026.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/csa-site-icon-2026-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/csa-standby/apple-touch-icon.png">
+<link rel="preload" href="/csa-standby/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/csa-standby/assets/fonts/librecaslon-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Outfit"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(/csa-standby/assets/fonts/outfit-latin.woff2) format("woff2"); }
+@font-face { font-family: "Libre Caslon Text"; font-style: normal; font-weight: 700; font-display: swap; src: url(/csa-standby/assets/fonts/librecaslon-700-latin.woff2) format("woff2"); }
+:root { --navy: #1F3B57; --slate: #3E6383; --ink: #1F3B57; --sand: #FBF8F4; --line: #E4E1DA; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: var(--sand); color: var(--ink);
+       font-family: Outfit, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.rv-hdr { background: var(--navy); padding: 14px 20px; padding-top: max(14px, env(safe-area-inset-top)); text-align: center; }
+.rv-hdr img { display: inline-block; width: 210px; height: auto; vertical-align: middle; }
+main { flex: 1; width: 100%; max-width: 460px; margin: 0 auto; padding: 36px 20px 32px; text-align: center; }
+h1 { margin: 0; color: var(--navy); font-family: "Libre Caslon Text", Georgia, serif; font-weight: 700; font-size: 1.85rem; line-height: 1.2; }
+.rv-lead { margin: 14px auto 26px; max-width: 24em; font-size: 1.06rem; font-weight: 500; }
+.rv-btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 60px; margin: 0 0 14px; padding: 14px 18px;
+          border-radius: 14px; font-weight: 600; font-size: 1.15rem; line-height: 1.2; text-decoration: none; -webkit-tap-highlight-color: transparent;
+          transition: transform .08s ease, box-shadow .15s ease, background-color .15s ease; }
+.rv-btn svg { width: 22px; height: 22px; flex: none; fill: currentColor; }
+.rv-btn:active { transform: scale(.985); }
+.rv-btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.rv-btn--primary { background: var(--navy); color: #FBF8F4; border: 2px solid var(--navy); box-shadow: 0 6px 16px rgba(31, 59, 87, .25); }
+.rv-btn--primary:hover { background: var(--slate); border-color: var(--slate); }
+.rv-btn--outline { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+.rv-btn--outline:hover { background: var(--navy); color: #FBF8F4; }
+.rv-note { margin: 22px auto 0; max-width: 26em; font-size: .9rem; color: var(--slate); }
+.rv-note a { color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.rv-ftr { padding: 18px 20px; padding-bottom: max(18px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #FBF8F4;
+          text-align: center; font-size: .8rem; line-height: 1.5; color: var(--slate); }
+.rv-ftr a { color: var(--navy); font-weight: 700; text-decoration: none; }
+@media (min-width: 700px) { main { padding-top: 64px; } h1 { font-size: 2.2rem; } .rv-hdr img { width: 262px; } }
+</style>
+<script src="/csa-standby/js/csa-weather.js?v=20261022hs1" defer></script>
+<style>.wx-static{position:relative;max-width:1200px;margin:0 auto;padding:12px var(--gutter,24px) 0}.wx-static .hero-wx{position:static}</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "LocalBusiness",
+        "TravelAgency"
+      ],
+      "@id": "https://caribbeanseaadventures.com/#localbusiness",
+      "name": "Caribbean Sea Adventures",
+      "legalName": "DTRT Enterprises, LLC",
+      "url": "https://caribbeanseaadventures.com/",
+      "description": "Buck Island snorkel tours, sailing trips, sunset cruises and private boat charters from St. Croix, U.S. Virgin Islands. Authorized concessioner of the National Park Service at Buck Island Reef National Monument. Taking guests to Buck Island since the 1970s; run by the Ridgway family since 2015.",
+      "telephone": "+1-340-773-2628",
+      "email": "info@caribbeanseaadventures.com",
+      "image": "https://caribbeanseaadventures.com/assets/og/tile1-celebration.jpg",
+      "logo": "https://caribbeanseaadventures.com/assets/brand/csa-logo-2026-navy-600.png",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1102 King St Suite 12",
+        "addressLocality": "Christiansted",
+        "addressRegion": "VI",
+        "postalCode": "00820",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        {
+          "@type": "TouristAttraction",
+          "name": "Buck Island Reef National Monument"
+        }
+      ],
+      "sameAs": [
+        "https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html",
+        "https://www.facebook.com/buckisland",
+        "https://www.instagram.com/caribbeanseaadventures/",
+        "https://twitter.com/caribbeanseaadv",
+        "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+        "https://www.youtube.com/@csa-n5m"
+      ],
+      "award": "Tripadvisor Travelers' Choice 2026",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.7474256,
+        "longitude": -64.7038567
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+      "employee": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Matt Ridgway",
+        "honorificPrefix": "Capt",
+        "jobTitle": "Owner & Captain",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "currenciesAccepted": "USD"
+    }
+  ]
+}
+</script>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+<header class="rv-hdr">
+  <a href="/csa-standby/" aria-label="Caribbean Sea Adventures home"><img src="../assets/brand/csa-logo-2026-cream-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures" loading="lazy" decoding="async"></a>
+</header>
+<main>
+<div class="wx-static"><div class="hero-wx"><span class="wx wx--hero" id="csa-wx" data-mode="hero" role="status" aria-label="Current weather in St. Croix"></span></div></div>
+  <h1>Thanks for sailing with us!</h1>
+  <p class="rv-lead">We&rsquo;d love to hear how your trip went. Pick whichever site you use:</p>
+  <a class="rv-btn rv-btn--primary" data-review="google" href="https://search.google.com/local/writereview?placeid=ChIJp_FThO21GowRapLtg-1rsUQ" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg>Review us on Google</a>
+  <a class="rv-btn rv-btn--outline" data-review="tripadvisor" href="https://www.tripadvisor.com/UserReviewEdit-g147402-d2303654.html" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg>Review us on Tripadvisor</a>
+  <p class="rv-note">Questions or feedback for the crew? Call <a href="tel:+13407732628">(340) 773-2628</a> or email <a href="mailto:info@caribbeanseaadventures.com">info@caribbeanseaadventures.com</a>.</p>
+</main>
+<footer class="rv-ftr">
+  <a href="/csa-standby/">Caribbean Sea Adventures</a><br>
+  1102 King St Suite 12<br>
+  Christiansted, St. Croix, USVI 00820
+</footer>
+</body>
+</html>

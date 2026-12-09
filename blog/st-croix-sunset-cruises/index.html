@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="HPtqLZn-asnhMlgcD3MtgoXxjVI_QwgRg81t-1QH5KM" />
+<meta name="google-site-verification" content="F3DL-iFVPw9u0iXadf9IcPBeJWrb8PBL05UiF3Q-Bs8" />
+<meta name="p:domain_verify" content="319870339a9e4ad0b3a26fce3895d76d"/>
+<!-- Analytics (deferred, Oct 8 2026): same IDs as the old WordPress site (GA4 G-590CBN7FT6 (GTM-W84GGX3 removed Oct 20: empty container), Hotjar 1232821,
+     Meta Pixel 1870667922991027; legacy UA dropped). Runs only on caribbeanseaadventures.com (and www). Staging (*.pages.dev),
+     local previews and other hosts load nothing, unless the URL has ?csa_analytics=1 (then GA4 runs in debug_mode, plus GTM and
+     Hotjar; the Meta Pixel stays off). The gtag / dataLayer / hj / fbq queues are created right away, so every visitor still gets
+     one GA4 page_view (one config call) and the Pixel PageView + ViewContent; the vendor scripts themselves load on the first
+     interaction, or after window load + first frame + browser idle (at most ~3.5 s later), so they stay off the critical path. -->
+<script>
+(function(w,d,l){
+  var prod=/(^|\.)caribbeanseaadventures\.com$/.test(l.hostname), test=/[?&]csa_analytics=1(&|$)/.test(l.search);
+  if(!prod&&!test)return;
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(){w.dataLayer.push(arguments);};
+  var cfg={linker:{domains:['xola.app','xola.com']}}; if(test&&!prod)cfg.debug_mode=true;
+  w.gtag('js',new Date()); w.gtag('config','G-590CBN7FT6',cfg);
+  w.hj=w.hj||function(){(w.hj.q=w.hj.q||[]).push(arguments);}; w._hjSettings={hjid:1232821,hjsv:6};
+  if(prod){ /* Meta Pixel queue: same base code and events as the old site (init, PageView, ViewContent) */
+    if(!w.fbq){var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments);};
+      if(!w._fbq)w._fbq=n; n.push=n; n.loaded=!0; n.version='2.0'; n.queue=[];}
+    w.fbq('init','1870667922991027'); w.fbq('track','PageView'); w.fbq('track','ViewContent');
+  }
+  var started=0, mkt=0, ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function load(src){var s=d.createElement('script');s.async=true;s.src=src;d.head.appendChild(s);}
+  function boot(){ /* GA4 (gtag.js): unchanged schedule */
+    if(started)return; started=1;
+    ev.forEach(function(e){w.removeEventListener(e,boot,true);});
+    load('https://www.googletagmanager.com/gtag/js?id=G-590CBN7FT6');
+  }
+  function bootMkt(e){ /* Speed fix (staged Oct 21): Hotjar + Meta Pixel wait for the visitor's first scroll/tap/key/mousemove, or 4 s after load. fbq/hj calls made before then stay queued in the stubs above. */
+    if(mkt)return; if(e&&e.type==='scroll'&&e.target!==d&&e.target!==w)return; /* ignore carousel/inner scrolls */ mkt=1;
+    ev.forEach(function(e){w.removeEventListener(e,bootMkt,true);});
+    load('https://static.hotjar.com/c/hotjar-1232821.js?sv=6');
+    if(prod)load('https://connect.facebook.net/en_US/fbevents.js');
+  }
+  ev.forEach(function(e){w.addEventListener(e,boot,{capture:true,passive:true});w.addEventListener(e,bootMkt,{capture:true,passive:true});});
+  function idle(){(w.requestIdleCallback||function(f){return setTimeout(f,1);})(boot,{timeout:3500});}
+  function afterLoad(){requestAnimationFrame(function(){setTimeout(idle,0);}); setTimeout(bootMkt,4000);}
+  if(d.readyState==='complete')afterLoad(); else w.addEventListener('load',afterLoad);
+  setTimeout(boot,8000); setTimeout(bootMkt,12000);
+})(window,document,location);
+</script>
+<script src="/csa-standby/js/csa-track.js?v=20261116a" defer></script>
+<title>St. Croix Sunset Cruises: Which One Is Right for You? | CSA</title>
+<meta name="description" content="Compare St. Croix sunset cruises from Christiansted: Family Friendly Tuesdays, Adults Only Fridays and private sunsets from $750 per boat. Prices and tips.">
+<link rel="canonical" href="https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/">
+<meta name="theme-color" content="#272D7A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Caribbean Sea Adventures">
+<meta property="og:title" content="St. Croix Sunset Cruises: Which One Is Right for You? | CSA">
+<meta property="og:description" content="A family cruise, a Friday party or a private sail just for your group? How our St. Croix sunset cruises compare, what’s included and how to pick.">
+<meta property="og:url" content="https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/">
+<meta property="og:image" content="https://caribbeanseaadventures.com/assets/img/bl-sunset-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/brand/csa-favicon-2026-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/csa-standby/apple-touch-icon.png">
+<link rel="preload" href="/csa-standby/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/csa-standby/assets/fonts/librecaslon-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/csa.css?v=20261203blur">
+<link rel="stylesheet" href="../../css/info.css?v=20261023seo1">
+<link rel="stylesheet" href="../../css/blog.css?v=20261023seo1">
+<link rel="preload" as="image" imagesrcset="../../assets/img/bl-sunset-480.jpg 480w, ../../assets/img/bl-sunset-760.jpg 760w, ../../assets/img/bl-sunset-1200.jpg 1200w" imagesizes="(min-width: 1080px) 1000px, 100vw" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/#article",
+      "headline": "St. Croix Sunset Cruises: Family Friendly, Adults Only or Private?",
+      "name": "St. Croix Sunset Cruises: Which One Is Right for You?",
+      "description": "Compare St. Croix sunset cruises from Christiansted: Family Friendly Tuesdays, Adults Only Fridays and private sunsets from $750 per boat. Prices, drinks and tips.",
+      "image": [
+        "https://caribbeanseaadventures.com/assets/img/bl-sunset-og.jpg",
+        "https://caribbeanseaadventures.com/assets/img/bl-sunset-1200.jpg"
+      ],
+      "datePublished": "2026-10-01",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Capt Matt Ridgway",
+        "jobTitle": "Owner & Captain",
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "publisher": {
+        "@id": "https://caribbeanseaadventures.com/#localbusiness"
+      },
+      "mainEntityOfPage": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/",
+      "url": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/",
+      "articleSection": "Sunset & Sailing",
+      "keywords": "sunset cruise st croix",
+      "wordCount": 933,
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://caribbeanseaadventures.com/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://caribbeanseaadventures.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://caribbeanseaadventures.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sunset & Sailing",
+          "item": "https://caribbeanseaadventures.com/blog/category/sunset-sailing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "St. Croix Sunset Cruises: Which One Is Right for You?",
+          "item": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-sunset-cruises/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a sunset cruise in St. Croix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Family Friendly sunset cruise is $45 for Adults 18+, $35 for Young Adults 3–17 and free for Tiny Humans 0–2. The Adults Only sunset cruise is $45 per person. Private sunset charters are $750 per boat on Smooth Recovery or Wave Dancer, $850 on Inconceivable or Good Times, and $1500 on Celebration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can kids go on a sunset cruise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on the Family Friendly cruise on Tuesdays. Young Adults 3–17 are $35 and Tiny Humans 0–2 ride free. The Friday cruise is adults only, and a private sunset can be just your family (Wave Dancer is boarded by ladder, so it isn’t recommended for very young children)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is dinner included on the sunset cruise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Water and one complimentary rum punch for adults are included on both public sunset cruises, and the bar is cash. On a private sunset you can bring your own food."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What time does the sunset cruise leave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Departure time follows the sunset, so it changes through the year. Pick a date on the booking calendar to see the exact time, and arrive 15 minutes early."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script>
+/* Speed fix 2026-11-24: load Xola checkout.js on first Book Now hover/touch/focus, or after idle (5s). Every Book Now already has a working hosted-checkout href if the script is not ready. */
+(function(d){var done=0;function load(){if(done)return;done=1;["pointerover","touchstart","focusin"].forEach(function(e){d.removeEventListener(e,on,true)});var s=d.createElement("script");s.src="https://xola.com/checkout.js";s.defer=true;d.head.appendChild(s)}function on(e){var t=e.target;if(t&&t.closest&&t.closest(".xola-checkout"))load()}["pointerover","touchstart","focusin"].forEach(function(e){d.addEventListener(e,on,true)});function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1)})(load,{timeout:5000})}if(d.readyState==="complete")idle();else window.addEventListener("load",idle)})(document);
+</script>
+<link rel="stylesheet" href="../../css/brand.css?v=20261203blur">
+<script src="/csa-standby/js/csa-weather.js?v=20261022hs1" defer></script>
+<style>.wx-static{position:relative;max-width:1200px;margin:0 auto;padding:12px var(--gutter,24px) 0}.wx-static .hero-wx{position:static}</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "LocalBusiness",
+        "TravelAgency"
+      ],
+      "@id": "https://caribbeanseaadventures.com/#localbusiness",
+      "name": "Caribbean Sea Adventures",
+      "legalName": "DTRT Enterprises, LLC",
+      "url": "https://caribbeanseaadventures.com/",
+      "description": "Buck Island snorkel tours, sailing trips, sunset cruises and private boat charters from St. Croix, U.S. Virgin Islands. Authorized concessioner of the National Park Service at Buck Island Reef National Monument. Taking guests to Buck Island since the 1970s; run by the Ridgway family since 2015.",
+      "telephone": "+1-340-773-2628",
+      "email": "info@caribbeanseaadventures.com",
+      "image": "https://caribbeanseaadventures.com/assets/og/tile1-celebration.jpg",
+      "logo": "https://caribbeanseaadventures.com/assets/brand/csa-logo-2026-navy-600.png",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1102 King St Suite 12",
+        "addressLocality": "Christiansted",
+        "addressRegion": "VI",
+        "postalCode": "00820",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        {
+          "@type": "TouristAttraction",
+          "name": "Buck Island Reef National Monument"
+        }
+      ],
+      "sameAs": [
+        "https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html",
+        "https://www.facebook.com/buckisland",
+        "https://www.instagram.com/caribbeanseaadventures/",
+        "https://twitter.com/caribbeanseaadv",
+        "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+        "https://www.youtube.com/@csa-n5m"
+      ],
+      "award": "Tripadvisor Travelers' Choice 2026",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.7474256,
+        "longitude": -64.7038567
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+      "employee": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Matt Ridgway",
+        "honorificPrefix": "Capt",
+        "jobTitle": "Owner & Captain",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "currenciesAccepted": "USD"
+    }
+  ]
+}
+</script>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 3.6 2.1-.8 1.3L11 13V7h2v5.6z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="currentColor" d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4zm-1.5 15.5-4-4 1.4-1.4 2.6 2.6 6.1-6.1 1.4 1.4-7.5 7.5z"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path fill="currentColor" d="M20 21c-1.4 0-2.8-.5-4-1.3a7 7 0 0 1-8 0A6.9 6.9 0 0 1 4 21H2v2h2c1.4 0 2.7-.3 4-1a8.7 8.7 0 0 0 8 0c1.3.7 2.6 1 4 1h2v-2h-2zM3.9 19H4c1.6 0 3-.9 4-2 1 1.1 2.4 2 4 2s3-.9 4-2c1 1.1 2.4 2 4 2h.1l1.9-6.7c.1-.3 0-.6-.1-.8-.2-.2-.4-.4-.7-.4L20 11V6c0-1.1-.9-2-2-2h-3V1H9v3H6a2 2 0 0 0-2 2v5l-1.3.4c-.3.1-.5.2-.6.5-.1.2-.2.5-.1.7L3.9 19zM6 6h12v4.3L12 8.4 6 10.3V6z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 9V7c0-.9.6-1 1-1h3V2h-4c-3.3 0-4 2.5-4 4v3H7v4h3v9h4v-9h3.4l.6-4h-4z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.8c-.1-1.6-.4-3-1.6-4.1-1.2-1.2-2.6-1.5-4.1-1.6C14.6 2 9.4 2 7.8 2.1c-1.6.1-3 .4-4.1 1.6C2.5 4.8 2.2 6.2 2.1 7.8 2 9.4 2 14.6 2.1 16.2c.1 1.6.4 3 1.6 4.1 1.2 1.2 2.6 1.5 4.1 1.6 1.6.1 6.8.1 8.4 0 1.6-.1 3-.4 4.1-1.6 1.2-1.2 1.5-2.6 1.6-4.1.1-1.6.1-6.8 0-8.4zm-2.1 10.3a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.1 4.4C7.4 3.9 10.5 4 12 4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9.1L.5 2h7l4.8 6.4L17.8 2zm-1.2 18h1.9L6.5 3.9h-2L16.6 20z"/></symbol>
+  <symbol id="i-ta" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.5c-2.6 0-5.1.7-7.2 2.1H1l1.7 1.9a5 5 0 1 0 6.9 7.2L12 19.3l2.4-2.6a5 5 0 1 0 6.9-7.2L23 7.6h-3.8A13 13 0 0 0 12 5.5zm-5.9 3.9a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zm11.8 0a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zM12 7.3c1.4 0 2.8.3 4 .8a5 5 0 0 0-4 4.9 5 5 0 0 0-4-4.9c1.2-.5 2.6-.8 4-.8zm-5.9 3.9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11.8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path fill="currentColor" d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a2 2 0 0 0-2 2v2h20V9a2 2 0 0 0-2-2zM9 7a1 1 0 1 1 1-1v1H9zm6 0h-1V6a1 1 0 1 1 1 1zM3 13v7a2 2 0 0 0 2 2h6v-9H3zm10 9h6a2 2 0 0 0 2-2v-7h-8v9z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar topbar--nowx">
+  <div class="container">
+    <a href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>(340) 773-2628</a>
+    <a href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>info@caribbeanseaadventures.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/csa-standby/" aria-label="Caribbean Sea Adventures home">
+      <img src="../../assets/brand/csa-logo-2026-navy-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures">
+    </a>
+    <a class="hdr-tc" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor Travelers&rsquo; Choice 2026 &mdash; read our reviews"><img src="../../assets/brand/ta-tc-2026-header-roundel-wordmark-white.png" width="86" height="113" alt="Tripadvisor Travelers&rsquo; Choice 2026"><span class="hdr-tc__txt" aria-hidden="true"><span>Travelers&rsquo;</span><span>Choice</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+        <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+        <li><a href="/csa-standby/sunset-charters/">Sunset</a></li>
+        <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ships</a></li>
+        <li><details><summary>Parasail / Fishing</summary>
+          <ul>
+            <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+            <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+            <li><a href="/csa-standby/tour/sport-fishing/">Sport Fishing</a></li>
+            <li><a href="/csa-standby/tour/spear-fishing/">Spear Fishing</a></li>
+          </ul></details></li>
+        <li><a href="/csa-standby/blog/">Blog</a></li>
+        <li><a href="/csa-standby/contact-us/">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="header-call" href="tel:+13407732628" aria-label="Call (340) 773-2628"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+    <a class="btn btn--primary" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Us</a>
+    <details class="mmenu">
+      <summary aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></summary>
+      <div class="mmenu__panel">
+        <ul>
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Sails &amp; Cruises</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog &amp; Travel Guides</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact</a></li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (340) 773-2628</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+<div class="wx-static"><div class="hero-wx"><span class="wx wx--hero" id="csa-wx" data-mode="hero" role="status" aria-label="Current weather in St. Croix"></span></div></div>
+<header class="bhead bhead--post" aria-labelledby="post-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/csa-standby/">Home</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/">Blog</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/category/sunset-sailing/">Sunset & Sailing</a><span aria-hidden="true">/</span><span aria-current="page">St. Croix Sunset Cruises: Which One Is Right for You?</span></nav>
+    <a class="bcat" href="/csa-standby/blog/category/sunset-sailing/">Sunset & Sailing</a>
+    <h1 id="post-title">St. Croix Sunset Cruises: Family Friendly, Adults Only or Private?</h1>
+    <p class="bmeta"><span class="byline">By <a href="/csa-standby/about-us/">Capt Matt Ridgway</a>, owner &amp; captain</span><span>Updated <time datetime="2026-12-06">December 6, 2026</time></span><span>5 min read</span></p>
+  </div>
+</header>
+<figure class="bhero"><div class="bhero__in">
+  <picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-sunset-480.webp 480w, ../../assets/img/bl-sunset-760.webp 760w, ../../assets/img/bl-sunset-1200.webp 1200w" sizes="(min-width: 1080px) 1000px, 100vw"><img src="../../assets/img/bl-sunset-760.jpg" srcset="../../assets/img/bl-sunset-480.webp 480w, ../../assets/img/bl-sunset-640.webp 640w, ../../assets/img/bl-sunset-760.webp 760w, ../../assets/img/bl-sunset-960.webp 960w, ../../assets/img/bl-sunset-1200.webp 1200w" sizes="(min-width: 1080px) 1000px, 100vw" width="1200" height="675" fetchpriority="high" alt="Sunset over the water seen from the deck of Celebration off St. Croix"></picture>
+  <figcaption>Golden hour aboard Celebration.</figcaption>
+</div></figure>
+<article class="post">
+  <div class="container post__grid">
+    <div class="post__body">
+      <div class="ktk"><h2>Key takeaways</h2><ul><li>Both public sunset cruises are 2 hours aboard Celebration from the Christiansted Boardwalk: Family Friendly on Tuesdays, Adults Only on Fridays.</li><li>Family Friendly: Adults 18+ $45, Young Adults 3–17 $35, Tiny Humans 0–2 free. Adults Only: $45 per person.</li><li>Private sunsets are $750 per boat on Smooth Recovery or Wave Dancer, $850 on Inconceivable or Good Times, and $1500 on Celebration.</li><li>Departure time follows the sunset, so it changes through the year. Arrive 15 minutes early.</li></ul></div>
+      <nav class="toc toc--inline" aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#compare">St. Croix sunset cruises at a glance</a></li><li><a href="#family">The Family Friendly sunset cruise (Tuesdays)</a></li><li><a href="#adults">The Adults Only sunset cruise (Fridays)</a></li><li><a href="#included">What’s included on the public sunset cruises</a></li><li><a href="#private">Private sunset charters: your boat, your crew</a></li><li><a href="#choose">How to choose in 30 seconds</a></li><li><a href="#time">What time do sunset cruises leave?</a></li><li><a href="#bring">What to bring</a></li><li><a href="#tips">Tips for a great sunset cruise</a></li><li><a href="#cancel">Cancellation policy</a></li><li><a href="#special">Planning something special?</a></li></ol></nav>
+
+<p>There’s no better way to end a day in St. Croix than on the water as the sun goes down. We run two public sunset cruises a week from the Christiansted Boardwalk, plus private sunsets on five different boats. They’re very different experiences, so here’s how to choose.</p>
+
+<h2 id="compare">St. Croix sunset cruises at a glance</h2>
+<div class="tbl"><table>
+<thead><tr><th>Cruise</th><th>When</th><th>Price</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Family Friendly</td><td>Tuesdays, 2 hours</td><td>Adults 18+ $45 · Young Adults 3–17 $35 · Tiny Humans 0–2 free</td><td>Families, couples, a chill evening</td></tr>
+<tr><td>Adults Only</td><td>Fridays, 2 hours</td><td>$45 per person</td><td>Music, dancing and a party atmosphere</td></tr>
+<tr><td>Private sunset</td><td>Depends on the boat</td><td>$750 per boat ($1500 on Celebration)</td><td>Proposals, celebrations, just your group</td></tr>
+</tbody></table></div>
+<p>Senior and military discounts are available. Call for local rate: (340) 773-2628.</p>
+
+<h2 id="family">The Family Friendly sunset cruise (Tuesdays)</h2>
+<p>Our <a href="/csa-standby/sunset-charters/">Family Friendly sunset cruise</a> is a chill, non-party cruise for all ages, out toward Buck Island or along the coast aboard Celebration, our 41 ft power catamaran. It takes up to 28 guests, and adults get one complimentary rum punch. Kids are welcome: Young Adults 3–17 are $35 and Tiny Humans 0–2 ride free.</p>
+
+<h2 id="adults">The Adults Only sunset cruise (Fridays)</h2>
+<p>Kick off your shoes. The Friday cruise has loud music, dancing, one complimentary rum punch for adults and a cash bar with Leatherback beers. It’s $45 per person, with up to 28 guests. Online dates start November 6. From June to October it isn’t bookable online, so call us for dates.</p>
+<aside class="post-cta" aria-label="Trips mentioned in this guide">
+  <p class="post-cta__label">Trips mentioned in this guide</p>
+  <ul class="tour-grid tour-grid--2">
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/sunset-charters/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/card-sunset-480.webp 480w, ../../assets/img/card-sunset-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-sunset-800.jpg" srcset="../../assets/img/card-sunset-480.webp 480w, ../../assets/img/card-sunset-640.webp 640w, ../../assets/img/card-sunset-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="1000" loading="lazy" alt="Guests watching the sun set over the Caribbean on a St. Croix sunset cruise"></picture>
+          <span class="tour-card__price"><small>Adults</small><strong>$45</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/sunset-charters/">Sunset Cruises</a></h3>
+          <p class="tour-card__tag">2 hours &middot; Family Friendly or Adults Only</p>
+          <p class="tour-card__prices"><span class="nw">Family: Adults 18+ $45</span> &middot; <span class="nw">Young Adults 3&ndash;17 $35</span> &middot; <span class="nw">Tiny Humans 0&ndash;2 free</span> &middot; <span class="nw">Adults Only $45</span></p>
+          <p class="tour-card__desc">Two ways to end the day aboard Celebration: a chill family friendly cruise or an adults only cruise with music. Both include a complimentary rum punch for adults and a cash bar.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=6aa811aaf4850bb90f02b18e&amp;type=checkout" data-seller="563bd5c6ad217140548b4585" data-button-id="6aa811aaf4850bb90f02b18e">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/sunset-charters/">More Info<span class="sr-only"> about Sunset Cruises</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/st-croix-sunset-sail-private-cruise/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/sn-card-cel-480.webp 480w, ../../assets/img/sn-card-cel-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/sn-card-cel-800.jpg" srcset="../../assets/img/sn-card-cel-480.webp 480w, ../../assets/img/sn-card-cel-640.webp 640w, ../../assets/img/sn-card-cel-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="500" loading="lazy" alt="Friends toasting at sunset on a Celebration private sunset cruise"></picture>
+          <span class="tour-card__price"><small>From</small><strong>$1500</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/st-croix-sunset-sail-private-cruise/">Celebration&nbsp;&middot; Private Sunset</a></h3>
+          <p class="tour-card__tag">2 hours &middot; Up to 31 guests &middot; Christiansted</p>
+          <p class="tour-card__prices">$1500 per boat</p>
+          <p class="tour-card__desc">Our 41 ft luxury power catamaran with a bar and full bathroom, just for your party.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=615c7cc012c5a70df36edbb7" data-seller="563bd5c6ad217140548b4585" data-button-id="615c7cc012c5a70df36edbb7">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/st-croix-sunset-sail-private-cruise/">More Info<span class="sr-only"> about Celebration&nbsp;&middot; Private Sunset</span></a>
+          </div>
+        </div>
+      </li>
+  </ul>
+</aside>
+
+<h2 id="included">What’s included on the public sunset cruises</h2>
+<ul>
+<li>A U.S. Coast Guard licensed captain and crew</li>
+<li>National park fees</li>
+<li>Water, plus one complimentary rum punch for adults on both public sunset cruises</li>
+<li>Music and a picturesque view</li>
+</ul>
+<p><strong>Drinks:</strong> the bar is cash. Cocktails are $10, and beer and rum punch are $5. You can also prepay with $10 drink tokens when you book. There’s no dinner on the public cruises, so plan to eat before or after. Christiansted is right there.</p>
+
+<h2 id="private">Private sunset charters: your boat, your crew</h2>
+<p>For a proposal, an anniversary or just your own crew, a <a href="/csa-standby/private-charters/">private sunset</a> gives you the whole boat. Every price is for the boat, not per person:</p>
+<div class="tbl"><table>
+<thead><tr><th>Boat</th><th>Price</th><th>Details</th></tr></thead>
+<tbody>
+<tr><td><a href="/csa-standby/tour/buck-island-st-croix-private-sunset-cruise-smooth-recovery/">Smooth Recovery</a></td><td>$750</td><td>Fast Boston Whaler 320 Outrage, up to 12 guests, Mon–Sat · seasonal, unlimited rum punch and soft drinks</td></tr>
+<tr><td><a href="/csa-standby/tour/private-sunset-cruise-buck-island-st-croix/">Wave Dancer</a></td><td>$750</td><td>A true sail into the sunset on our 32 ft sailing catamaran, Wed, Thu &amp; Fri · seasonal, Green Cay Marina fuel dock</td></tr>
+<tr><td><a href="/csa-standby/tour/st-croix-buck-island-sunset-sail-inconceivable/">Inconceivable</a></td><td>$850</td><td>42 ft Leopard sailing catamaran, up to 12 guests, Green Cay Marina, departs about 2 hours before sunset</td></tr>
+<tr><td><a href="/csa-standby/tour/good-times-private-sunset-cruise/">Good Times</a></td><td>$850</td><td>42 ft Leopard power catamaran, up to 12 guests, Green Cay Marina</td></tr>
+<tr><td><a href="/csa-standby/tour/st-croix-sunset-sail-private-cruise/">Celebration</a></td><td>$1500</td><td>41 ft luxury power catamaran with a bar and full bathroom, up to 31 guests, Christiansted</td></tr>
+</tbody></table></div>
+<p>There’s no dinner service on board, but you’re welcome to bring your own food on a private sunset. Smooth Recovery and Wave Dancer can arrange provisioning with 48 hours’ notice.</p>
+<aside class="post-cta" aria-label="Trips mentioned in this guide">
+  <p class="post-cta__label">Trips mentioned in this guide</p>
+  <ul class="tour-grid tour-grid--2">
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/private-sunset-cruise-buck-island-st-croix/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/card-wd-private-480.webp 480w, ../../assets/img/card-wd-private-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-wd-private-800.jpg" srcset="../../assets/img/card-wd-private-480.webp 480w, ../../assets/img/card-wd-private-640.webp 640w, ../../assets/img/card-wd-private-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="500" loading="lazy" alt="Wave Dancer catamaran with guests aboard off a Buck Island beach"></picture>
+          <span class="tour-card__price"><small>From</small><strong>$750</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/private-sunset-cruise-buck-island-st-croix/">Wave Dancer&nbsp;&middot; Private Sunset Sail</a></h3>
+          <p class="tour-card__tag">2 hours &middot; Wed, Thu &amp; Fri · seasonal &middot; Green Cay Marina fuel dock</p>
+          <p class="tour-card__prices">$750 per boat</p>
+          <p class="tour-card__desc">A true sail into the sunset on our 32 ft sailing catamaran, just your group.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=56657d60ad21710a3d8b45b2" data-seller="563bd5c6ad217140548b4585" data-button-id="56657d60ad21710a3d8b45b2">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/private-sunset-cruise-buck-island-st-croix/">More Info<span class="sr-only"> about Wave Dancer&nbsp;&middot; Private Sunset Sail</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/st-croix-buck-island-sunset-sail-inconceivable/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/sn-card-inc-480.webp 480w, ../../assets/img/sn-card-inc-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/sn-card-inc-800.jpg" srcset="../../assets/img/sn-card-inc-480.webp 480w, ../../assets/img/sn-card-inc-640.webp 640w, ../../assets/img/sn-card-inc-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="500" loading="lazy" alt="The Inconceivable sailing catamaran at Green Cay Marina"></picture>
+          <span class="tour-card__price"><small>From</small><strong>$850</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/st-croix-buck-island-sunset-sail-inconceivable/">Inconceivable&nbsp;&middot; Private Sunset Sail</a></h3>
+          <p class="tour-card__tag">2 hours &middot; Up to 12 guests &middot; Green Cay Marina</p>
+          <p class="tour-card__prices">$850 per boat</p>
+          <p class="tour-card__desc">Our 42 ft Leopard sailing catamaran; departs about 2 hours before sunset.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=5c577ea3af24c5b3298b57a0" data-seller="563bd5c6ad217140548b4585" data-button-id="5c577ea3af24c5b3298b57a0">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/st-croix-buck-island-sunset-sail-inconceivable/">More Info<span class="sr-only"> about Inconceivable&nbsp;&middot; Private Sunset Sail</span></a>
+          </div>
+        </div>
+      </li>
+  </ul>
+</aside>
+
+<h3>Sail or power?</h3>
+<p>If you want the quiet of the wind in the sails, choose a sailing catamaran: Wave Dancer (Green Cay Marina fuel dock) or Inconceivable from Green Cay Marina. If you’d rather have speed, shade and stability, choose a power boat: Good Times, Smooth Recovery or Celebration. For bigger groups, Celebration takes up to 31 guests on a private sunset.</p>
+
+<h2 id="choose">How to choose in 30 seconds</h2>
+<ul>
+<li><strong>Traveling with kids?</strong> Book the Family Friendly cruise on a Tuesday, or a private sunset for just your family (Wave Dancer is boarded by ladder, so it isn’t recommended for very young children).</li>
+<li><strong>Adults wanting a party?</strong> The Adults Only cruise on Friday, with loud music, a complimentary rum punch and a cash bar.</li>
+<li><strong>Proposal, anniversary or birthday?</strong> A private sunset. Pick a sailing catamaran for a quiet sail, or Celebration if you’re bringing a crowd.</li>
+<li><strong>Staying near Green Cay Marina?</strong> Inconceivable and Good Times leave from there, east of Christiansted.</li>
+<li><strong>On a budget?</strong> The public cruises start at $35 for Young Adults and $45 for adults.</li>
+</ul>
+
+<h2 id="time">What time do sunset cruises leave?</h2>
+<p>Departure time follows the sunset, so it changes through the year. Pick a date on the booking calendar to see the exact time. Please arrive 15 minutes early. With several boats departing from both Christiansted and Green Cay Marina, please check your confirmation for your departure point, or call us at <a href="tel:+13407732628">(340) 773-2628</a> with any questions. Private sunsets on Inconceivable and Good Times leave from Green Cay Marina, and Celebration from Christiansted. Wave Dancer departs from <a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Cay+Marina+St+Croix" target="_blank" rel="noopener">Green Cay Marina fuel dock</a>. On Smooth Recovery, you tell us your pickup spot when you book (48 hours’ notice).</p>
+
+<h2 id="bring">What to bring</h2>
+<ul>
+<li>Reef-safe sunscreen, a hat and sunglasses</li>
+<li>Cash for the bar on the public cruises</li>
+<li>Your camera or phone for golden hour</li>
+<li>Cash for your crew’s gratuity: 20–25% is recommended</li>
+</ul>
+<p>It’s a no-shoes cruise, so be ready to go barefoot.</p>
+
+<h2 id="tips">Tips for a great sunset cruise</h2>
+<ul>
+<li><strong>Book early in your trip.</strong> If the weather changes plans, we’ll reschedule or refund you, and booking early leaves more nights to reschedule into.</li>
+<li><strong>Check the time for your date.</strong> Because departure follows the sunset, the time on the booking calendar is the one to plan dinner around.</li>
+<li><strong>Prepay your drinks.</strong> $10 drink tokens bought when you book mean less cash to carry.</li>
+</ul>
+
+<h2 id="cancel">Cancellation policy</h2>
+<p><strong>Public sunset cruises:</strong> cancel 48 hours or more ahead for a 100% refund. Within 48 hours, you get a 50% refund. No-shows are billed in full.</p>
+<p><strong>Private sunsets:</strong> cancel 48 hours or more ahead for a 100% refund. Inside 48 hours, the refund depends on the boat and is shown on each trip’s page and booking screen. See our full <a href="/csa-standby/cancellation-policy/">cancellation policy</a>. If we cancel for weather, we’ll reschedule or give you a full refund.</p>
+
+<h2 id="special">Planning something special?</h2>
+<p>We host private celebrations and catered group events, including groups of 100+ guests across multiple boats. Call (340) 773-2628 or <a href="/csa-standby/contact-us/">get in touch</a> and we’ll help you plan it. Looking for daytime ideas too? See <a href="/csa-standby/blog/st-croix-private-boat-charter-vs-group-tour/">private charter vs group tour</a>, or our list of <a href="/csa-standby/blog/things-to-do-in-st-croix/">things to do in St. Croix</a>.</p>
+
+      <div class="author"><img src="../../assets/brand/csa-site-icon-2026-512.png" width="56" height="56" loading="lazy" alt="">
+  <p><strong>Caribbean Sea Adventures</strong>An authorized National Park Service concessioner at Buck Island, running snorkel, sailing and sunset trips from Christiansted and Green Cay Marina, St. Croix, with U.S. Coast Guard licensed captains.</p></div>
+      <div class="srcs"><h2>Sources</h2><ul><li><a href="/csa-standby/sunset-charters/">Sunset Charters page (Xola prices and times)</a></li><li><a href="/csa-standby/cancellation-policy/">Cancellation policy</a></li><li>Prices, times and policies: Caribbean Sea Adventures booking system (Xola) and partner checkouts; prices rechecked against our tour pages December 6, 2026.</li></ul></div>
+    </div>
+    <aside class="post__side" aria-label="Guide navigation and booking"><div class="side__in">
+      <nav class="toc " aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#compare">St. Croix sunset cruises at a glance</a></li><li><a href="#family">The Family Friendly sunset cruise (Tuesdays)</a></li><li><a href="#adults">The Adults Only sunset cruise (Fridays)</a></li><li><a href="#included">What’s included on the public sunset cruises</a></li><li><a href="#private">Private sunset charters: your boat, your crew</a></li><li><a href="#choose">How to choose in 30 seconds</a></li><li><a href="#time">What time do sunset cruises leave?</a></li><li><a href="#bring">What to bring</a></li><li><a href="#tips">Tips for a great sunset cruise</a></li><li><a href="#cancel">Cancellation policy</a></li><li><a href="#special">Planning something special?</a></li></ol></nav>
+      <div class="side__book">
+  <h2>Sunset Cruises</h2>
+  <p>2 hours &middot; Family Friendly or Adults Only &middot; $45 per adult</p>
+  <a class="btn btn--primary xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=6aa811aaf4850bb90f02b18e&amp;type=checkout" data-seller="563bd5c6ad217140548b4585" data-button-id="6aa811aaf4850bb90f02b18e">Book Now</a>
+  <a class="btn btn--outline-light" href="tel:+13407732628">Call (340)&nbsp;773-2628</a>
+</div>
+    </div></aside>
+  </div>
+</article>
+<section class="section section--sand" aria-labelledby="faq-title">
+  <div class="container post-faq">
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+    <div class="faq__list">
+      <details class="faq__item" open>
+        <summary>How much is a sunset cruise in St. Croix?</summary>
+        <p>Our Family Friendly sunset cruise is $45 for Adults 18+, $35 for Young Adults 3–17 and free for Tiny Humans 0–2. The Adults Only sunset cruise is $45 per person. Private sunset charters are $750 per boat on Smooth Recovery or Wave Dancer, $850 on Inconceivable or Good Times, and $1500 on Celebration.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Can kids go on a sunset cruise?</summary>
+        <p>Yes, on the Family Friendly cruise on Tuesdays. Young Adults 3–17 are $35 and Tiny Humans 0–2 ride free. The Friday cruise is adults only, and a private sunset can be just your family (Wave Dancer is boarded by ladder, so it isn’t recommended for very young children).</p>
+      </details>
+      <details class="faq__item">
+        <summary>Is dinner included on the sunset cruise?</summary>
+        <p>No. Water and one complimentary rum punch for adults are included on both public sunset cruises, and the bar is cash. On a private sunset you can bring your own food.</p>
+      </details>
+      <details class="faq__item">
+        <summary>What time does the sunset cruise leave?</summary>
+        <p>Departure time follows the sunset, so it changes through the year. Pick a date on the booking calendar to see the exact time, and arrive 15 minutes early.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="rel-title">
+  <div class="container">
+    <h2 id="rel-title" class="section-head">Related Guides</h2>
+    <ul class="bgrid">
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/st-croix-private-boat-charter-vs-group-tour/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-charters-480.webp 480w, ../../assets/img/bl-charters-760.webp 760w, ../../assets/img/bl-charters-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-charters-760.jpg" srcset="../../assets/img/bl-charters-480.webp 480w, ../../assets/img/bl-charters-640.webp 640w, ../../assets/img/bl-charters-760.webp 760w, ../../assets/img/bl-charters-960.webp 960w, ../../assets/img/bl-charters-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Aerial view of Caribbean Sea Adventures boats on turquoise water off St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Buck Island Guides</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/st-croix-private-boat-charter-vs-group-tour/">Private Boat Charter vs Group Tour in St. Croix</a></h3>
+    <p class="bcard__ex">Group tours are priced per person, private charters per boat. How the two compare on cost, flexibility and group size, and which one fits your trip.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/things-to-do-in-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-things-480.webp 480w, ../../assets/img/bl-things-760.webp 760w, ../../assets/img/bl-things-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-things-760.jpg" srcset="../../assets/img/bl-things-480.webp 480w, ../../assets/img/bl-things-640.webp 640w, ../../assets/img/bl-things-760.webp 760w, ../../assets/img/bl-things-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Organ pipe cactus and dry forest above a turquoise bay on St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Things to Do in St. Croix</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix: A Local Crew’s Island Guide</a></h3>
+    <p class="bcard__ex">St. Croix rewards people who mix time on the water with time on land. Our crew’s favorite things to do, from Buck Island and sunset sails to forts, wildlife refuges and the first sunrise in the U.S.</p>
+    <p class="bcard__meta">9 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/parasailing-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-parasail-480.webp 480w, ../../assets/img/bl-parasail-760.webp 760w, ../../assets/img/bl-parasail-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-parasail-760.jpg" srcset="../../assets/img/bl-parasail-480.webp 480w, ../../assets/img/bl-parasail-640.webp 640w, ../../assets/img/bl-parasail-760.webp 760w, ../../assets/img/bl-parasail-960.webp 960w, ../../assets/img/bl-parasail-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Parasail boat with an orange parachute flying behind it over blue water in St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Things to Do in St. Croix</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/parasailing-st-croix/">Parasailing in St. Croix: Prices, Ages & What to Expect</a></h3>
+    <p class="bcard__ex">Thinking about parasailing over Christiansted harbor? Here’s what it costs, how long you’re in the air, who can fly, and how to get the most out of your flight.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+    </ul>
+  </div>
+</section>
+<section class="section section--sand bhelp-wrap" aria-labelledby="help-title">
+  <div class="container bhelp">
+    <h2 id="help-title">Plan Your Day on the Water</h2>
+    <div class="rline">
+      <img src="../../assets/brand/tripadvisor-travelers-choice-2026.png" width="200" height="262" loading="lazy" alt="Tripadvisor Travelers' Choice 2026">
+      <p class="rline__score"><strong>4.9</strong><span aria-hidden="true" class="rline__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>on Tripadvisor &middot; 3,000+ reviews &middot; Travelers&rsquo; Choice 2026</span></p>
+      <a class="rline__link" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener">Read reviews</a>
+    </div>
+    <p class="bages"><strong>Buck Island &amp; sunset tour ages:</strong> Adults 18+ / Young Adults 3&ndash;17 / Tiny Humans 0&ndash;2 free</p>
+    <p class="more-trips">
+      <a href="/csa-standby/buck-island-tours/">Buck Island tours from $65</a>
+      <a href="/csa-standby/private-charters/">Private charters from $900</a>
+      <a href="/csa-standby/sunset-charters/">Sunset cruises $45 per adult</a>
+      <a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing from $95</a>
+    </p>
+    <p class="discounts"><svg aria-hidden="true"><use href="#i-users"/></svg><span>Groups of 10+ save 10% on half day trips. <span class="discounts__ask">Senior &amp; military discounts available. Call for local rate: <a class="tel-link" href="tel:+13407732628">(340)&nbsp;773-2628</a>.</span></span></p>
+  </div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section class="contact-cta" aria-labelledby="contact-title">
+  <div class="contact-cta__bg"><picture class="pic"><source type="image/webp" srcset="../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw"><img src="../../assets/img/contact-band-1600.jpg" srcset="../../assets/img/contact-band-640.webp 640w, ../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-960.webp 960w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt=""></picture></div>
+  <div class="container">
+    <span class="eyebrow">We're here to help</span>
+    <h2 id="contact-title">Any Questions? Contact Us Today!</h2>
+    <p>Not sure which trip is right for your group? Call or email and we'll help you plan it.</p>
+    <div class="contact-cta__grid">
+      <a class="contact-tile" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Call</small><span>(340) 773-2628</span></div></a>
+      <a class="contact-tile contact-tile--email" href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><span>info@caribbeanseaadventures.com</span></div></a>
+      <a class="contact-tile" href="/csa-standby/contact-us/"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><small>Get in Touch</small><span>Directions, map &amp; parking</span></div></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn--primary" href="/csa-standby/sunset-charters/"><span>Book a Sunset</span> <small>$45 per adult</small></a>
+  <a class="btn btn--outline" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/brand/csa-logo-2026-cream-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures" loading="lazy" decoding="async">
+        <ul class="footer-contact">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>1102 King St Suite 12<br>Christiansted, VI 00820</span></li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+13407732628">(340) 773-2628</a></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@caribbeanseaadventures.com">info@caribbeanseaadventures.com</a></li>
+          <li class="footer-hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Open daily, 8 AM&ndash;5 PM</span></li>
+        </ul>
+        <div class="social">
+          <a href="https://www.facebook.com/buckisland" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/caribbeanseaadventures/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="https://twitter.com/caribbeanseaadv" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+          <a href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg aria-hidden="true"><use href="#i-ta"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-tours">
+        <h3>Tours</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/catamaran-charters/">Catamaran Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Charters</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/about-us/">About Us</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact Us</a></li>
+          <li><a href="https://g.page/r/CWqS7YPta7FEEBM/review?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=reviews" target="_blank" rel="noopener">Leave us a Google review</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/environmental-notice/">Environmental Notice</a></li>
+          <li><a href="/csa-standby/gift-certificates/">Gift Certificates</a></li>
+          <li><a href="/csa-standby/booking-terms/">Booking Terms</a></li>
+          <li><a href="/csa-standby/cancellation-policy/">Cancellation Policy</a></li>
+          <li><a href="/csa-standby/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/csa-standby/accessibility/">Accessibility</a></li>
+        </ul>
+              </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Caribbean Sea Adventures. All rights reserved.</span>
+      <span>Christiansted, St. Croix, U.S. Virgin Islands</span>
+    </div>
+  </div>
+</footer>
+<script>
+/* ~0.3 KB: slide the phone bar up once the page header is out of view. */
+(function(){
+  var hero=document.querySelector('.hero, .ihead, .bhead'), bar=document.getElementById('mbar');
+  if(hero && bar && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ bar.classList.toggle('is-on', !e[0].isIntersecting); }).observe(hero);
+  } else if(bar){ bar.classList.add('is-on'); }
+})();
+</script>
+</body>
+</html>

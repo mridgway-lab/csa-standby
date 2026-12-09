@@ -1,0 +1,609 @@
+/* =====================================================================
+   Caribbean Sea Adventures — shared site stylesheet (csa.css)
+   Used by EVERY page. Holds: tokens, base type, layout helpers,
+   buttons, header/nav, footer, tour cards, chips, review block,
+   contact block, page hero shell, TA badge, trust strip, read-more,
+   discounts line + tel-link, gift band, hero video slot, FAQ, phone bar. Page-specific layout lives in
+   css/<page>.css (e.g. css/home.css). Mobile-first; breakpoints:
+   --bp-md 700px, --bp-lg 1024px, --bp-xl 1280px.
+   ===================================================================== */
+
+/* ---------- 0. Self-hosted Montserrat (Oct 8, 2026; was the render-blocking fonts.googleapis.com CSS).
+   One variable woff2 per subset covers weights 500-800; pages preload the latin file. OFL: assets/fonts/OFL-NOTE.txt ---------- */
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../assets/fonts/montserrat-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url(../assets/fonts/montserrat-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+/* ---------- 1. Tokens ---------- */
+:root {
+  --navy: #1F3B57;
+  --navy-900: #1F3B57;
+  --navy-800: #1F3B57;
+  --navy-100: #FBF8F4;
+  --orange: #3E6383;
+  --orange-600: #3E6383; /* Oct 8, 2026: fills behind white text (buttons, ribbons): 4.6:1 with #fff (brand #3E6383 was 3.4:1) */
+  --orange-700: #3E6383; /* orange text on white / sand: 5.1:1 / 4.7:1 (was #3E6383, 4.48:1 on sand) */
+  --orange-on-navy: #FBF8F4; /* orange text on navy: 5.5:1 */
+  --sea: #3E6383;
+  --sand: #FBF8F4;
+  --ink: #1F3B57;
+  --ink-2: #3E6383;
+  --line: rgba(62,99,131,.25);
+  --white: #fff;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 6px 24px rgba(31,59,87, .10);
+  --shadow-lg: 0 14px 40px rgba(31,59,87, .18);
+  --font: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 64px;
+}
+@media (min-width: 1024px) { :root { --gutter: 32px; --header-h: 76px; } }
+
+/* ---------- 2. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 8px; }
+@media (min-width: 900px) { html { scroll-padding-top: calc(var(--header-h) + 8px); } }
+body { margin: 0; font-family: var(--font); font-size: 16px; line-height: 1.6; color: var(--ink); background: var(--white); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--navy); }
+a:hover { color: var(--orange-700); }
+h1, h2, h3, h4 { margin: 0 0 .5em; line-height: 1.15; font-weight: 800; color: var(--navy); }
+h2 { font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.4rem); letter-spacing: -.01em; }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--orange-600); color: #fff; padding: 10px 14px; border-radius: var(--radius-sm); font-weight: 700; }
+.skip-link:focus { top: 8px; color: #fff; }
+
+/* ---------- 3. Layout helpers ---------- */
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding: 40px 0; }
+@media (min-width: 700px) { .section { padding: 64px 0; } }
+.section--sand { background: var(--sand); }
+.section--navy { background: var(--navy); color: #fff; }
+.section--navy h2, .section--navy h3 { color: #fff; }
+@media (min-width: 1024px) { .section { padding: 88px 0; } }
+.section-head { text-align: center; max-width: 760px; margin: 0 auto 22px; }
+@media (min-width: 700px) { .section-head { margin-bottom: 32px; } }
+.section-head p { color: var(--ink-2); font-size: 1.05rem; margin: 0; }
+.section--navy .section-head p { color: rgba(255,255,255,.85); }
+.eyebrow { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--orange-700); margin-bottom: 8px; }
+
+/* ---------- 4. Buttons ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 22px; border-radius: 999px; border: 2px solid transparent; font: 700 .95rem/1.1 var(--font); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background .15s, color .15s, border-color .15s, transform .15s; -webkit-tap-highlight-color: transparent; }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--orange-600); color: #fff; box-shadow: 0 4px 14px rgba(62,99,131, .32); }
+.btn--primary:hover { background: var(--orange-700); color: #fff; }
+.btn--navy { background: var(--navy); color: #fff; }
+.btn--navy:hover { background: var(--navy-900); color: #fff; }
+.btn--outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn--outline:hover { background: var(--navy); color: #fff; }
+.btn--ghost { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.85); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.btn--ghost:hover { background: #fff; color: var(--navy); }
+.btn--sm { min-height: 44px; padding: 8px 16px; font-size: .82rem; }
+.btn--block { width: 100%; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+/* ---------- 5. Header ---------- */
+.topbar { background: var(--navy-900); color: #fff; font-size: .82rem; }
+.topbar .container { display: flex; justify-content: center; gap: 14px; padding-top: 0; padding-bottom: 0; white-space: nowrap; font-size: .72rem; }
+@media (min-width: 700px) { .topbar .container { gap: 24px; font-size: .82rem; } }
+@media (max-width: 379px) { .topbar .container { flex-wrap: wrap; row-gap: 2px; font-size: .7rem; } }
+.topbar a { color: #fff; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.topbar a:hover { color: #FBF8F4; }
+.topbar svg { width: 14px; height: 14px; }
+@media (min-width: 1024px) { .topbar .container { justify-content: flex-end; } }
+
+.site-header { position: relative; z-index: 50; background: var(--navy); color: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
+.site-header .container { display: flex; align-items: center; gap: 8px; height: var(--header-h); }
+@media (min-width: 1024px) { .site-header .container { gap: 16px; } }
+@media (min-width: 900px) { .site-header { position: sticky; top: 0; } }
+.brand { display: flex; align-items: center; flex: none; margin-right: auto; min-height: 44px; }
+.brand img { height: 40px; width: auto; }
+@media (min-width: 1024px) { .brand img { height: 54px; } }
+
+.nav { display: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; }
+.nav a, .nav summary { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; color: #fff; text-decoration: none; font-weight: 700; font-size: .88rem; letter-spacing: .02em; cursor: pointer; }
+.nav a:hover, .nav summary:hover { color: #FBF8F4; }
+@media (min-width: 1100px) {
+  .nav { display: block; }
+  .nav > ul { display: flex; align-items: center; gap: 22px; }
+  .nav details { position: relative; }
+  .nav summary { list-style: none; display: inline-flex; align-items: center; gap: 4px; }
+  .nav summary::-webkit-details-marker { display: none; }
+  .nav summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-left: 4px; }
+  .nav details ul { position: absolute; top: calc(100% + 14px); left: -14px; min-width: 220px; background: #fff; border-radius: var(--radius-sm); box-shadow: var(--shadow-lg); padding: 8px 0; }
+  .nav details ul a { display: block; padding: 10px 18px; color: var(--navy); }
+  .nav details ul a:hover { background: var(--navy-100); color: var(--navy); }
+}
+.header-call { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,255,255,.5); color: #fff; }
+.header-call svg { width: 20px; height: 20px; }
+.header-call { display: none; } /* one call button in the header: the orange Call Us button (2026-10-07) */
+.site-header .btn--primary { min-height: 44px; padding: 10px 16px; box-shadow: none; white-space: nowrap; font-size: .85rem; }
+@media (max-width: 359px) { .site-header .btn--primary { padding: 10px 12px; font-size: .8rem; } }
+
+/* Mobile menu (no JS: <details>) */
+.mmenu { position: static; }
+.mmenu > summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 10px; cursor: pointer; color: #fff; }
+.mmenu > summary::-webkit-details-marker { display: none; }
+.mmenu > summary svg { width: 26px; height: 26px; }
+.mmenu[open] > summary { background: rgba(255,255,255,.14); }
+.mmenu__panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--navy-800); padding: 8px var(--gutter) 22px; box-shadow: 0 16px 30px rgba(0,0,0,.3); max-height: calc(100vh - var(--header-h)); overflow-y: auto; }
+.mmenu__panel ul { list-style: none; margin: 0; padding: 0; }
+.mmenu__panel li a { display: block; padding: 14px 4px; color: #fff; text-decoration: none; font-weight: 700; border-bottom: 1px solid rgba(255,255,255,.12); }
+.mmenu__panel .btn { margin-top: 16px; }
+@media (min-width: 1100px) { .mmenu { display: none; } }
+
+/* ---------- 6. Page hero shell (shared by all pages) ---------- */
+.hero { position: relative; isolation: isolate; color: #fff; overflow: hidden; background: var(--navy-900); }
+.hero__media, .hero__media img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero__media img { object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(0deg, rgba(31,59,87,.88) 0%, rgba(31,59,87,.55) 42%, rgba(31,59,87,.10) 75%, rgba(31,59,87,.25) 100%); }
+@media (min-width: 900px) { .hero::after { background: linear-gradient(90deg, rgba(31,59,87,.90) 0%, rgba(31,59,87,.85) 45%, rgba(31,59,87,.50) 65%, rgba(31,59,87,0) 85%), linear-gradient(0deg, rgba(31,59,87,.35), rgba(31,59,87,0) 40%); } }
+.hero__inner { position: relative; z-index: 1; }
+.hero h1 { color: #fff; text-transform: uppercase; font-weight: 800; letter-spacing: -.005em; line-height: 1.02; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.hero .accent { color: var(--orange); }
+
+/* ---------- 7. Chips & badges ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0 0 10px; padding: 0; }
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: .74rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--navy); background: var(--navy-100); padding: 5px 10px; border-radius: 999px; }
+.chip svg { width: 13px; height: 13px; }
+.ribbon { position: absolute; top: 14px; left: 14px; z-index: 2; background: var(--orange-600); color: #fff; font-weight: 800; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+
+/* ---------- 8. Tour cards ---------- */
+.tour-grid { display: grid; gap: 20px; grid-template-columns: 1fr; list-style: none; margin: 0; padding: 0; }
+@media (min-width: 700px) { .tour-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+@media (min-width: 1180px) { .tour-grid { grid-template-columns: repeat(4, 1fr); } }
+.tour-card { position: relative; display: flex; flex-direction: column; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; }
+.tour-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.tour-card__media { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--navy-100); }
+@media (min-width: 700px) { .tour-card__media { aspect-ratio: 16 / 10; } }
+@media (min-width: 1180px) { .tour-card__media { aspect-ratio: 4 / 4.4; } .tour-card .chip { font-size: .66rem; padding: 4px 8px; } }
+.tour-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.tour-card:hover .tour-card__media img { transform: scale(1.04); }
+.tour-card__price { position: absolute; right: 12px; bottom: 12px; z-index: 2; background: rgba(31,59,87,.92); color: #fff; border-radius: 10px; padding: 6px 12px; text-align: right; line-height: 1.1; }
+.tour-card__price small { display: block; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.tour-card__price strong { font-size: 1.35rem; font-weight: 800; }
+.tour-card__body { display: flex; flex-direction: column; flex: 1; padding: 14px 16px 16px; }
+@media (min-width: 700px) { .tour-card__body { padding: 18px 18px 20px; } }
+.tour-card .chip { white-space: nowrap; }
+.tour-card__title { font-size: 1.3rem; margin: 0 0 4px; }
+.tour-card__title a { color: inherit; text-decoration: none; }
+.tour-card__tag { font-weight: 700; color: var(--orange-700); font-size: .9rem; margin: 0 0 6px; }
+.tour-card__prices { font-weight: 700; color: var(--navy); font-size: .86rem; margin: 0 0 8px; padding: 6px 10px; background: var(--sand); border-radius: var(--radius-sm); }
+@media (min-width: 1180px) { .tour-card__prices { font-size: .76rem; padding: 6px 8px; } }
+.tour-card__desc { color: var(--ink-2); font-size: .93rem; line-height: 1.5; margin: 0 0 14px; }
+.tour-card__actions { margin-top: auto; display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
+.tour-card__actions .btn { padding-left: 10px; padding-right: 10px; white-space: nowrap; }
+@media (min-width: 1180px) { .tour-card__actions { grid-template-columns: 1fr 1fr; gap: 8px; } .tour-card__actions .btn { font-size: .74rem; letter-spacing: .02em; padding-left: 6px; padding-right: 6px; } }
+
+/* ---------- 9. Feature / icon list ---------- */
+.features { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; list-style: none; margin: 0; padding: 0; }
+@media (min-width: 700px) { .features { gap: 20px; } }
+@media (min-width: 1024px) { .features { grid-template-columns: repeat(4, 1fr); gap: 24px; } }
+.feature { background: #fff; border-radius: var(--radius); padding: 16px 12px; box-shadow: var(--shadow); text-align: center; }
+.feature img { height: 40px; width: auto; max-width: 72px; object-fit: contain; margin: 0 auto 10px; }
+.feature h3 { font-size: .95rem; margin-bottom: 4px; }
+.feature p { color: var(--ink-2); margin: 0; font-size: .82rem; line-height: 1.45; }
+@media (min-width: 700px) {
+  .feature { padding: 26px 22px; }
+  .feature img { height: 64px; max-width: 120px; margin-bottom: 14px; }
+  .feature h3 { font-size: 1.15rem; margin-bottom: 6px; }
+  .feature p { font-size: .95rem; line-height: 1.55; }
+}
+
+/* ---------- 10. Review block ---------- */
+.reviews { display: grid; gap: 16px; align-items: center; }
+@media (min-width: 900px) { .reviews { grid-template-columns: 300px 1fr; gap: 40px; } }
+.reviews__badge { background: #fff; border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); display: grid; grid-template-columns: 76px 1fr; gap: 16px; align-items: center; }
+.reviews__badge img { width: 76px; margin: 0; }
+.reviews__badge p { margin: 0; color: var(--navy); }
+.reviews__score { line-height: 1; }
+.reviews__score strong { font-size: 2.2rem; font-weight: 800; }
+.reviews__score span { font-weight: 700; color: var(--ink-2); }
+.reviews__count { font-weight: 700; font-size: .92rem; margin: 4px 0 0 !important; }
+.reviews__award { font-size: .8rem; color: var(--ink-2) !important; margin-bottom: 10px !important; }
+@media (min-width: 900px) { .reviews__badge { display: block; text-align: center; padding: 24px; } .reviews__badge img { width: 120px; margin: 0 auto 14px; } .reviews__badge .btn { width: 100%; } }
+.reviews__widget { background: #fff; border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); min-height: 120px; overflow: hidden; }
+.reviews__widget .TA_links { list-style: none; margin: 0; padding: 0; }
+.reviews__widget iframe, .reviews__widget > div { max-width: 100% !important; }
+/* Tripadvisor self-serve widget ships a fixed 468px width; make it fluid. */
+.reviews__widget #CDSWIDSSP, .reviews__widget .widSSP { width: 100% !important; max-width: 100% !important; box-sizing: border-box; }
+.reviews__widget .widSSP * { max-width: 100%; box-sizing: border-box; }
+.reviews__widget .widSSPQuote { white-space: normal !important; }
+.reviews__widget .widSSPH18 { white-space: normal !important; }
+.reviews__fallback { text-align: center; color: var(--ink-2); }
+.reviews__fallback .btn { margin: 6px 4px 0; }
+
+/* ---------- 11. Contact block ---------- */
+.contact-cta { position: relative; isolation: isolate; color: #fff; overflow: hidden; border-radius: 0; }
+.contact-cta__bg, .contact-cta__bg img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.contact-cta__bg img { object-fit: cover; }
+.contact-cta::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(31,59,87,.92), rgba(31,59,87,.72)); }
+.contact-cta .container { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 40px; }
+@media (min-width: 700px) { .contact-cta .container { padding-top: 64px; padding-bottom: 64px; } }
+.contact-cta h2 { color: #fff; }
+.contact-cta__grid { display: grid; gap: 10px; margin-top: 18px; }
+@media (min-width: 700px) { .contact-cta__grid { grid-template-columns: 1fr 1.45fr 1fr; } }
+.contact-tile { display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.25); border-radius: var(--radius); padding: 12px 16px; min-height: 56px; color: #fff; text-decoration: none; min-width: 0; }
+.contact-tile:hover { background: rgba(255,255,255,.18); color: #fff; }
+.contact-tile svg { width: 26px; height: 26px; flex: none; color: var(--orange); }
+.contact-tile small { display: block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; opacity: .8; font-weight: 700; }
+.contact-tile span { font-weight: 700; overflow-wrap: anywhere; }
+.contact-tile--email span { font-size: .92rem; }
+
+/* ---------- 12. Footer ---------- */
+.site-footer { background: var(--navy-900); color: rgba(255,255,255,.86); font-size: .92rem; }
+.site-footer a { color: #fff; text-decoration: none; }
+.site-footer a:hover { color: #FBF8F4; }
+.footer-grid { display: grid; gap: 24px; padding: 36px 0 20px; }
+@media (min-width: 800px) { .footer-grid { gap: 30px; padding: 48px 0 30px; } }
+@media (min-width: 800px) { .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; } }
+.footer-brand img { height: 56px; width: auto; margin-bottom: 14px; }
+.footer-contact { list-style: none; padding: 0; margin: 0; }
+.footer-contact li { display: flex; gap: 10px; margin-bottom: 4px; align-items: center; }
+.footer-contact a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-contact svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--orange); }
+.site-footer h3 { color: #fff; font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; }
+.footer-links { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 16px; }
+.footer-links li { break-inside: avoid; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.social { display: flex; gap: 10px; margin-top: 16px; }
+.social a { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255,255,255,.1); }
+.social a:hover { background: var(--orange); color: #fff; }
+.social svg { width: 20px; height: 20px; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 16px 0 22px; font-size: .8rem; color: rgba(255,255,255,.65); display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+
+/* ---------- 13. Mobile booking bar ----------
+   Phones only. Hidden until the hero leaves view, but ONLY when JS is running
+   (html.js); without JS it is simply always shown. */
+.mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); box-shadow: 0 -6px 20px rgba(31,59,87,.16); transition: transform .25s ease, visibility .25s; }
+.mbar .btn { min-height: 48px; }
+.js .mbar:not(.is-on) { transform: translateY(110%); visibility: hidden; }
+body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) { .mbar { display: none; } body { padding-bottom: 0; } }
+
+/* ---------- 14. Utilities ---------- */
+/* Inline tap-to-call link: 44px tall hit area that doesn't stretch the line (negative margin offsets the padding). */
+.tel-link { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 44px; margin: -12px -4px; padding: 0 4px; white-space: nowrap; font-weight: 700; color: var(--orange-700); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; border-radius: 6px; -webkit-tap-highlight-color: rgba(62,99,131,.2); }
+.tel-link:hover { color: var(--navy); }
+.text-center { text-align: center; }
+.mt-0 { margin-top: 0; }
+.stack-sm > * + * { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+/* v2 tap targets: expand hit areas without changing layout */
+.tour-card__title a { display: block; padding: 10px 0; margin: -10px 0; }
+.footer-links a { min-width: 44px; }
+.trust a { display: inline-flex; align-items: center; min-height: 44px; margin: -6px 0; }
+@media (min-width: 1180px) { .tour-card .chips { min-height: 50px; align-content: flex-start; } }
+
+/* ---------- 15. Shared components (moved from home.css in v2 so every page can use them) ---------- */
+/* Travelers' Choice badge: anchored INSIDE the hero box (never fixed/floating). */
+.hero__badge { position: absolute; z-index: 2; top: 16px; right: 16px; display: block; width: 78px; background: #fff; border-radius: 12px; padding: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.28); line-height: 0; }
+.hero__badge img { width: 100%; height: auto; }
+@media (min-width: 900px) { .hero__badge { top: auto; bottom: 36px; right: max(32px, calc((100vw - var(--container)) / 2 + 32px)); width: 118px; padding: 8px; } }
+
+/* ---------- Trust strip ---------- */
+.trust { background: var(--navy); color: #fff; }
+.trust ul { list-style: none; margin: 0; padding: 14px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+@media (min-width: 900px) { .trust ul { grid-template-columns: repeat(4, auto); justify-content: space-between; padding: 18px 0; } }
+.trust li { display: flex; align-items: center; gap: 10px; font-size: .82rem; font-weight: 700; line-height: 1.25; }
+.trust svg { width: 24px; height: 24px; flex: none; color: var(--orange); }
+.trust a { color: #fff; text-decoration: none; }
+.trust__offer { grid-column: 1 / -1; }
+.trust a.trust__terms { display: inline; min-height: 0; margin: 0 0 0 4px; padding: 12px 2px; color: #fff; font-size: .72em; font-weight: 400; opacity: .9; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+@media (min-width: 900px) { .trust ul.trust--5 { grid-template-columns: repeat(4, auto); } .trust--5 .trust__offer { justify-content: center; } }
+
+/* ---------- "Read more" disclosure (phones collapsed, desktop always open) ---------- */
+.readmore { margin: 0 0 18px; }
+.readmore > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-weight: 700; color: #FBF8F4; }
+.readmore > summary::-webkit-details-marker { display: none; }
+.readmore > summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
+.readmore[open] > summary::after { transform: rotate(-135deg) translateY(-1px); }
+.readmore .less, .readmore[open] .more { display: none; }
+.readmore[open] .less { display: inline; }
+/* Desktop: always expanded (the script sets [open]; ::details-content is the no-JS fallback where supported). */
+@media (min-width: 900px) {
+  .readmore > summary { display: none; }
+  .readmore::details-content { content-visibility: visible; display: block; }
+}
+.nps-note { display: flex; gap: 12px; align-items: flex-start; background: rgba(255,255,255,.08); border-left: 4px solid var(--orange); border-radius: var(--radius-sm); padding: 14px 16px; font-size: .9rem; color: #fff !important; margin-top: 18px; }
+.nps-note svg { width: 22px; height: 22px; flex: none; color: var(--orange); margin-top: 1px; }
+
+/* ---------- Discounts line ---------- */
+.discounts { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 18px 0 0; font-weight: 700; font-size: .92rem; color: var(--navy); text-align: center; }
+.discounts svg { width: 18px; height: 18px; flex: none; color: var(--orange); }
+
+/* ---------- Gift certificate band ---------- */
+.gift { background: var(--navy-100); }
+.gift__inner { display: grid; grid-template-columns: 44px 1fr; gap: 6px 14px; align-items: center; padding-top: 24px; padding-bottom: 24px; }
+.gift__icon { width: 40px; height: 40px; color: var(--orange); }
+.gift h2 { font-size: 1.2rem; margin: 0 0 2px; }
+.gift p { margin: 0; color: var(--ink-2); font-size: .92rem; line-height: 1.45; }
+.gift .btn { grid-column: 1 / -1; margin-top: 10px; }
+@media (min-width: 700px) {
+  .gift__inner { grid-template-columns: 52px 1fr auto; gap: 20px; padding-top: 28px; padding-bottom: 28px; }
+  .gift__icon { width: 48px; height: 48px; }
+  .gift h2 { font-size: 1.45rem; }
+  .gift .btn { grid-column: auto; margin-top: 0; }
+}
+
+/* ---------- Hero video (slot; inactive until clean footage exists) ---------- */
+.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s ease; pointer-events: none; }
+.hero__video.is-playing { opacity: 1; }
+.hero__vbtn { position: absolute; z-index: 3; left: 12px; top: 12px; width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,255,255,.8); background: rgba(31,59,87,.45); cursor: pointer; display: grid; place-items: center; }
+.hero__vbtn[hidden] { display: none; }
+.hero__vbtn span { width: 12px; height: 14px; border-left: 4px solid #fff; border-right: 4px solid #fff; }
+.hero__vbtn.is-paused span { width: 0; height: 0; border: 0; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 4px; }
+@media (min-width: 900px) { .hero__vbtn { top: auto; left: auto; bottom: 36px; right: max(170px, calc((100vw - var(--container)) / 2 + 170px)); } }
+@media (max-width: 899px) { .hero__video { bottom: auto; height: 72%; } }
+@media (prefers-reduced-motion: reduce) { .hero__video, .hero__vbtn { display: none !important; } }
+
+/* ---------- FAQ (native <details>, no JS) ---------- */
+.faq__list { max-width: 820px; margin: 0 auto; display: grid; gap: 10px; }
+.faq__list { grid-template-columns: minmax(0, 1fr); } .faq__item p { overflow-wrap: anywhere; }
+.faq__item { background: #fff; border-radius: var(--radius-sm); box-shadow: var(--shadow); }
+.faq__item > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 12px 16px; font-weight: 700; color: var(--navy); cursor: pointer; line-height: 1.3; }
+.faq__item > summary::-webkit-details-marker { display: none; }
+.faq__item > summary::after { content: "+"; flex: none; font-size: 1.4rem; font-weight: 600; color: var(--orange); line-height: 1; }
+.faq__item[open] > summary::after { content: "\2212"; }
+.faq__item p { margin: 0; padding: 0 16px 16px; color: var(--ink-2); font-size: .94rem; }
+.faq__more { text-align: center; margin: 16px 0 0; font-weight: 700; }
+.faq__more a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.discounts { text-wrap: balance; display: block; }
+.discounts svg { display: inline-block; vertical-align: -3px; margin-right: 6px; }
+.discounts__ask { display: block; font-weight: 600; color: var(--ink-2); }
+@media (min-width: 900px) { .discounts__ask { display: inline; margin-left: 4px; } }
+
+/* ---------- 16. Shared phone compaction (< 700px) ---------- */
+@media (max-width: 699px) {
+  .section { padding: 36px 0; }
+  .section-head { margin-bottom: 18px; }
+  .topbar { display: none; }
+  .tour-card__media { aspect-ratio: 2.1 / 1; }
+  .tour-card .chips { display: none; }
+  .tour-card__desc { display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tour-card__prices { font-size: .8rem; letter-spacing: -.005em; }
+  .tour-grid { gap: 16px; }
+  .contact-cta > .container > p, .contact-cta .eyebrow { display: none; }
+  .contact-tile--email span { font-size: .84rem; }
+  .footer-tours, .footer-contact li:not(:first-child) { display: none; }
+  .footer-brand img { height: 46px; }
+  .faq__list { gap: 8px; }
+  .faq__item > summary { min-height: 48px; padding: 10px 14px; }
+}
+
+/* ---------- 17. Inner-page components (Buck Island, tour pages, future hubs) ---------- */
+/* Page hero: photo + eyebrow + 2-line H1 + facts, no buttons (phones get the slide-up bar). */
+.page-hero { min-height: 560px; display: flex; align-items: flex-end; }
+.page-hero .hero__inner { width: 100%; padding-top: 150px; padding-bottom: 30px; }
+.page-hero .hero__eyebrow { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #fff; background: rgba(62,99,131,.94); padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; text-shadow: none; line-height: 1.3; }
+.page-hero h1 { font-size: min(calc((100vw - 2 * var(--gutter)) / 13), 3rem); margin: 0 0 14px; }
+.page-hero h1 .line { display: block; text-wrap: balance; }
+.page-hero h1 .line:not(.accent) { white-space: nowrap; }
+.page-hero h1 .hero__eyebrow { font-size: .72rem; }
+.page-hero h1 .accent { text-shadow: 0 2px 22px rgba(0,0,0,.55); }
+.page-hero .hero__facts { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; margin: 0; padding: 0; font-size: .84rem; font-weight: 600; color: rgba(255,255,255,.94); }
+.page-hero .hero__facts li { display: inline-flex; align-items: center; gap: 6px; }
+.page-hero .hero__facts svg { width: 16px; height: 16px; color: var(--orange); }
+@media (max-width: 899px) {
+  .page-hero .hero__media { bottom: auto; height: 66%; }
+  .page-hero .hero__media img { object-position: 50% 50%; }
+  .page-hero::after { background: linear-gradient(180deg, rgba(31,59,87,.05) 0%, rgba(31,59,87,0) 25%, rgba(31,59,87,.55) 48%, rgba(31,59,87,.96) 64%, #1F3B57 70%); }
+}
+@media (min-width: 900px) {
+  .page-hero { min-height: 620px; align-items: center; }
+  .page-hero .hero__inner { padding-top: 80px; padding-bottom: 80px; }
+  .page-hero h1 { font-size: clamp(2.8rem, 3.9vw, 3.9rem); max-width: 14em; }
+  .page-hero::after { background: linear-gradient(90deg, rgba(31,59,87,.86) 0%, rgba(31,59,87,.78) 38%, rgba(31,59,87,.5) 56%, rgba(31,59,87,.1) 76%, rgba(31,59,87,0) 88%), linear-gradient(0deg, rgba(31,59,87,.3), rgba(31,59,87,0) 35%); }
+}
+/* Breadcrumb + jump links */
+.crumbs { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: center; font-size: .82rem; color: var(--ink-2); margin-bottom: 10px; }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.jump { display: flex; gap: 8px; list-style: none; margin: 6px 0 0; padding: 0; flex-wrap: wrap; }
+.jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 999px; background: var(--navy-100); color: var(--navy); font-weight: 700; font-size: .86rem; text-decoration: none; }
+.jump a:hover { background: var(--navy); color: #fff; }
+@media (max-width: 699px) {
+  .jump { flex-wrap: nowrap; overflow-x: auto; margin: 6px calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter) 4px; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+  .jump li { flex: none; }
+}
+/* Orange-tick list (inner pages; the homepage keeps its own .checklist) */
+.ticklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.ticklist li { position: relative; padding-left: 32px; color: var(--ink-2); }
+.ticklist li strong { color: var(--navy); }
+.ticklist li::before { content: ""; position: absolute; left: 0; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 14px no-repeat; }
+/* Card swipe row: phones + tablets scroll-snap (next card peeks, same as the homepage fleet); desktop grid. */
+@media (max-width: 1023px) {
+  .tour-grid.swipe-row { display: flex; gap: 14px; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .tour-grid.swipe-row > li { flex: 0 0 80%; scroll-snap-align: start; }
+}
+@media (min-width: 700px) and (max-width: 1023px) { .tour-grid.swipe-row > li { flex-basis: 44%; } }
+@media (min-width: 1024px) { .tour-grid--4 { grid-template-columns: repeat(3, 1fr); } .swipe-row + .swipe-hint { display: none; } }
+@media (min-width: 1180px) { .tour-grid--4 { grid-template-columns: repeat(4, 1fr); gap: 20px; } .tour-grid--4 .tour-card__media { aspect-ratio: 16 / 10; } .tour-grid--4 .tour-card__title { font-size: 1.12rem; } }
+.swipe-hint { margin: 6px 0 0; text-align: center; font-size: .84rem; font-weight: 700; color: var(--navy); }
+.see-all { text-align: center; margin: 18px 0 0; }
+.more-trips { margin: 14px 0 0; text-align: center; font-weight: 700; color: var(--navy); font-size: .92rem; }
+.more-trips a { display: inline-flex; align-items: center; min-height: 44px; margin: 0 8px; font-weight: 600; }
+.crumbs a { min-width: 44px; }
+.tour-grid--4 .tour-card__title a { min-height: 44px; }
+.nw { white-space: nowrap; }
+
+/* ---------- 18. "Why Caribbean Sea Adventures" 3-up (Buck Island page + Private Charters hub; moved from buck-island.css) ---------- */
+.why { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 900px) { .why { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+.why li { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; }
+.why img { width: 56px; height: 40px; object-fit: contain; }
+.why h3 { font-size: 1rem; margin: 0 0 4px; }
+.why p { margin: 0; font-size: .9rem; color: var(--ink-2); line-height: 1.5; }
+@media (min-width: 900px) { .why li { display: block; text-align: center; padding: 26px 22px; } .why img { width: auto; height: 60px; margin: 0 auto 14px; } .why h3 { font-size: 1.12rem; } .why p { font-size: .95rem; } }
+
+@media (max-width: 699px) {
+  .why p { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: .86rem; }
+  .why li { padding: 14px; gap: 12px; }
+}
+/* Card titles: full 44px tap height everywhere (was only on .tour-grid--4) */
+.tour-card__title a { min-height: 44px; }
+
+/* ---------- 5-card rows (step 6): swipe row on phones/tablets, a centred 3 + 2 on desktop (no lone orphan card) ---------- */
+@media (min-width: 1024px) {
+  .tour-grid--5 { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+  .tour-grid--5 > li { flex: 0 0 calc((100% - 40px) / 3); }
+  .tour-grid--5 .tour-card__media { aspect-ratio: 16 / 10; }
+}
+
+/* Hero text scrim (step 12 contrast fix): a soft navy band only behind the H1 so the orange accent line clears 4.5:1 on the
+   brightest photo pixels. Photos, copy and layout unchanged. visibility:visible keeps it rendered while QA hides the text. */
+.home-hero h1, .bi-hero h1, .cr-hero h1, .tour-hero h1, .fi-hero h1 { position: relative; }
+.home-hero h1::before, .bi-hero h1::before, .cr-hero h1::before, .tour-hero h1::before, .fi-hero h1::before {
+  content: ""; position: absolute; z-index: -1; left: -24px; right: -24px; top: 18%; bottom: -10%; pointer-events: none; visibility: visible;
+  background: rgba(31,59,87,.55); filter: blur(18px); border-radius: 24px; }
+@media (min-width: 900px) {
+  .home-hero h1::before, .bi-hero h1::before, .cr-hero h1::before, .tour-hero h1::before, .fi-hero h1::before {
+    left: -60px; right: auto; width: 72%; top: 22%; bottom: -14%; filter: blur(26px);
+    background: linear-gradient(90deg, rgba(31,59,87,.7) 0%, rgba(31,59,87,.7) 70%, rgba(31,59,87,0) 100%); }
+  .bi-hero h1::before { width: calc(100% + 140px); background: linear-gradient(90deg, rgba(31,59,87,.8) 0%, rgba(31,59,87,.8) 78%, rgba(31,59,87,0) 100%); }
+  .cr-hero h1::before, .fi-hero h1::before { width: 86%; background: linear-gradient(90deg, rgba(31,59,87,.8) 0%, rgba(31,59,87,.8) 78%, rgba(31,59,87,0) 100%); }
+  .home-hero h1::before { width: 78%; background: linear-gradient(90deg, rgba(31,59,87,.8) 0%, rgba(31,59,87,.8) 72%, rgba(31,59,87,0) 100%); }
+}
+
+/* ---------- Header: Tripadvisor Travelers' Choice 2026 lockup (2026-10-06) ----------
+   Official badge roundel + 'Tripadvisor' wordmark (reversed to white for navy), 'Travelers' Choice' to the right,
+   after the logo with a thin divider. Hidden on phones (<700px). 1100-1263px: full nav visible and only ~56px free,
+   so the lockup drops to the badge alone (no nav wrapping). Header height unchanged (66px badge in the 76px bar). */
+.hdr-tc { display: none; }
+/* Phones (<700px, 2026-10-07): badge roundel + wordmark only, in the header next to the logo (hero badge removed). */
+@media (max-width: 699px) {
+  .site-header .brand { margin-right: 0; }
+  .hdr-tc { display: inline-flex; align-items: center; flex: none; margin-right: auto; margin-left: 10px; padding-left: 10px;
+            border-left: 1px solid rgba(255,255,255,.22); text-decoration: none; }
+  .hdr-tc img { display: block; width: auto; height: 42px; }
+  .hdr-tc__txt { display: none; }
+}
+@media (max-width: 699px) { .hdr-tc { margin-left: 2px; padding-left: 8px; } }
+@media (max-width: 429px) { .site-header .btn--primary { padding: 10px 12px; font-size: .8rem; } }
+@media (max-width: 379px) { .site-header .container { padding: 0 14px; } .site-header .brand img { height: 36px; } }
+@media (max-width: 349px) { .hdr-tc { display: none; } .site-header .brand { margin-right: auto; } }
+@media (min-width: 700px) {
+  .site-header .brand { margin-right: 0; }
+  .hdr-tc { display: inline-flex; align-items: center; gap: 9px; flex: none; margin-right: auto; padding-left: 12px;
+            border-left: 1px solid rgba(255,255,255,.22); color: #fff; text-decoration: none; }
+  .hdr-tc img { display: block; width: auto; height: 56px; }
+  .hdr-tc__txt { display: flex; flex-direction: column; font-family: var(--font); font-weight: 800; font-size: .84rem;
+                 line-height: 1.08; letter-spacing: .01em; white-space: nowrap; }
+  .hdr-tc:hover .hdr-tc__txt { color: #FBF8F4; }
+}
+@media (min-width: 1024px) { .hdr-tc img { height: 66px; } }
+@media (min-width: 1100px) and (max-width: 1263px) {
+  .hdr-tc__txt { display: none; }
+  .hdr-tc { padding-left: 10px; }
+  .hdr-tc img { height: 56px; }
+}
+
+/* ---------- Header TA lockup on phones (2026-10-08): 'Travelers' / 'Choice' side text is back next to the badge ----------
+   Small white two-line text, no year, vertically centred on the badge. To keep logo | badge + text | Call Us | menu on one
+   row at 370-430px, the phone header tightens its gaps, logo, badge and Call Us padding slightly. Under 370px the side text
+   hides (the badge itself still hides under 350px, see above). */
+@media (max-width: 699px) {
+  .hdr-tc { gap: 6px; color: #fff; }
+  .hdr-tc__txt { display: flex; flex-direction: column; justify-content: center; font-family: var(--font); font-weight: 800;
+                 font-size: .6rem; line-height: 1.12; letter-spacing: .01em; white-space: nowrap; color: #fff; }
+}
+@media (max-width: 459px) {
+  .site-header .container { gap: 6px; padding: 0 14px; }
+  .site-header .brand img { height: 36px; }
+  .hdr-tc { padding-left: 7px; }
+  .hdr-tc img { height: 40px; }
+  .site-header .btn--primary { padding: 9px 11px; font-size: .76rem; gap: 6px; }
+  .site-header .btn--primary svg { width: 16px; height: 16px; }
+}
+@media (max-width: 389px) {
+  .site-header .brand img { height: 34px; }
+  .hdr-tc { margin-left: 0; padding-left: 6px; }
+  .site-header .btn--primary { padding: 9px 8px; }
+}
+/* 360-369px is ~8px short of fitting the side text, so it hides there too (badge stays). */
+@media (max-width: 369px) { .hdr-tc__txt { display: none; } }
+
+/* ---------- Oct 8, 2026: SEO/a11y/perf additions ---------- */
+/* <picture class="pic"> wrappers (tools/site_polish.py add a WebP source) must not change layout. */
+picture.pic { display: contents; }
+/* Orange text on navy panels. */
+.contact-cta .eyebrow, .buck__copy .eyebrow { color: var(--orange-on-navy); }
+/* Freshness line on tour pages (build-driven month). */
+.updated { margin: 10px 0 0; font-size: .78rem; font-weight: 600; color: var(--ink-2); }
+.updated svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 4px; color: var(--sea); }
+/* "Why a full day with CSA" block (full-day tours + Buck Island hub). */
+.why-full { background: var(--sand); border-left: 4px solid var(--orange); border-radius: var(--radius-sm); padding: 16px 18px; margin: 24px 0; }
+.why-full h2, .why-full h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--navy); }
+.why-full ul { margin: 0; padding-left: 1.1em; }
+.why-full li { margin: 4px 0; }
+/* Blog byline */
+.bmeta .byline { color: inherit; }
+.bmeta .byline a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.bmeta .byline a:hover, .bmeta .byline a:focus-visible { color: var(--orange-on-navy); }
+
+/* About: our story (Oct 8, 2026) */
+.ab-story { margin: 22px 0 0; padding: 4px 0 4px 16px; border-left: 3px solid var(--orange, #3E6383); }
+.ab-story h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.ab-story p { margin: 0; }
+
+/* Oct 20 2026: new CSA logo, per the CSA Brand Guide: horizontal lockup (cream reversed on the navy header),
+   48px tall on phones/tablets, 64px tall on desktop (>=200px wide everywhere), clear space on every side = height of the
+   C in CARIBBEAN (0.364 x logo height: 18px at 48px, 24px at 64px). The header grows to fit logo + clear space. */
+:root { --logo-h: 48px; --logo-cs: 18px; --header-h: 84px; }
+@media (min-width: 1024px) { :root { --logo-h: 64px; --logo-cs: 24px; --header-h: 112px; } }
+.site-header .brand { min-height: 0; padding: var(--logo-cs); margin-left: calc(-1 * var(--logo-cs)); }
+.site-header .brand img, .site-header .brand img[src] { height: var(--logo-h); width: auto; max-width: none; }
+.footer-brand img { width: auto; height: 48px; padding: 0; margin: 18px 0 32px; }
+@media (max-width: 699px) {
+  .site-header .container { gap: 6px; padding-left: 0; padding-right: 12px; }
+  .site-header .brand { margin-left: 0; margin-right: auto; }
+  .site-header .brand img { height: var(--logo-h); }
+  .hdr-tc { display: none; }               /* no room next to a 210px logo + clear space */
+  .site-header .btn--primary { display: none; }
+  .header-call { display: inline-flex; }   /* compact round call button instead of 'Call Us' */
+}
+@media (min-width: 1100px) { .hdr-tc { display: none; } }   /* with a 279px logo + clear space the badge would push the nav to 3 lines */
+
+/* ---------- Today's sunset bar (sunset hub + sunset tour pages) ---------- */
+.sun-today { background: var(--navy); color: #FBF8F4; padding: 14px 0; }
+.sun-today .container { max-width: 1100px; }
+.sun-today__line { margin: 0; text-align: center; font-weight: 700; font-size: 1.08rem; line-height: 1.4; }
+.sun-today__time { font-weight: 800; font-size: 1.22rem; white-space: nowrap; }
+.sun-today__approx { margin: 6px 0 0; text-align: center; font-size: .84rem; font-weight: 600; line-height: 1.45; color: rgba(251,248,244,.86); }
+.sun-today.is-live .sun-today__approx { display: none; }
+@media (min-width: 700px) {
+  .sun-today { padding: 16px 0; }
+  .sun-today__line { font-size: 1.2rem; }
+  .sun-today__time { font-size: 1.4rem; }
+}
+
+/* Dec 3, 2026: crisp type on the trust strip and tour cards.
+   "Book online" / "Instant confirmation" was Outfit at 13.12px with <strong>
+   computing to font-weight 900, which looked soft/muddy on navy. Tour card
+   titles and prices used fractional rem sizes (20.8px / 21.6px). */
+.trust li {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  font-synthesis: none;
+}
+.trust li strong,
+.trust strong {
+  font-weight: 700;
+}
+.tour-card__title { font-size: 21px; font-synthesis: none; }
+@media (min-width: 1180px) {
+  .tour-grid--4 .tour-card__title { font-size: 18px; }
+}
+.tour-card__price strong { font-size: 22px; font-synthesis: none; }

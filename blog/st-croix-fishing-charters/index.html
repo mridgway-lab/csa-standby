@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="HPtqLZn-asnhMlgcD3MtgoXxjVI_QwgRg81t-1QH5KM" />
+<meta name="google-site-verification" content="F3DL-iFVPw9u0iXadf9IcPBeJWrb8PBL05UiF3Q-Bs8" />
+<meta name="p:domain_verify" content="319870339a9e4ad0b3a26fce3895d76d"/>
+<!-- Analytics (deferred, Oct 8 2026): same IDs as the old WordPress site (GA4 G-590CBN7FT6 (GTM-W84GGX3 removed Oct 20: empty container), Hotjar 1232821,
+     Meta Pixel 1870667922991027; legacy UA dropped). Runs only on caribbeanseaadventures.com (and www). Staging (*.pages.dev),
+     local previews and other hosts load nothing, unless the URL has ?csa_analytics=1 (then GA4 runs in debug_mode, plus GTM and
+     Hotjar; the Meta Pixel stays off). The gtag / dataLayer / hj / fbq queues are created right away, so every visitor still gets
+     one GA4 page_view (one config call) and the Pixel PageView + ViewContent; the vendor scripts themselves load on the first
+     interaction, or after window load + first frame + browser idle (at most ~3.5 s later), so they stay off the critical path. -->
+<script>
+(function(w,d,l){
+  var prod=/(^|\.)caribbeanseaadventures\.com$/.test(l.hostname), test=/[?&]csa_analytics=1(&|$)/.test(l.search);
+  if(!prod&&!test)return;
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(){w.dataLayer.push(arguments);};
+  var cfg={linker:{domains:['xola.app','xola.com']}}; if(test&&!prod)cfg.debug_mode=true;
+  w.gtag('js',new Date()); w.gtag('config','G-590CBN7FT6',cfg);
+  w.hj=w.hj||function(){(w.hj.q=w.hj.q||[]).push(arguments);}; w._hjSettings={hjid:1232821,hjsv:6};
+  if(prod){ /* Meta Pixel queue: same base code and events as the old site (init, PageView, ViewContent) */
+    if(!w.fbq){var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments);};
+      if(!w._fbq)w._fbq=n; n.push=n; n.loaded=!0; n.version='2.0'; n.queue=[];}
+    w.fbq('init','1870667922991027'); w.fbq('track','PageView'); w.fbq('track','ViewContent');
+  }
+  var started=0, mkt=0, ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function load(src){var s=d.createElement('script');s.async=true;s.src=src;d.head.appendChild(s);}
+  function boot(){ /* GA4 (gtag.js): unchanged schedule */
+    if(started)return; started=1;
+    ev.forEach(function(e){w.removeEventListener(e,boot,true);});
+    load('https://www.googletagmanager.com/gtag/js?id=G-590CBN7FT6');
+  }
+  function bootMkt(e){ /* Speed fix (staged Oct 21): Hotjar + Meta Pixel wait for the visitor's first scroll/tap/key/mousemove, or 4 s after load. fbq/hj calls made before then stay queued in the stubs above. */
+    if(mkt)return; if(e&&e.type==='scroll'&&e.target!==d&&e.target!==w)return; /* ignore carousel/inner scrolls */ mkt=1;
+    ev.forEach(function(e){w.removeEventListener(e,bootMkt,true);});
+    load('https://static.hotjar.com/c/hotjar-1232821.js?sv=6');
+    if(prod)load('https://connect.facebook.net/en_US/fbevents.js');
+  }
+  ev.forEach(function(e){w.addEventListener(e,boot,{capture:true,passive:true});w.addEventListener(e,bootMkt,{capture:true,passive:true});});
+  function idle(){(w.requestIdleCallback||function(f){return setTimeout(f,1);})(boot,{timeout:3500});}
+  function afterLoad(){requestAnimationFrame(function(){setTimeout(idle,0);}); setTimeout(bootMkt,4000);}
+  if(d.readyState==='complete')afterLoad(); else w.addEventListener('load',afterLoad);
+  setTimeout(boot,8000); setTimeout(bootMkt,12000);
+})(window,document,location);
+</script>
+<script src="/csa-standby/js/csa-track.js?v=20261116a" defer></script>
+<title>St. Croix Fishing Charters: Prices, Trips & Tips | CSA</title>
+<meta name="description" content="Planning a fishing charter in St. Croix? Prices for 4, 6 and 8 hour private trips, what you might catch, what’s included, what to bring and how to choose.">
+<link rel="canonical" href="https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/">
+<meta name="theme-color" content="#272D7A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Caribbean Sea Adventures">
+<meta property="og:title" content="St. Croix Fishing Charters: Prices, Trips & Tips | CSA">
+<meta property="og:description" content="Deep water starts close to St. Croix, which makes it a great island for a half or full day of fishing. How our private sport fishing and spearfishing charters work, what they cost and what to bring.">
+<meta property="og:url" content="https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/">
+<meta property="og:image" content="https://caribbeanseaadventures.com/assets/img/bl-fishing-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/brand/csa-favicon-2026-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/csa-standby/apple-touch-icon.png">
+<link rel="preload" href="/csa-standby/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/csa-standby/assets/fonts/librecaslon-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/csa.css?v=20261203blur">
+<link rel="stylesheet" href="../../css/info.css?v=20261023seo1">
+<link rel="stylesheet" href="../../css/blog.css?v=20261023seo1">
+<link rel="preload" as="image" imagesrcset="../../assets/img/bl-fishing-480.jpg 480w, ../../assets/img/bl-fishing-760.jpg 760w, ../../assets/img/bl-fishing-1200.jpg 1066w" imagesizes="(min-width: 1080px) 1000px, 100vw" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/#article",
+      "headline": "St. Croix Fishing Charters: Sport Fishing and Spearfishing Explained",
+      "name": "St. Croix Fishing Charters: Prices, Trips & Tips",
+      "description": "Planning a fishing charter in St. Croix? Prices for 4, 6 and 8 hour private trips, what you might catch, what’s included, what to bring and how to choose.",
+      "image": [
+        "https://caribbeanseaadventures.com/assets/img/bl-fishing-og.jpg",
+        "https://caribbeanseaadventures.com/assets/img/bl-fishing-1200.jpg"
+      ],
+      "datePublished": "2026-10-01",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Capt Matt Ridgway",
+        "jobTitle": "Owner & Captain",
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "publisher": {
+        "@id": "https://caribbeanseaadventures.com/#localbusiness"
+      },
+      "mainEntityOfPage": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/",
+      "url": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/",
+      "articleSection": "Fishing",
+      "keywords": "st croix fishing charters",
+      "wordCount": 939,
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://caribbeanseaadventures.com/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://caribbeanseaadventures.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://caribbeanseaadventures.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fishing",
+          "item": "https://caribbeanseaadventures.com/blog/category/fishing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "St. Croix Fishing Charters: Prices, Trips & Tips",
+          "item": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caribbeanseaadventures.com/blog/st-croix-fishing-charters/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a fishing charter in St. Croix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private sport fishing and spearfishing charters for up to 6 guests are $1000 for 4 hours, $1300 for 6 hours and $1600 for 8 hours, for the whole boat. A $300 deposit is taken when you book online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who runs the fishing charters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our partners Day Break Charters LLC, a private St. Croix charter company whose captains are certified by the U.S. Coast Guard. You book on Day Break Charters’ secure booking site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need fishing experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Beginners and experts are welcome on both sport fishing and spearfishing, and the crew will teach you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fish at Buck Island?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The National Park Service prohibits fishing throughout Buck Island Reef National Monument, so charters fish outside the park."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we keep the fish we catch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you’re welcome to keep your catch, and the crew will gladly clean it to your preference."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script>
+/* Speed fix 2026-11-24: load Xola checkout.js on first Book Now hover/touch/focus, or after idle (5s). Every Book Now already has a working hosted-checkout href if the script is not ready. */
+(function(d){var done=0;function load(){if(done)return;done=1;["pointerover","touchstart","focusin"].forEach(function(e){d.removeEventListener(e,on,true)});var s=d.createElement("script");s.src="https://xola.com/checkout.js";s.defer=true;d.head.appendChild(s)}function on(e){var t=e.target;if(t&&t.closest&&t.closest(".xola-checkout"))load()}["pointerover","touchstart","focusin"].forEach(function(e){d.addEventListener(e,on,true)});function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1)})(load,{timeout:5000})}if(d.readyState==="complete")idle();else window.addEventListener("load",idle)})(document);
+</script>
+<link rel="stylesheet" href="../../css/brand.css?v=20261203blur">
+<script src="/csa-standby/js/csa-weather.js?v=20261022hs1" defer></script>
+<style>.wx-static{position:relative;max-width:1200px;margin:0 auto;padding:12px var(--gutter,24px) 0}.wx-static .hero-wx{position:static}</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "LocalBusiness",
+        "TravelAgency"
+      ],
+      "@id": "https://caribbeanseaadventures.com/#localbusiness",
+      "name": "Caribbean Sea Adventures",
+      "legalName": "DTRT Enterprises, LLC",
+      "url": "https://caribbeanseaadventures.com/",
+      "description": "Buck Island snorkel tours, sailing trips, sunset cruises and private boat charters from St. Croix, U.S. Virgin Islands. Authorized concessioner of the National Park Service at Buck Island Reef National Monument. Taking guests to Buck Island since the 1970s; run by the Ridgway family since 2015.",
+      "telephone": "+1-340-773-2628",
+      "email": "info@caribbeanseaadventures.com",
+      "image": "https://caribbeanseaadventures.com/assets/og/tile1-celebration.jpg",
+      "logo": "https://caribbeanseaadventures.com/assets/brand/csa-logo-2026-navy-600.png",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1102 King St Suite 12",
+        "addressLocality": "Christiansted",
+        "addressRegion": "VI",
+        "postalCode": "00820",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        {
+          "@type": "TouristAttraction",
+          "name": "Buck Island Reef National Monument"
+        }
+      ],
+      "sameAs": [
+        "https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html",
+        "https://www.facebook.com/buckisland",
+        "https://www.instagram.com/caribbeanseaadventures/",
+        "https://twitter.com/caribbeanseaadv",
+        "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+        "https://www.youtube.com/@csa-n5m"
+      ],
+      "award": "Tripadvisor Travelers' Choice 2026",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.7474256,
+        "longitude": -64.7038567
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+      "employee": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Matt Ridgway",
+        "honorificPrefix": "Capt",
+        "jobTitle": "Owner & Captain",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "currenciesAccepted": "USD"
+    }
+  ]
+}
+</script>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 3.6 2.1-.8 1.3L11 13V7h2v5.6z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="currentColor" d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4zm-1.5 15.5-4-4 1.4-1.4 2.6 2.6 6.1-6.1 1.4 1.4-7.5 7.5z"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path fill="currentColor" d="M20 21c-1.4 0-2.8-.5-4-1.3a7 7 0 0 1-8 0A6.9 6.9 0 0 1 4 21H2v2h2c1.4 0 2.7-.3 4-1a8.7 8.7 0 0 0 8 0c1.3.7 2.6 1 4 1h2v-2h-2zM3.9 19H4c1.6 0 3-.9 4-2 1 1.1 2.4 2 4 2s3-.9 4-2c1 1.1 2.4 2 4 2h.1l1.9-6.7c.1-.3 0-.6-.1-.8-.2-.2-.4-.4-.7-.4L20 11V6c0-1.1-.9-2-2-2h-3V1H9v3H6a2 2 0 0 0-2 2v5l-1.3.4c-.3.1-.5.2-.6.5-.1.2-.2.5-.1.7L3.9 19zM6 6h12v4.3L12 8.4 6 10.3V6z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 9V7c0-.9.6-1 1-1h3V2h-4c-3.3 0-4 2.5-4 4v3H7v4h3v9h4v-9h3.4l.6-4h-4z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.8c-.1-1.6-.4-3-1.6-4.1-1.2-1.2-2.6-1.5-4.1-1.6C14.6 2 9.4 2 7.8 2.1c-1.6.1-3 .4-4.1 1.6C2.5 4.8 2.2 6.2 2.1 7.8 2 9.4 2 14.6 2.1 16.2c.1 1.6.4 3 1.6 4.1 1.2 1.2 2.6 1.5 4.1 1.6 1.6.1 6.8.1 8.4 0 1.6-.1 3-.4 4.1-1.6 1.2-1.2 1.5-2.6 1.6-4.1.1-1.6.1-6.8 0-8.4zm-2.1 10.3a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.1 4.4C7.4 3.9 10.5 4 12 4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9.1L.5 2h7l4.8 6.4L17.8 2zm-1.2 18h1.9L6.5 3.9h-2L16.6 20z"/></symbol>
+  <symbol id="i-ta" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.5c-2.6 0-5.1.7-7.2 2.1H1l1.7 1.9a5 5 0 1 0 6.9 7.2L12 19.3l2.4-2.6a5 5 0 1 0 6.9-7.2L23 7.6h-3.8A13 13 0 0 0 12 5.5zm-5.9 3.9a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zm11.8 0a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zM12 7.3c1.4 0 2.8.3 4 .8a5 5 0 0 0-4 4.9 5 5 0 0 0-4-4.9c1.2-.5 2.6-.8 4-.8zm-5.9 3.9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11.8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path fill="currentColor" d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a2 2 0 0 0-2 2v2h20V9a2 2 0 0 0-2-2zM9 7a1 1 0 1 1 1-1v1H9zm6 0h-1V6a1 1 0 1 1 1 1zM3 13v7a2 2 0 0 0 2 2h6v-9H3zm10 9h6a2 2 0 0 0 2-2v-7h-8v9z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar topbar--nowx">
+  <div class="container">
+    <a href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>(340) 773-2628</a>
+    <a href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>info@caribbeanseaadventures.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/csa-standby/" aria-label="Caribbean Sea Adventures home">
+      <img src="../../assets/brand/csa-logo-2026-navy-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures">
+    </a>
+    <a class="hdr-tc" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor Travelers&rsquo; Choice 2026 &mdash; read our reviews"><img src="../../assets/brand/ta-tc-2026-header-roundel-wordmark-white.png" width="86" height="113" alt="Tripadvisor Travelers&rsquo; Choice 2026"><span class="hdr-tc__txt" aria-hidden="true"><span>Travelers&rsquo;</span><span>Choice</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+        <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+        <li><a href="/csa-standby/sunset-charters/">Sunset</a></li>
+        <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ships</a></li>
+        <li><details><summary>Parasail / Fishing</summary>
+          <ul>
+            <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+            <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+            <li><a href="/csa-standby/tour/sport-fishing/">Sport Fishing</a></li>
+            <li><a href="/csa-standby/tour/spear-fishing/">Spear Fishing</a></li>
+          </ul></details></li>
+        <li><a href="/csa-standby/blog/">Blog</a></li>
+        <li><a href="/csa-standby/contact-us/">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="header-call" href="tel:+13407732628" aria-label="Call (340) 773-2628"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+    <a class="btn btn--primary" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Us</a>
+    <details class="mmenu">
+      <summary aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></summary>
+      <div class="mmenu__panel">
+        <ul>
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Sails &amp; Cruises</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog &amp; Travel Guides</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact</a></li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (340) 773-2628</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+<div class="wx-static"><div class="hero-wx"><span class="wx wx--hero" id="csa-wx" data-mode="hero" role="status" aria-label="Current weather in St. Croix"></span></div></div>
+<header class="bhead bhead--post" aria-labelledby="post-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/csa-standby/">Home</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/">Blog</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/category/fishing/">Fishing</a><span aria-hidden="true">/</span><span aria-current="page">St. Croix Fishing Charters: Prices, Trips & Tips</span></nav>
+    <a class="bcat" href="/csa-standby/blog/category/fishing/">Fishing</a>
+    <h1 id="post-title">St. Croix Fishing Charters: Sport Fishing and Spearfishing Explained</h1>
+    <p class="bmeta"><span class="byline">By <a href="/csa-standby/about-us/">Capt Matt Ridgway</a>, owner &amp; captain</span><span>Updated <time datetime="2026-12-06">December 6, 2026</time></span><span>5 min read</span></p>
+  </div>
+</header>
+<figure class="bhero"><div class="bhero__in">
+  <picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-fishing-480.webp 480w, ../../assets/img/bl-fishing-760.webp 760w, ../../assets/img/bl-fishing-1200.webp 1066w" sizes="(min-width: 1080px) 1000px, 100vw"><img src="../../assets/img/bl-fishing-760.jpg" srcset="../../assets/img/bl-fishing-480.webp 480w, ../../assets/img/bl-fishing-640.webp 640w, ../../assets/img/bl-fishing-760.webp 760w, ../../assets/img/bl-fishing-960.webp 960w, ../../assets/img/bl-fishing-1200.webp 1066w" sizes="(min-width: 1080px) 1000px, 100vw" width="1066" height="600" fetchpriority="high" alt="Sport fishing boat with rods rigged heading offshore from St. Croix"></picture>
+  <figcaption>Heading offshore with our partners Day Break Charters.</figcaption>
+</div></figure>
+<article class="post">
+  <div class="container post__grid">
+    <div class="post__body">
+      <div class="ktk"><h2>Key takeaways</h2><ul><li>Private sport fishing and spearfishing charters for up to 6 guests: 4 hours $1000, 6 hours $1300, 8 hours $1600 per boat.</li><li>Run by our partners Day Break Charters from Green Cay Marina, with U.S. Coast Guard certified captains.</li><li>Beginners are welcome. Gear and bait are included, and you can keep your catch.</li><li>Fishing isn’t allowed inside Buck Island Reef National Monument, so charters fish outside it.</li></ul></div>
+      <nav class="toc toc--inline" aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#prices">How much is a fishing charter in St. Croix?</a></li><li><a href="#sport-or-spear">Sport fishing or spearfishing?</a></li><li><a href="#what-you-catch">What can you catch in St. Croix?</a></li><li><a href="#who">Who are fishing charters for?</a></li><li><a href="#choose-length">4, 6 or 8 hours?</a></li><li><a href="#included">What’s included</a></li><li><a href="#bring">What to bring on a fishing charter</a></li><li><a href="#where">Where do fishing charters leave from?</a></li><li><a href="#cancel">Cancellation and weather</a></li><li><a href="#spear-tips">What to expect on a spearfishing trip</a></li><li><a href="#booking">How to book</a></li><li><a href="#groups">Bigger groups and mixed groups</a></li><li><a href="#more">Make a day of it</a></li></ol></nav>
+
+<p>St. Croix is a great island for fishing because deep water is close. From the overlook on Buck Island, the National Park Service says, you can see where the island’s shelf <a href="https://www.nps.gov/buis/planyourvisit/outdooractivities.htm">falls away into the Puerto Rico Trench</a>, 5,000 feet deep. That deep water is where offshore anglers go looking for big game fish. Our private fishing and spearfishing charters are run by our partners <strong>Day Break Charters</strong> from Green Cay Marina, east of Christiansted. Here’s how they work.</p>
+
+<h2 id="prices">How much is a fishing charter in St. Croix?</h2>
+<p>Every charter is private: the whole boat for your group of up to 6 guests. Prices are the same for sport fishing and spearfishing.</p>
+<div class="tbl"><table>
+<thead><tr><th>Charter</th><th>Leaves</th><th>Price per boat</th></tr></thead>
+<tbody>
+<tr><td>4 hours</td><td>7 am or 12 pm</td><td>$1000</td></tr>
+<tr><td>6 hours</td><td>7 am or 12 pm</td><td>$1300</td></tr>
+<tr><td>8 hours</td><td>7 am</td><td>$1600</td></tr>
+</tbody></table></div>
+<p>A $300 deposit is taken when you book online on Day Break Charters’ secure booking site. Crew gratuity isn’t included (20–25% is typical).</p>
+<aside class="post-cta" aria-label="Trips mentioned in this guide">
+  <p class="post-cta__label">Trips mentioned in this guide</p>
+  <ul class="tour-grid tour-grid--2">
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/sport-fishing/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/card-fish-sport-480.webp 480w, ../../assets/img/card-fish-sport-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-fish-sport-800.jpg" srcset="../../assets/img/card-fish-sport-480.webp 480w, ../../assets/img/card-fish-sport-640.webp 640w, ../../assets/img/card-fish-sport-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="500" loading="lazy" alt="An angler on a St. Croix fishing charter holding up a wahoo"></picture>
+          <span class="tour-card__price"><small>From</small><strong>$1000</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/sport-fishing/">Sport Fishing</a></h3>
+          <p class="tour-card__tag">4, 6 or 8 hours &middot; Up to 6 guests &middot; Green Cay Marina</p>
+          <p class="tour-card__prices"><span class="nw">4 h $1000</span> &middot; <span class="nw">6 h $1300</span> &middot; <span class="nw">8 h $1600</span> per boat</p>
+          <p class="tour-card__desc">Offshore or close to shore with our partners Day Break Charters: wahoo, mahi, tuna and more. Gear and bait included.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm" href="https://book.daybreakchartersstx.com/category/1?aff=12" target="_blank" rel="noopener">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/sport-fishing/">More Info<span class="sr-only"> about Sport Fishing</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/spear-fishing/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/card-fish-spear-480.webp 480w, ../../assets/img/card-fish-spear-480.webp 480w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-fish-spear-480.jpg" srcset="../../assets/img/card-fish-spear-480.webp 480w, ../../assets/img/card-fish-spear-480.webp 480w" sizes="(min-width: 620px) 340px, 88vw" width="480" height="300" loading="lazy" alt="A spearfisher underwater with a speared mahi in deep blue water"></picture>
+          <span class="tour-card__price"><small>From</small><strong>$1000</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/spear-fishing/">Spearfishing</a></h3>
+          <p class="tour-card__tag">4, 6 or 8 hours &middot; Up to 6 guests &middot; Green Cay Marina</p>
+          <p class="tour-card__prices"><span class="nw">4 h $1000</span> &middot; <span class="nw">6 h $1300</span> &middot; <span class="nw">8 h $1600</span> per boat</p>
+          <p class="tour-card__desc">A guided spearfishing trip with our partners Day Break Charters. Beginners welcome; spear, mask and fins included.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm" href="https://book.daybreakchartersstx.com/category/3?aff=12" target="_blank" rel="noopener">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/spear-fishing/">More Info<span class="sr-only"> about Spearfishing</span></a>
+          </div>
+        </div>
+      </li>
+  </ul>
+</aside>
+
+<h2 id="sport-or-spear">Sport fishing or spearfishing?</h2>
+<h3>Sport fishing</h3>
+<p>Rod-and-reel <a href="/csa-standby/tour/sport-fishing/">sport fishing</a>, offshore or closer to shore, for wahoo, mahi, tuna and more. Fishing gear and bait are included, and the crew will teach beginners. You’re welcome to keep your catch, and the crew will gladly clean it to your preference.</p>
+<h3>Spearfishing</h3>
+<p>A guided <a href="/csa-standby/tour/spear-fishing/">spearfishing</a> trip with spear, snorkel mask and fins included. Beginners are welcome, and your guide will show you how it’s done.</p>
+
+<h2 id="what-you-catch">What can you catch in St. Croix?</h2>
+<p>Offshore, St. Croix anglers head for the drop-off, where the shelf falls into deep water. Trolling along the edge is where you have a chance at <strong>wahoo, mahi mahi, tuna and billfish such as marlin</strong>. Diving seabirds are a good sign that fish are feeding near the surface. Closer to shore, there’s fishing in the shallows too. What you catch depends on the season and the day, and your captain will choose where to fish based on the conditions.</p>
+<div class="tip"><p><strong>Good to know:</strong> fishing is prohibited throughout Buck Island Reef National Monument, so charters fish outside the park (<a href="https://www.nps.gov/buis/planyourvisit/outdooractivities.htm">NPS: outdoor activities</a>). For rules on size and bag limits, ask your captain.</p></div>
+
+<h2 id="who">Who are fishing charters for?</h2>
+<p>Everyone from first-timers to experienced anglers. The charters are family-friendly, no experience is needed, and the crew will help everyone, from kids catching their first fish to anglers who know exactly what they’re after. With up to 6 guests and the whole boat to yourselves, you can fish the way your group wants.</p>
+
+<h2 id="choose-length">4, 6 or 8 hours?</h2>
+<ul>
+<li><strong>4 hours ($1000):</strong> a good first trip or a half day that leaves time for something else. Choose a 7 am or 12 pm start.</li>
+<li><strong>6 hours ($1300):</strong> more time to run offshore and work the fish. Also 7 am or 12 pm.</li>
+<li><strong>8 hours ($1600):</strong> a full day on the water from 7 am, for the most time chasing big fish.</li>
+</ul>
+
+<h2 id="included">What’s included</h2>
+<div class="tbl"><table>
+<thead><tr><th>Sport fishing</th><th>Spearfishing</th></tr></thead>
+<tbody>
+<tr><td>Fishing gear and bait</td><td>Guide</td></tr>
+<tr><td>Bottled water and ice</td><td>Spear, snorkel mask and fins</td></tr>
+<tr><td>Keep your catch, cleaned</td><td>Bottled water and ice</td></tr>
+</tbody></table></div>
+
+<h2 id="bring">What to bring on a fishing charter</h2>
+<ul>
+<li>Snacks and drinks for your group. You can bring your own, including alcohol, but no glass bottles.</li>
+<li>Reef-safe sunscreen. No spray-on sunscreen, please.</li>
+<li>A hat and sunglasses</li>
+<li>A camera for the catch</li>
+<li>Cash for your crew’s gratuity</li>
+</ul>
+
+<h2 id="where">Where do fishing charters leave from?</h2>
+<p>Charters leave from <strong>Green Cay Marina</strong>, east of Christiansted. Your booking confirmation shows the exact dock. Please arrive a little early so you can load up and go at your start time.</p>
+
+<h2 id="cancel">Cancellation and weather</h2>
+<ul>
+<li>Cancel at least 72 hours before your charter for a full refund of your deposit or payment.</li>
+<li>Cancellations less than 72 hours before the charter forfeit the entire deposit.</li>
+<li>If the captain cancels for bad weather, you get a full refund.</li>
+</ul>
+
+<h2 id="spear-tips">What to expect on a spearfishing trip</h2>
+<p>Spearfishing trips are guided, and beginners are welcome: you don’t need to have done it before, and your guide will show you how it’s done. The spear, snorkel mask and fins are provided, along with bottled water and ice, so all you need to bring is your swimsuit, reef-safe sunscreen and snacks. It’s the same private charter as sport fishing, for up to 6 guests, at the same prices. Like sport fishing, spearfishing happens outside Buck Island Reef National Monument, where the NPS prohibits fishing and collecting of any kind.</p>
+
+<h2 id="booking">How to book</h2>
+<ol>
+<li><strong>Pick sport fishing or spearfishing</strong>, then choose 4, 6 or 8 hours and your start time.</li>
+<li><strong>Book on Day Break Charters’ secure site</strong> through the Book Now buttons on this page. A $300 deposit holds your date.</li>
+<li><strong>Check your confirmation</strong> for the exact dock at Green Cay Marina.</li>
+<li><strong>Pack snacks and drinks</strong> (no glass), reef-safe sunscreen, a hat and sunglasses, and cash for the crew.</li>
+</ol>
+<p>Not sure which trip is right, or have a question before you book? Call us on (340) 773-2628 or email <a href="mailto:info@caribbeanseaadventures.com">info@caribbeanseaadventures.com</a> and we’ll help you plan it.</p>
+
+<h2 id="groups">Bigger groups and mixed groups</h2>
+<p>Each charter takes up to 6 guests. If your group is bigger, or only some of you want to fish, call us and we’ll talk through the options. Our own boats run private Buck Island snorkel, sailing and sunset charters from the same marina, so the rest of your group can spend the day on the reef or at Turtle Beach while the anglers head offshore. Smooth Recovery, Inconceivable and Good Times all leave from Green Cay Marina.</p>
+
+<h2 id="more">Make a day of it</h2>
+<p>Not everyone in your group into fishing? Our <a href="/csa-standby/private-charters/">private Buck Island charters</a> start at $900 per boat, and <a href="/csa-standby/tour/parasail-virgin-islands/">parasailing</a> starts at $95. For the snorkelers, see our guide to <a href="/csa-standby/blog/best-snorkeling-in-st-croix/">the best snorkeling in St. Croix</a>, or browse <a href="/csa-standby/fishing-charters/">all fishing charters</a>.</p>
+
+      <div class="author"><img src="../../assets/brand/csa-site-icon-2026-512.png" width="56" height="56" loading="lazy" alt="">
+  <p><strong>Caribbean Sea Adventures</strong>An authorized National Park Service concessioner at Buck Island, running snorkel, sailing and sunset trips from Christiansted and Green Cay Marina, St. Croix, with U.S. Coast Guard licensed captains.</p></div>
+      <div class="srcs"><h2>Sources</h2><ul><li><a href="https://www.nps.gov/buis/planyourvisit/outdooractivities.htm" target="_blank" rel="noopener">NPS: Outdoor activities (Puerto Rico Trench view; fishing prohibited in the monument)</a></li><li><a href="/csa-standby/fishing-charters/">Fishing Charters page (Day Break Charters prices and policies)</a></li><li>Prices, times and policies: Caribbean Sea Adventures booking system (Xola) and partner checkouts; prices rechecked against our tour pages December 6, 2026.</li></ul></div>
+    </div>
+    <aside class="post__side" aria-label="Guide navigation and booking"><div class="side__in">
+      <nav class="toc " aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#prices">How much is a fishing charter in St. Croix?</a></li><li><a href="#sport-or-spear">Sport fishing or spearfishing?</a></li><li><a href="#what-you-catch">What can you catch in St. Croix?</a></li><li><a href="#who">Who are fishing charters for?</a></li><li><a href="#choose-length">4, 6 or 8 hours?</a></li><li><a href="#included">What’s included</a></li><li><a href="#bring">What to bring on a fishing charter</a></li><li><a href="#where">Where do fishing charters leave from?</a></li><li><a href="#cancel">Cancellation and weather</a></li><li><a href="#spear-tips">What to expect on a spearfishing trip</a></li><li><a href="#booking">How to book</a></li><li><a href="#groups">Bigger groups and mixed groups</a></li><li><a href="#more">Make a day of it</a></li></ol></nav>
+      <div class="side__book">
+  <h2>Sport Fishing</h2>
+  <p>4, 6 or 8 hours &middot; Up to 6 guests &middot; Green Cay Marina &middot; from $1000</p>
+  <a class="btn btn--primary" href="https://book.daybreakchartersstx.com/category/1?aff=12" target="_blank" rel="noopener">Book Now</a>
+  <a class="btn btn--outline-light" href="tel:+13407732628">Call (340)&nbsp;773-2628</a>
+</div>
+    </div></aside>
+  </div>
+</article>
+<section class="section section--sand" aria-labelledby="faq-title">
+  <div class="container post-faq">
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+    <div class="faq__list">
+      <details class="faq__item" open>
+        <summary>How much is a fishing charter in St. Croix?</summary>
+        <p>Private sport fishing and spearfishing charters for up to 6 guests are $1000 for 4 hours, $1300 for 6 hours and $1600 for 8 hours, for the whole boat. A $300 deposit is taken when you book online.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Who runs the fishing charters?</summary>
+        <p>Our partners Day Break Charters LLC, a private St. Croix charter company whose captains are certified by the U.S. Coast Guard. You book on Day Break Charters’ secure booking site.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Do I need fishing experience?</summary>
+        <p>No. Beginners and experts are welcome on both sport fishing and spearfishing, and the crew will teach you.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Can you fish at Buck Island?</summary>
+        <p>No. The National Park Service prohibits fishing throughout Buck Island Reef National Monument, so charters fish outside the park.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Can we keep the fish we catch?</summary>
+        <p>Yes, you’re welcome to keep your catch, and the crew will gladly clean it to your preference.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="rel-title">
+  <div class="container">
+    <h2 id="rel-title" class="section-head">Related Guides</h2>
+    <ul class="bgrid">
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/st-croix-private-boat-charter-vs-group-tour/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-charters-480.webp 480w, ../../assets/img/bl-charters-760.webp 760w, ../../assets/img/bl-charters-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-charters-760.jpg" srcset="../../assets/img/bl-charters-480.webp 480w, ../../assets/img/bl-charters-640.webp 640w, ../../assets/img/bl-charters-760.webp 760w, ../../assets/img/bl-charters-960.webp 960w, ../../assets/img/bl-charters-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Aerial view of Caribbean Sea Adventures boats on turquoise water off St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Buck Island Guides</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/st-croix-private-boat-charter-vs-group-tour/">Private Boat Charter vs Group Tour in St. Croix</a></h3>
+    <p class="bcard__ex">Group tours are priced per person, private charters per boat. How the two compare on cost, flexibility and group size, and which one fits your trip.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/things-to-do-in-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-things-480.webp 480w, ../../assets/img/bl-things-760.webp 760w, ../../assets/img/bl-things-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-things-760.jpg" srcset="../../assets/img/bl-things-480.webp 480w, ../../assets/img/bl-things-640.webp 640w, ../../assets/img/bl-things-760.webp 760w, ../../assets/img/bl-things-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Organ pipe cactus and dry forest above a turquoise bay on St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Things to Do in St. Croix</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix: A Local Crew’s Island Guide</a></h3>
+    <p class="bcard__ex">St. Croix rewards people who mix time on the water with time on land. Our crew’s favorite things to do, from Buck Island and sunset sails to forts, wildlife refuges and the first sunrise in the U.S.</p>
+    <p class="bcard__meta">9 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/parasailing-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-parasail-480.webp 480w, ../../assets/img/bl-parasail-760.webp 760w, ../../assets/img/bl-parasail-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-parasail-760.jpg" srcset="../../assets/img/bl-parasail-480.webp 480w, ../../assets/img/bl-parasail-640.webp 640w, ../../assets/img/bl-parasail-760.webp 760w, ../../assets/img/bl-parasail-960.webp 960w, ../../assets/img/bl-parasail-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Parasail boat with an orange parachute flying behind it over blue water in St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Things to Do in St. Croix</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/parasailing-st-croix/">Parasailing in St. Croix: Prices, Ages & What to Expect</a></h3>
+    <p class="bcard__ex">Thinking about parasailing over Christiansted harbor? Here’s what it costs, how long you’re in the air, who can fly, and how to get the most out of your flight.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+    </ul>
+  </div>
+</section>
+<section class="section section--sand bhelp-wrap" aria-labelledby="help-title">
+  <div class="container bhelp">
+    <h2 id="help-title">Plan Your Day on the Water</h2>
+    <div class="rline">
+      <img src="../../assets/brand/tripadvisor-travelers-choice-2026.png" width="200" height="262" loading="lazy" alt="Tripadvisor Travelers' Choice 2026">
+      <p class="rline__score"><strong>4.9</strong><span aria-hidden="true" class="rline__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>on Tripadvisor &middot; 3,000+ reviews &middot; Travelers&rsquo; Choice 2026</span></p>
+      <a class="rline__link" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener">Read reviews</a>
+    </div>
+    <p class="bages"><strong>Buck Island &amp; sunset tour ages:</strong> Adults 18+ / Young Adults 3&ndash;17 / Tiny Humans 0&ndash;2 free</p>
+    <p class="more-trips">
+      <a href="/csa-standby/buck-island-tours/">Buck Island tours from $65</a>
+      <a href="/csa-standby/private-charters/">Private charters from $900</a>
+      <a href="/csa-standby/sunset-charters/">Sunset cruises $45 per adult</a>
+      <a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing from $95</a>
+    </p>
+    <p class="discounts"><svg aria-hidden="true"><use href="#i-users"/></svg><span>Groups of 10+ save 10% on half day trips. <span class="discounts__ask">Senior &amp; military discounts available. Call for local rate: <a class="tel-link" href="tel:+13407732628">(340)&nbsp;773-2628</a>.</span></span></p>
+  </div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section class="contact-cta" aria-labelledby="contact-title">
+  <div class="contact-cta__bg"><picture class="pic"><source type="image/webp" srcset="../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw"><img src="../../assets/img/contact-band-1600.jpg" srcset="../../assets/img/contact-band-640.webp 640w, ../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-960.webp 960w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt=""></picture></div>
+  <div class="container">
+    <span class="eyebrow">We're here to help</span>
+    <h2 id="contact-title">Any Questions? Contact Us Today!</h2>
+    <p>Not sure which trip is right for your group? Call or email and we'll help you plan it.</p>
+    <div class="contact-cta__grid">
+      <a class="contact-tile" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Call</small><span>(340) 773-2628</span></div></a>
+      <a class="contact-tile contact-tile--email" href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><span>info@caribbeanseaadventures.com</span></div></a>
+      <a class="contact-tile" href="/csa-standby/contact-us/"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><small>Get in Touch</small><span>Directions, map &amp; parking</span></div></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn--primary" href="/csa-standby/fishing-charters/"><span>Book a Charter</span> <small>From $1000 per boat</small></a>
+  <a class="btn btn--outline" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/brand/csa-logo-2026-cream-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures" loading="lazy" decoding="async">
+        <ul class="footer-contact">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>1102 King St Suite 12<br>Christiansted, VI 00820</span></li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+13407732628">(340) 773-2628</a></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@caribbeanseaadventures.com">info@caribbeanseaadventures.com</a></li>
+          <li class="footer-hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Open daily, 8 AM&ndash;5 PM</span></li>
+        </ul>
+        <div class="social">
+          <a href="https://www.facebook.com/buckisland" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/caribbeanseaadventures/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="https://twitter.com/caribbeanseaadv" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+          <a href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg aria-hidden="true"><use href="#i-ta"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-tours">
+        <h3>Tours</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/catamaran-charters/">Catamaran Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Charters</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/about-us/">About Us</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact Us</a></li>
+          <li><a href="https://g.page/r/CWqS7YPta7FEEBM/review?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=reviews" target="_blank" rel="noopener">Leave us a Google review</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/environmental-notice/">Environmental Notice</a></li>
+          <li><a href="/csa-standby/gift-certificates/">Gift Certificates</a></li>
+          <li><a href="/csa-standby/booking-terms/">Booking Terms</a></li>
+          <li><a href="/csa-standby/cancellation-policy/">Cancellation Policy</a></li>
+          <li><a href="/csa-standby/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/csa-standby/accessibility/">Accessibility</a></li>
+        </ul>
+              </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Caribbean Sea Adventures. All rights reserved.</span>
+      <span>Christiansted, St. Croix, U.S. Virgin Islands</span>
+    </div>
+  </div>
+</footer>
+<script>
+/* ~0.3 KB: slide the phone bar up once the page header is out of view. */
+(function(){
+  var hero=document.querySelector('.hero, .ihead, .bhead'), bar=document.getElementById('mbar');
+  if(hero && bar && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ bar.classList.toggle('is-on', !e[0].isIntersecting); }).observe(hero);
+  } else if(bar){ bar.classList.add('is-on'); }
+})();
+</script>
+</body>
+</html>

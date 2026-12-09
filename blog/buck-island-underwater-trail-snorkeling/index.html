@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="HPtqLZn-asnhMlgcD3MtgoXxjVI_QwgRg81t-1QH5KM" />
+<meta name="google-site-verification" content="F3DL-iFVPw9u0iXadf9IcPBeJWrb8PBL05UiF3Q-Bs8" />
+<meta name="p:domain_verify" content="319870339a9e4ad0b3a26fce3895d76d"/>
+<!-- Analytics (deferred, Oct 8 2026): same IDs as the old WordPress site (GA4 G-590CBN7FT6 (GTM-W84GGX3 removed Oct 20: empty container), Hotjar 1232821,
+     Meta Pixel 1870667922991027; legacy UA dropped). Runs only on caribbeanseaadventures.com (and www). Staging (*.pages.dev),
+     local previews and other hosts load nothing, unless the URL has ?csa_analytics=1 (then GA4 runs in debug_mode, plus GTM and
+     Hotjar; the Meta Pixel stays off). The gtag / dataLayer / hj / fbq queues are created right away, so every visitor still gets
+     one GA4 page_view (one config call) and the Pixel PageView + ViewContent; the vendor scripts themselves load on the first
+     interaction, or after window load + first frame + browser idle (at most ~3.5 s later), so they stay off the critical path. -->
+<script>
+(function(w,d,l){
+  var prod=/(^|\.)caribbeanseaadventures\.com$/.test(l.hostname), test=/[?&]csa_analytics=1(&|$)/.test(l.search);
+  if(!prod&&!test)return;
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(){w.dataLayer.push(arguments);};
+  var cfg={linker:{domains:['xola.app','xola.com']}}; if(test&&!prod)cfg.debug_mode=true;
+  w.gtag('js',new Date()); w.gtag('config','G-590CBN7FT6',cfg);
+  w.hj=w.hj||function(){(w.hj.q=w.hj.q||[]).push(arguments);}; w._hjSettings={hjid:1232821,hjsv:6};
+  if(prod){ /* Meta Pixel queue: same base code and events as the old site (init, PageView, ViewContent) */
+    if(!w.fbq){var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments);};
+      if(!w._fbq)w._fbq=n; n.push=n; n.loaded=!0; n.version='2.0'; n.queue=[];}
+    w.fbq('init','1870667922991027'); w.fbq('track','PageView'); w.fbq('track','ViewContent');
+  }
+  var started=0, mkt=0, ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function load(src){var s=d.createElement('script');s.async=true;s.src=src;d.head.appendChild(s);}
+  function boot(){ /* GA4 (gtag.js): unchanged schedule */
+    if(started)return; started=1;
+    ev.forEach(function(e){w.removeEventListener(e,boot,true);});
+    load('https://www.googletagmanager.com/gtag/js?id=G-590CBN7FT6');
+  }
+  function bootMkt(e){ /* Speed fix (staged Oct 21): Hotjar + Meta Pixel wait for the visitor's first scroll/tap/key/mousemove, or 4 s after load. fbq/hj calls made before then stay queued in the stubs above. */
+    if(mkt)return; if(e&&e.type==='scroll'&&e.target!==d&&e.target!==w)return; /* ignore carousel/inner scrolls */ mkt=1;
+    ev.forEach(function(e){w.removeEventListener(e,bootMkt,true);});
+    load('https://static.hotjar.com/c/hotjar-1232821.js?sv=6');
+    if(prod)load('https://connect.facebook.net/en_US/fbevents.js');
+  }
+  ev.forEach(function(e){w.addEventListener(e,boot,{capture:true,passive:true});w.addEventListener(e,bootMkt,{capture:true,passive:true});});
+  function idle(){(w.requestIdleCallback||function(f){return setTimeout(f,1);})(boot,{timeout:3500});}
+  function afterLoad(){requestAnimationFrame(function(){setTimeout(idle,0);}); setTimeout(bootMkt,4000);}
+  if(d.readyState==='complete')afterLoad(); else w.addEventListener('load',afterLoad);
+  setTimeout(boot,8000); setTimeout(bootMkt,12000);
+})(window,document,location);
+</script>
+<script src="/csa-standby/js/csa-track.js?v=20261116a" defer></script>
+<title>Buck Island Underwater Trail, St. Croix: Snorkeling Guide | CSA</title>
+<meta name="description" content="What the Buck Island underwater trail is, how deep it is, what you’ll see and how to snorkel it safely, even if you’ve never snorkeled before.">
+<link rel="canonical" href="https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/">
+<meta name="theme-color" content="#272D7A">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Caribbean Sea Adventures">
+<meta property="og:title" content="Buck Island Underwater Trail, St. Croix: Snorkeling Guide | CSA">
+<meta property="og:description" content="The marked snorkel trail at Buck Island is the reason most people visit. What it is, how deep it is, what you might see and how first-timers can snorkel it with confidence.">
+<meta property="og:url" content="https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/">
+<meta property="og:image" content="https://caribbeanseaadventures.com/assets/img/bl-trail-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/brand/csa-favicon-2026-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/csa-site-icon-2026-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/csa-standby/apple-touch-icon.png">
+<link rel="preload" href="/csa-standby/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/csa-standby/assets/fonts/librecaslon-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/csa.css?v=20261203blur">
+<link rel="stylesheet" href="../../css/info.css?v=20261023seo1">
+<link rel="stylesheet" href="../../css/blog.css?v=20261023seo1">
+<link rel="preload" as="image" imagesrcset="../../assets/img/bl-trail-480.jpg 480w, ../../assets/img/bl-trail-760.jpg 760w, ../../assets/img/bl-trail-1200.jpg 1200w" imagesizes="(min-width: 1080px) 1000px, 100vw" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/#article",
+      "headline": "Snorkeling the Buck Island Underwater Trail: A First-Timer’s Guide",
+      "name": "Buck Island Underwater Trail, St. Croix: Snorkeling Guide",
+      "description": "What the Buck Island underwater trail is, how deep it is, what you’ll see and how to snorkel it safely, even if you’ve never snorkeled before.",
+      "image": [
+        "https://caribbeanseaadventures.com/assets/img/bl-trail-og.jpg",
+        "https://caribbeanseaadventures.com/assets/img/bl-trail-1200.jpg"
+      ],
+      "datePublished": "2026-10-01",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Capt Matt Ridgway",
+        "jobTitle": "Owner & Captain",
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "publisher": {
+        "@id": "https://caribbeanseaadventures.com/#localbusiness"
+      },
+      "mainEntityOfPage": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/",
+      "url": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/",
+      "articleSection": "Snorkeling",
+      "keywords": "buck island underwater trail",
+      "wordCount": 918,
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://caribbeanseaadventures.com/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://caribbeanseaadventures.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://caribbeanseaadventures.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Snorkeling",
+          "item": "https://caribbeanseaadventures.com/blog/category/snorkeling/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Buck Island Underwater Trail, St. Croix: Snorkeling Guide",
+          "item": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caribbeanseaadventures.com/blog/buck-island-underwater-trail-snorkeling/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How deep is the Buck Island underwater trail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shallow. The National Park Service gives the maximum water depth in the coral grottoes as 12 feet, and the lagoon behind the barrier reef seldom gets deeper than that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to be a good swimmer to snorkel the trail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Our crew teaches you to snorkel at Turtle Beach first, a guide is in the water with you, and not-so-strong swimmers can hold a safety ring while the guide swims them along the trail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is snorkel gear included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Gear, a snorkel lesson and a guided tour of the underwater trail are included on our Buck Island snorkel trips. You’re welcome to bring your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can kids snorkel the underwater trail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Kids of all ages are welcome, and Tiny Humans 0–2 ride free on the 3½-Hour Snorkel. Wave Dancer (the 6-Hour Sail) is boarded by ladder, so it isn’t recommended for very young children. We recommend bringing a life jacket your child is comfortable in."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script>
+/* Speed fix 2026-11-24: load Xola checkout.js on first Book Now hover/touch/focus, or after idle (5s). Every Book Now already has a working hosted-checkout href if the script is not ready. */
+(function(d){var done=0;function load(){if(done)return;done=1;["pointerover","touchstart","focusin"].forEach(function(e){d.removeEventListener(e,on,true)});var s=d.createElement("script");s.src="https://xola.com/checkout.js";s.defer=true;d.head.appendChild(s)}function on(e){var t=e.target;if(t&&t.closest&&t.closest(".xola-checkout"))load()}["pointerover","touchstart","focusin"].forEach(function(e){d.addEventListener(e,on,true)});function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1)})(load,{timeout:5000})}if(d.readyState==="complete")idle();else window.addEventListener("load",idle)})(document);
+</script>
+<link rel="stylesheet" href="../../css/brand.css?v=20261203blur">
+<script src="/csa-standby/js/csa-weather.js?v=20261022hs1" defer></script>
+<style>.wx-static{position:relative;max-width:1200px;margin:0 auto;padding:12px var(--gutter,24px) 0}.wx-static .hero-wx{position:static}</style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "LocalBusiness",
+        "TravelAgency"
+      ],
+      "@id": "https://caribbeanseaadventures.com/#localbusiness",
+      "name": "Caribbean Sea Adventures",
+      "legalName": "DTRT Enterprises, LLC",
+      "url": "https://caribbeanseaadventures.com/",
+      "description": "Buck Island snorkel tours, sailing trips, sunset cruises and private boat charters from St. Croix, U.S. Virgin Islands. Authorized concessioner of the National Park Service at Buck Island Reef National Monument. Taking guests to Buck Island since the 1970s; run by the Ridgway family since 2015.",
+      "telephone": "+1-340-773-2628",
+      "email": "info@caribbeanseaadventures.com",
+      "image": "https://caribbeanseaadventures.com/assets/og/tile1-celebration.jpg",
+      "logo": "https://caribbeanseaadventures.com/assets/brand/csa-logo-2026-navy-600.png",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1102 King St Suite 12",
+        "addressLocality": "Christiansted",
+        "addressRegion": "VI",
+        "postalCode": "00820",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        {
+          "@type": "TouristAttraction",
+          "name": "Buck Island Reef National Monument"
+        }
+      ],
+      "sameAs": [
+        "https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html",
+        "https://www.facebook.com/buckisland",
+        "https://www.instagram.com/caribbeanseaadventures/",
+        "https://twitter.com/caribbeanseaadv",
+        "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+        "https://www.youtube.com/@csa-n5m"
+      ],
+      "award": "Tripadvisor Travelers' Choice 2026",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.7474256,
+        "longitude": -64.7038567
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJp_FThO21GowRapLtg-1rsUQ",
+      "employee": {
+        "@type": "Person",
+        "@id": "https://caribbeanseaadventures.com/about-us/#matt-ridgway",
+        "name": "Matt Ridgway",
+        "honorificPrefix": "Capt",
+        "jobTitle": "Owner & Captain",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "St. Croix, U.S. Virgin Islands"
+        },
+        "url": "https://caribbeanseaadventures.com/about-us/",
+        "worksFor": {
+          "@id": "https://caribbeanseaadventures.com/#localbusiness"
+        }
+      },
+      "currenciesAccepted": "USD"
+    }
+  ]
+}
+</script>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 3.6 2.1-.8 1.3L11 13V7h2v5.6z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="currentColor" d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4zm-1.5 15.5-4-4 1.4-1.4 2.6 2.6 6.1-6.1 1.4 1.4-7.5 7.5z"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path fill="currentColor" d="M20 21c-1.4 0-2.8-.5-4-1.3a7 7 0 0 1-8 0A6.9 6.9 0 0 1 4 21H2v2h2c1.4 0 2.7-.3 4-1a8.7 8.7 0 0 0 8 0c1.3.7 2.6 1 4 1h2v-2h-2zM3.9 19H4c1.6 0 3-.9 4-2 1 1.1 2.4 2 4 2s3-.9 4-2c1 1.1 2.4 2 4 2h.1l1.9-6.7c.1-.3 0-.6-.1-.8-.2-.2-.4-.4-.7-.4L20 11V6c0-1.1-.9-2-2-2h-3V1H9v3H6a2 2 0 0 0-2 2v5l-1.3.4c-.3.1-.5.2-.6.5-.1.2-.2.5-.1.7L3.9 19zM6 6h12v4.3L12 8.4 6 10.3V6z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 9V7c0-.9.6-1 1-1h3V2h-4c-3.3 0-4 2.5-4 4v3H7v4h3v9h4v-9h3.4l.6-4h-4z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.8c-.1-1.6-.4-3-1.6-4.1-1.2-1.2-2.6-1.5-4.1-1.6C14.6 2 9.4 2 7.8 2.1c-1.6.1-3 .4-4.1 1.6C2.5 4.8 2.2 6.2 2.1 7.8 2 9.4 2 14.6 2.1 16.2c.1 1.6.4 3 1.6 4.1 1.2 1.2 2.6 1.5 4.1 1.6 1.6.1 6.8.1 8.4 0 1.6-.1 3-.4 4.1-1.6 1.2-1.2 1.5-2.6 1.6-4.1.1-1.6.1-6.8 0-8.4zm-2.1 10.3a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.1 4.4C7.4 3.9 10.5 4 12 4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9.1L.5 2h7l4.8 6.4L17.8 2zm-1.2 18h1.9L6.5 3.9h-2L16.6 20z"/></symbol>
+  <symbol id="i-ta" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.5c-2.6 0-5.1.7-7.2 2.1H1l1.7 1.9a5 5 0 1 0 6.9 7.2L12 19.3l2.4-2.6a5 5 0 1 0 6.9-7.2L23 7.6h-3.8A13 13 0 0 0 12 5.5zm-5.9 3.9a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zm11.8 0a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zM12 7.3c1.4 0 2.8.3 4 .8a5 5 0 0 0-4 4.9 5 5 0 0 0-4-4.9c1.2-.5 2.6-.8 4-.8zm-5.9 3.9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11.8 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path fill="currentColor" d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a2 2 0 0 0-2 2v2h20V9a2 2 0 0 0-2-2zM9 7a1 1 0 1 1 1-1v1H9zm6 0h-1V6a1 1 0 1 1 1 1zM3 13v7a2 2 0 0 0 2 2h6v-9H3zm10 9h6a2 2 0 0 0 2-2v-7h-8v9z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar topbar--nowx">
+  <div class="container">
+    <a href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>(340) 773-2628</a>
+    <a href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>info@caribbeanseaadventures.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/csa-standby/" aria-label="Caribbean Sea Adventures home">
+      <img src="../../assets/brand/csa-logo-2026-navy-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures">
+    </a>
+    <a class="hdr-tc" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor Travelers&rsquo; Choice 2026 &mdash; read our reviews"><img src="../../assets/brand/ta-tc-2026-header-roundel-wordmark-white.png" width="86" height="113" alt="Tripadvisor Travelers&rsquo; Choice 2026"><span class="hdr-tc__txt" aria-hidden="true"><span>Travelers&rsquo;</span><span>Choice</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+        <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+        <li><a href="/csa-standby/sunset-charters/">Sunset</a></li>
+        <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ships</a></li>
+        <li><details><summary>Parasail / Fishing</summary>
+          <ul>
+            <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+            <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+            <li><a href="/csa-standby/tour/sport-fishing/">Sport Fishing</a></li>
+            <li><a href="/csa-standby/tour/spear-fishing/">Spear Fishing</a></li>
+          </ul></details></li>
+        <li><a href="/csa-standby/blog/">Blog</a></li>
+        <li><a href="/csa-standby/contact-us/">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="header-call" href="tel:+13407732628" aria-label="Call (340) 773-2628"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+    <a class="btn btn--primary" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Us</a>
+    <details class="mmenu">
+      <summary aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></summary>
+      <div class="mmenu__panel">
+        <ul>
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Sails &amp; Cruises</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog &amp; Travel Guides</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact</a></li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (340) 773-2628</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+<div class="wx-static"><div class="hero-wx"><span class="wx wx--hero" id="csa-wx" data-mode="hero" role="status" aria-label="Current weather in St. Croix"></span></div></div>
+<header class="bhead bhead--post" aria-labelledby="post-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/csa-standby/">Home</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/">Blog</a><span aria-hidden="true">/</span><a href="/csa-standby/blog/category/snorkeling/">Snorkeling</a><span aria-hidden="true">/</span><span aria-current="page">Buck Island Underwater Trail: A Snorkeling Guide</span></nav>
+    <a class="bcat" href="/csa-standby/blog/category/snorkeling/">Snorkeling</a>
+    <h1 id="post-title">Snorkeling the Buck Island Underwater Trail: A First-Timer’s Guide</h1>
+    <p class="bmeta"><span class="byline">By <a href="/csa-standby/about-us/">Capt Matt Ridgway</a>, owner &amp; captain</span><span>Updated <time datetime="2026-12-06">December 6, 2026</time></span><span>5 min read</span></p>
+  </div>
+</header>
+<figure class="bhero"><div class="bhero__in">
+  <picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-trail-480.webp 480w, ../../assets/img/bl-trail-760.webp 760w, ../../assets/img/bl-trail-1200.webp 1200w" sizes="(min-width: 1080px) 1000px, 100vw"><img src="../../assets/img/bl-trail-760.jpg" srcset="../../assets/img/bl-trail-480.webp 480w, ../../assets/img/bl-trail-640.webp 640w, ../../assets/img/bl-trail-760.webp 760w, ../../assets/img/bl-trail-960.webp 960w, ../../assets/img/bl-trail-1200.webp 1200w" sizes="(min-width: 1080px) 1000px, 100vw" width="1200" height="675" fetchpriority="high" alt="A snorkeler swimming over the reef at Buck Island with a yellowtail snapper below"></picture>
+  <figcaption>Snorkeling the reef at Buck Island Reef National Monument.</figcaption>
+</div></figure>
+<article class="post">
+  <div class="container post__grid">
+    <div class="post__body">
+      <div class="ktk"><h2>Key takeaways</h2><ul><li>The underwater trail is a marked snorkel route in the calm lagoon behind Buck Island’s barrier reef, with signs that explain what you’re seeing.</li><li>The NPS puts the maximum depth in the coral grottoes at 12 feet, and the lagoon seldom gets deeper than that.</li><li>You can only reach it by boat. Our Buck Island snorkel trips include gear, a lesson and a guide in the water.</li><li>Non-swimmers can hold a safety ring while a guide swims them along the trail.</li></ul></div>
+      <nav class="toc toc--inline" aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#what">What is the Buck Island underwater trail?</a></li><li><a href="#see">What you might see</a></li><li><a href="#how">How a guided trail snorkel works</a></li><li><a href="#first-timers">Tips for first-time snorkelers</a></li><li><a href="#reef">Protecting the reef (and yourself)</a></li><li><a href="#which-trip">Which trip is best for the underwater trail?</a></li></ol></nav>
+
+<p>Ask anyone who has snorkeled at Buck Island what they remember and you’ll usually hear about the underwater trail. It’s a marked snorkel route over the reef inside Buck Island Reef National Monument. It’s easy to follow, the water is usually calm, and it’s shallow enough that first-timers can enjoy it. Here’s what to expect and how to make the most of it.</p>
+
+<h2 id="what">What is the Buck Island underwater trail?</h2>
+<p>Buck Island is ringed by a barrier reef. According to the National Park Service, an elkhorn coral reef surrounds about two-thirds of the island. That reef forms a lagoon between the reef and the island, and the NPS says the lagoon’s wide, shallow waters <a href="https://www.nps.gov/buis/learn/nature/naturalfeaturesandecosystems.htm">seldom exceed 12 feet deep</a>, with the reef softening the waves. The underwater trail runs through this lagoon.</p>
+<p>The trail has underwater signs that <a href="https://www.nps.gov/buis/planyourvisit/outdooractivities.htm">tell you what you’re seeing</a>, so a snorkel here doubles as a lesson in how a coral reef works. The NPS gives the maximum water depth in the coral grottoes as 12 feet.</p>
+<p>The reef has been protected for a long time. In 1961 President John F. Kennedy established Buck Island Reef National Monument to preserve what his proclamation called <a href="https://www.nps.gov/buis/learn/historyculture/index.htm">“one of the finest marine gardens in the Caribbean Sea”</a>. The monument was expanded in 2001, and the NPS describes it as a marine protected area, with protection for all park resources from the island’s highest peak to 5,000 feet below the water (<a href="https://www.nps.gov/buis/planyourvisit/basicinfo.htm">basic information</a>).</p>
+
+<h2 id="see">What you might see</h2>
+<p>Elkhorn coral is the main builder of the barrier reef, and the NPS notes that the reefs you see today formed within the past 7,000 years. In the calmer lagoon water, brain corals grow larger, nearly reaching the surface. You’ll also see sea fans and plenty of reef fish, like the yellowtail snapper in our photo above.</p>
+<p>Sea turtles are often seen around Buck Island, in the shallows near Turtle Beach and from the overlook above the reef. Wildlife is never guaranteed, but it’s one of the highlights when it happens. Read more in our guide to <a href="/csa-standby/blog/turtle-beach-buck-island/">Turtle Beach</a>.</p>
+<figure><picture class="pic"><source type="image/webp" srcset="../../assets/img/gp-sp-reef-480.webp 480w, ../../assets/img/gp-sp-reef-800.webp 800w" sizes="(min-width: 760px) 720px, 100vw"><img src="../../assets/img/gp-sp-reef-800.jpg" srcset="../../assets/img/gp-sp-reef-480.webp 480w, ../../assets/img/gp-sp-reef-640.webp 640w, ../../assets/img/gp-sp-reef-800.webp 800w" sizes="(min-width: 760px) 720px, 100vw" width="800" height="601" loading="lazy" alt="Elkhorn coral and sea fans on the Buck Island reef"></picture><figcaption>Elkhorn coral and sea fans on the Buck Island reef.</figcaption></figure>
+
+<h2 id="how">How a guided trail snorkel works</h2>
+<p>The trail is <a href="/csa-standby/blog/how-to-get-to-buck-island-from-st-croix/">reachable only by boat</a>, and it’s closed from sunset to sunrise. On our <a href="/csa-standby/tour/snorkel-buck-island-reef-half-day/">3½-Hour Snorkel</a>, the day goes like this:</p>
+<ol>
+<li><strong>Turtle Beach first.</strong> Your crew gives a snorkel lesson with all the tips and tricks, and you can practice in the shallows. The NPS recommends exactly this: <a href="https://www.nps.gov/buis/planyourvisit/safety.htm">practice in shallow water at the beach</a> before heading to the trail and reef.</li>
+<li><strong>The guided trail.</strong> A crew member snorkels with you and guides you along the trail.</li>
+<li><strong>Free time.</strong> Then you have time to explore on your own. That comes to about an hour of snorkeling in total.</li>
+</ol>
+<p>Snorkel gear, the lesson and the guided tour are included, and you’re welcome to bring your own mask if you prefer it.</p>
+<aside class="post-cta" aria-label="Trips mentioned in this guide">
+  <p class="post-cta__label">Trips mentioned in this guide</p>
+  <ul class="tour-grid tour-grid--2">
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/snorkel-buck-island-reef-half-day/" tabindex="-1" aria-hidden="true">
+          <span class="ribbon">Most Popular</span><picture class="pic"><source type="image/webp" srcset="../../assets/img/card-halfday-480.webp 480w, ../../assets/img/card-halfday-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-halfday-800.jpg" srcset="../../assets/img/card-halfday-480.webp 480w, ../../assets/img/card-halfday-640.webp 640w, ../../assets/img/card-halfday-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="1001" loading="lazy" alt="Celebration power catamaran anchored off Buck Island on the half day Buck Island snorkel tour from St. Croix"></picture>
+          <span class="tour-card__price"><small>Adults</small><strong>$95</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/snorkel-buck-island-reef-half-day/">3½-Hour Snorkel Cruise</a></h3>
+          <p class="tour-card__tag">3½ hours &middot; Up to 28 guests &middot; Christiansted</p>
+          <p class="tour-card__prices"><span class="nw">Adults 18+ $95</span> &middot; <span class="nw">Young Adults 3&ndash;17 $75</span> &middot; <span class="nw">Tiny Humans 0&ndash;2 free</span></p>
+          <p class="tour-card__desc">Snorkel Buck Island's reef on a guided tour of the underwater trail and relax on Turtle Beach aboard our power catamaran Celebration. Gear and lessons included; swimmers and non-swimmers welcome.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=5c5f8b1f7477b3482d8b4621&amp;type=checkout" data-seller="563bd5c6ad217140548b4585" data-button-id="5c5f8b1f7477b3482d8b4621">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/snorkel-buck-island-reef-half-day/">More Info<span class="sr-only"> about 3½-Hour Snorkel Cruise</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="tour-card">
+        <a class="tour-card__media" href="/csa-standby/tour/snorkelers-in-paradise/" tabindex="-1" aria-hidden="true">
+          <picture class="pic"><source type="image/webp" srcset="../../assets/img/card-sp-480.webp 480w, ../../assets/img/card-sp-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw"><img src="../../assets/img/card-sp-800.jpg" srcset="../../assets/img/card-sp-480.webp 480w, ../../assets/img/card-sp-640.webp 640w, ../../assets/img/card-sp-800.webp 800w" sizes="(min-width: 620px) 340px, 88vw" width="800" height="500" loading="lazy" alt="Elkhorn coral and sea fans on the reef at Buck Island"></picture>
+          <span class="tour-card__price"><small>Adults</small><strong>$125</strong></span>
+        </a>
+        <div class="tour-card__body">
+          <h3 class="tour-card__title"><a href="/csa-standby/tour/snorkelers-in-paradise/">Snorkelers in Paradise</a></h3>
+          <p class="tour-card__tag">5 hours &middot; Up to 28 guests &middot; Fri</p>
+          <p class="tour-card__prices"><span class="nw">Adults 18+ $125</span> &middot; <span class="nw">Young Adults 3&ndash;17 $105</span></p>
+          <p class="tour-card__desc">Two snorkel stops on Buck Island&rsquo;s reef with a guide, then Turtle Beach. Aboard Mile Mark from Christiansted at 10 am.</p>
+          <div class="tour-card__actions">
+            <a class="btn btn--primary btn--sm xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=63d28da455280434e20deee6" data-seller="563bd5c6ad217140548b4585" data-button-id="63d28da455280434e20deee6">Book Now</a>
+            <a class="btn btn--outline btn--sm" href="/csa-standby/tour/snorkelers-in-paradise/">More Info<span class="sr-only"> about Snorkelers in Paradise</span></a>
+          </div>
+        </div>
+      </li>
+  </ul>
+</aside>
+
+<h2 id="first-timers">Tips for first-time snorkelers</h2>
+<p>You don’t need to be a strong swimmer to enjoy the trail. The NPS says all Buck Island concessioners <a href="https://www.nps.gov/buis/planyourvisit/justforkids.htm">can teach anyone, especially kids, how to snorkel</a>, and that the water behind the barrier reef is typically calm. A few things help:</p>
+<ul>
+<li><strong>Use the safety ring.</strong> Not-so-strong swimmers can hold on to a safety ring while the guide swims them along the trail.</li>
+<li><strong>Get your mask right on the beach.</strong> A mask that fits and doesn’t fog makes all the difference. Ask the crew to help you adjust it.</li>
+<li><strong>Relax and float.</strong> Salt water is buoyant. Breathe slowly through the snorkel and let the guide set the pace.</li>
+<li><strong>Snorkel with a buddy</strong> and, as the NPS asks, stay in front of moored boats.</li>
+<li><strong>Bring a life jacket your kids like.</strong> Ours meet U.S. Coast Guard rules, but they may not be comfortable for young children, who need to wear one for most of the tour.</li>
+</ul>
+<p>If you can’t swim at all, you’re still welcome. We’ll teach you, a guide is in the water with you, and you can always stay on board or relax on the beach.</p>
+
+<h2 id="reef">Protecting the reef (and yourself)</h2>
+<p>Corals grow slowly and are vulnerable to pollution, sedimentation, warming seas and boat damage. The NPS also notes that coral disease and hurricanes have hit Buck Island’s reef hard in recent decades, and its regrowth is being closely monitored. Every snorkeler can help:</p>
+<ul>
+<li><strong>Wear reef-safe sunscreen or a sun shirt.</strong> Sunscreens containing oxybenzone are prohibited on our trips, and guests wearing them can’t enter the water. Reef-safe sunscreen is sold in our shop on the boardwalk. See our <a href="/csa-standby/environmental-notice/">environmental notice</a>.</li>
+<li><strong>Look, don’t touch.</strong> The NPS warns that the shallows hold sharp corals, fire coral, spiny sea urchins and stingrays, and that cuts from marine life infect quickly. Never stand on coral.</li>
+<li><strong>Take nothing.</strong> Buck Island is a “no take” zone: no fishing and no collecting shells, rocks, plants or animals.</li>
+</ul>
+
+<h2 id="which-trip">Which trip is best for the underwater trail?</h2>
+<ul>
+<li><a href="/csa-standby/tour/snorkel-buck-island-reef-half-day/">3½-Hour Snorkel</a> (3½ hours, $95 per adult): the classic, with a lesson, the guided trail and Turtle Beach.</li>
+<li><a href="/csa-standby/tour/snorkelers-in-paradise/">Snorkelers in Paradise</a> (5 hours, Fri, $125 per adult): two snorkel stops on the reef with a guide, then Turtle Beach.</li>
+<li><a href="/csa-standby/tour/wave-dancer-full-day-sail/">6-Hour Sail</a> (6 hours, $125 per adult): an hour-plus sail, a guided snorkel of the trail and the most beach time.</li>
+<li><a href="/csa-standby/private-charters/">Private charters</a> (from $900 per boat): snorkel the trail on your own schedule with just your group.</li>
+</ul>
+<p>The <a href="/csa-standby/tour/beach-and-hike/">Beach &amp; Hike</a> and <a href="/csa-standby/tour/sunday-fun-day-tour/">Sunday Funday</a> trips don’t include a reef snorkel stop, so skip those if the trail is your priority.</p>
+
+      <div class="author"><img src="../../assets/brand/csa-site-icon-2026-512.png" width="56" height="56" loading="lazy" alt="">
+  <p><strong>Caribbean Sea Adventures</strong>An authorized National Park Service concessioner at Buck Island, running snorkel, sailing and sunset trips from Christiansted and Green Cay Marina, St. Croix, with U.S. Coast Guard licensed captains.</p></div>
+      <div class="srcs"><h2>Sources</h2><ul><li><a href="https://www.nps.gov/buis/planyourvisit/outdooractivities.htm" target="_blank" rel="noopener">NPS: Outdoor activities (snorkeling, trail, depths)</a></li><li><a href="https://www.nps.gov/buis/learn/nature/naturalfeaturesandecosystems.htm" target="_blank" rel="noopener">NPS: Natural features & ecosystems (coral reefs)</a></li><li><a href="https://www.nps.gov/buis/planyourvisit/safety.htm" target="_blank" rel="noopener">NPS: Your safety</a></li><li><a href="https://www.nps.gov/buis/planyourvisit/justforkids.htm" target="_blank" rel="noopener">NPS: For kids</a></li><li><a href="https://www.nps.gov/buis/learn/historyculture/index.htm" target="_blank" rel="noopener">NPS: History & culture (1961 proclamation)</a></li><li><a href="https://www.nps.gov/buis/planyourvisit/basicinfo.htm" target="_blank" rel="noopener">NPS: Basic information</a></li><li>Prices, times and policies: Caribbean Sea Adventures booking system (Xola) and partner checkouts; prices rechecked against our tour pages December 6, 2026.</li></ul></div>
+    </div>
+    <aside class="post__side" aria-label="Guide navigation and booking"><div class="side__in">
+      <nav class="toc " aria-label="In this guide"><h2>In this guide</h2><ol><li><a href="#what">What is the Buck Island underwater trail?</a></li><li><a href="#see">What you might see</a></li><li><a href="#how">How a guided trail snorkel works</a></li><li><a href="#first-timers">Tips for first-time snorkelers</a></li><li><a href="#reef">Protecting the reef (and yourself)</a></li><li><a href="#which-trip">Which trip is best for the underwater trail?</a></li></ol></nav>
+      <div class="side__book">
+  <h2>3½-Hour Snorkel Cruise</h2>
+  <p>3½ hours &middot; Up to 28 guests &middot; Christiansted &middot; $95 per adult</p>
+  <a class="btn btn--primary xola-checkout xola-custom" href="https://x2-checkout.xola.app/flows/mvp_calendar?button=5c5f8b1f7477b3482d8b4621&amp;type=checkout" data-seller="563bd5c6ad217140548b4585" data-button-id="5c5f8b1f7477b3482d8b4621">Book Now</a>
+  <a class="btn btn--outline-light" href="tel:+13407732628">Call (340)&nbsp;773-2628</a>
+</div>
+    </div></aside>
+  </div>
+</article>
+<section class="section section--sand" aria-labelledby="faq-title">
+  <div class="container post-faq">
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+    <div class="faq__list">
+      <details class="faq__item" open>
+        <summary>How deep is the Buck Island underwater trail?</summary>
+        <p>Shallow. The National Park Service gives the maximum water depth in the coral grottoes as 12 feet, and the lagoon behind the barrier reef seldom gets deeper than that.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Do I need to be a good swimmer to snorkel the trail?</summary>
+        <p>No. Our crew teaches you to snorkel at Turtle Beach first, a guide is in the water with you, and not-so-strong swimmers can hold a safety ring while the guide swims them along the trail.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Is snorkel gear included?</summary>
+        <p>Yes. Gear, a snorkel lesson and a guided tour of the underwater trail are included on our Buck Island snorkel trips. You’re welcome to bring your own.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Can kids snorkel the underwater trail?</summary>
+        <p>Yes. Kids of all ages are welcome, and Tiny Humans 0–2 ride free on the 3½-Hour Snorkel. Wave Dancer (the 6-Hour Sail) is boarded by ladder, so it isn’t recommended for very young children. We recommend bringing a life jacket your child is comfortable in.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="rel-title">
+  <div class="container">
+    <h2 id="rel-title" class="section-head">Related Guides</h2>
+    <ul class="bgrid">
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/best-snorkeling-in-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-snorkel-480.webp 480w, ../../assets/img/bl-snorkel-760.webp 760w, ../../assets/img/bl-snorkel-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-snorkel-760.jpg" srcset="../../assets/img/bl-snorkel-480.webp 480w, ../../assets/img/bl-snorkel-640.webp 640w, ../../assets/img/bl-snorkel-760.webp 760w, ../../assets/img/bl-snorkel-1200.webp 1024w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Two snorkelers floating over clear turquoise water at Buck Island"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Snorkeling</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/best-snorkeling-in-st-croix/">Best Snorkeling in St. Croix: Buck Island & Beyond</a></h3>
+    <p class="bcard__ex">Buck Island’s barrier reef is the headline, but it isn’t the only place to snorkel in St. Croix. Where to go, how to choose a snorkel tour, when the water is best and how to protect the reef.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/turtle-beach-buck-island/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-turtle-beach-480.webp 480w, ../../assets/img/bl-turtle-beach-760.webp 760w, ../../assets/img/bl-turtle-beach-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-turtle-beach-760.jpg" srcset="../../assets/img/bl-turtle-beach-480.webp 480w, ../../assets/img/bl-turtle-beach-640.webp 640w, ../../assets/img/bl-turtle-beach-760.webp 760w, ../../assets/img/bl-turtle-beach-960.webp 960w, ../../assets/img/bl-turtle-beach-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Boats anchored in turquoise water off the white sand at Buck Island"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Buck Island Guides</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/turtle-beach-buck-island/">Turtle Beach, Buck Island: What to Know Before You Go</a></h3>
+    <p class="bcard__ex">West Beach on Buck Island, better known as Turtle Beach, is where most Buck Island days are spent. How to get there, what’s on the beach, the trail to the overlook and how to share it with nesting turtles and terns.</p>
+    <p class="bcard__meta">5 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+<li class="bcard">
+  <a class="bcard__media" href="/csa-standby/blog/how-to-get-to-buck-island-from-st-croix/" tabindex="-1" aria-hidden="true"><picture class="pic"><source type="image/webp" srcset="../../assets/img/bl-get-there-480.webp 480w, ../../assets/img/bl-get-there-760.webp 760w, ../../assets/img/bl-get-there-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw"><img src="../../assets/img/bl-get-there-760.jpg" srcset="../../assets/img/bl-get-there-480.webp 480w, ../../assets/img/bl-get-there-640.webp 640w, ../../assets/img/bl-get-there-760.webp 760w, ../../assets/img/bl-get-there-960.webp 960w, ../../assets/img/bl-get-there-1200.webp 1200w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="760" height="428" loading="lazy" alt="Aerial view of Buck Island, its white-sand point and the turquoise shallows off St. Croix"></picture></a>
+  <div class="bcard__body">
+    <p class="bcard__cat">Buck Island Guides</p>
+    <h3 class="bcard__title"><a href="/csa-standby/blog/how-to-get-to-buck-island-from-st-croix/">How to Get to Buck Island from St. Croix (Ferry & Tours)</a></h3>
+    <p class="bcard__ex">No ferry runs to Buck Island. Here are the three real ways to get there from St. Croix, how long the ride takes, what it costs and where boats leave from.</p>
+    <p class="bcard__meta">6 min read &middot; Updated December 6, 2026</p>
+  </div>
+</li>
+    </ul>
+  </div>
+</section>
+<section class="section section--sand bhelp-wrap" aria-labelledby="help-title">
+  <div class="container bhelp">
+    <h2 id="help-title">Plan Your Day on the Water</h2>
+    <div class="rline">
+      <img src="../../assets/brand/tripadvisor-travelers-choice-2026.png" width="200" height="262" loading="lazy" alt="Tripadvisor Travelers' Choice 2026">
+      <p class="rline__score"><strong>4.9</strong><span aria-hidden="true" class="rline__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span>on Tripadvisor &middot; 3,000+ reviews &middot; Travelers&rsquo; Choice 2026</span></p>
+      <a class="rline__link" href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener">Read reviews</a>
+    </div>
+    <p class="bages"><strong>Buck Island &amp; sunset tour ages:</strong> Adults 18+ / Young Adults 3&ndash;17 / Tiny Humans 0&ndash;2 free</p>
+    <p class="more-trips">
+      <a href="/csa-standby/buck-island-tours/">Buck Island tours from $65</a>
+      <a href="/csa-standby/private-charters/">Private charters from $900</a>
+      <a href="/csa-standby/sunset-charters/">Sunset cruises $45 per adult</a>
+      <a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing from $95</a>
+    </p>
+    <p class="discounts"><svg aria-hidden="true"><use href="#i-users"/></svg><span>Groups of 10+ save 10% on half day trips. <span class="discounts__ask">Senior &amp; military discounts available. Call for local rate: <a class="tel-link" href="tel:+13407732628">(340)&nbsp;773-2628</a>.</span></span></p>
+  </div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section class="contact-cta" aria-labelledby="contact-title">
+  <div class="contact-cta__bg"><picture class="pic"><source type="image/webp" srcset="../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw"><img src="../../assets/img/contact-band-1600.jpg" srcset="../../assets/img/contact-band-640.webp 640w, ../../assets/img/contact-band-800.webp 800w, ../../assets/img/contact-band-960.webp 960w, ../../assets/img/contact-band-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt=""></picture></div>
+  <div class="container">
+    <span class="eyebrow">We're here to help</span>
+    <h2 id="contact-title">Any Questions? Contact Us Today!</h2>
+    <p>Not sure which trip is right for your group? Call or email and we'll help you plan it.</p>
+    <div class="contact-cta__grid">
+      <a class="contact-tile" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Call</small><span>(340) 773-2628</span></div></a>
+      <a class="contact-tile contact-tile--email" href="mailto:info@caribbeanseaadventures.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><span>info@caribbeanseaadventures.com</span></div></a>
+      <a class="contact-tile" href="/csa-standby/contact-us/"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><small>Get in Touch</small><span>Directions, map &amp; parking</span></div></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn--primary" href="/csa-standby/tour/snorkel-buck-island-reef-half-day/"><span>Book a Snorkel</span> <small>3½-hour snorkel $95 per adult</small></a>
+  <a class="btn btn--outline" href="tel:+13407732628"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/brand/csa-logo-2026-cream-v2.svg" width="279" height="64" alt="Caribbean Sea Adventures" loading="lazy" decoding="async">
+        <ul class="footer-contact">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>1102 King St Suite 12<br>Christiansted, VI 00820</span></li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+13407732628">(340) 773-2628</a></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@caribbeanseaadventures.com">info@caribbeanseaadventures.com</a></li>
+          <li class="footer-hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Open daily, 8 AM&ndash;5 PM</span></li>
+        </ul>
+        <div class="social">
+          <a href="https://www.facebook.com/buckisland" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/caribbeanseaadventures/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="https://twitter.com/caribbeanseaadv" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+          <a href="https://www.tripadvisor.com/Attraction_Review-g147402-d2303654-Reviews-Caribbean_Sea_Adventures-Christiansted_St_Croix_U_S_Virgin_Islands.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg aria-hidden="true"><use href="#i-ta"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-tours">
+        <h3>Tours</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/buck-island-tours/">Buck Island Tours</a></li>
+          <li><a href="/csa-standby/private-charters/">Private Charters</a></li>
+          <li><a href="/csa-standby/sailing-charters/">Sailing Charters</a></li>
+          <li><a href="/csa-standby/catamaran-charters/">Catamaran Charters</a></li>
+          <li><a href="/csa-standby/sunset-charters/">Sunset Charters</a></li>
+          <li><a href="/csa-standby/tour/parasail-virgin-islands/">Parasailing</a></li>
+          <li><a href="/csa-standby/fishing-charters/">Fishing Charters</a></li>
+          <li><a href="/csa-standby/cruise-ship-excursions/">Cruise Ship Excursions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul class="footer-links">
+          <li><a href="/csa-standby/about-us/">About Us</a></li>
+          <li><a href="/csa-standby/contact-us/">Contact Us</a></li>
+          <li><a href="https://g.page/r/CWqS7YPta7FEEBM/review?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=reviews" target="_blank" rel="noopener">Leave us a Google review</a></li>
+          <li><a href="/csa-standby/faq/">FAQs</a></li>
+          <li><a href="/csa-standby/blog/">Blog</a></li>
+          <li><a href="/csa-standby/blog/things-to-do-in-st-croix/">Things to Do in St. Croix</a></li>
+          <li><a href="/csa-standby/environmental-notice/">Environmental Notice</a></li>
+          <li><a href="/csa-standby/gift-certificates/">Gift Certificates</a></li>
+          <li><a href="/csa-standby/booking-terms/">Booking Terms</a></li>
+          <li><a href="/csa-standby/cancellation-policy/">Cancellation Policy</a></li>
+          <li><a href="/csa-standby/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/csa-standby/accessibility/">Accessibility</a></li>
+        </ul>
+              </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Caribbean Sea Adventures. All rights reserved.</span>
+      <span>Christiansted, St. Croix, U.S. Virgin Islands</span>
+    </div>
+  </div>
+</footer>
+<script>
+/* ~0.3 KB: slide the phone bar up once the page header is out of view. */
+(function(){
+  var hero=document.querySelector('.hero, .ihead, .bhead'), bar=document.getElementById('mbar');
+  if(hero && bar && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ bar.classList.toggle('is-on', !e[0].isIntersecting); }).observe(hero);
+  } else if(bar){ bar.classList.add('is-on'); }
+})();
+</script>
+</body>
+</html>
